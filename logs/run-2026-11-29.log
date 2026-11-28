@@ -22,3 +22,26 @@ Sources:
 build-single: source = 釣果ログ.html
 build-single: all-in-one 3312939 chars / docs/index.html 3312939 / dist/artifact.html 3312780
 === 2026-11-29 00:05 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-11-29 06:00 start ===
+auth: long-lived-token
+I ran the 6:00 collection run for 11/29 (Sunday) from `収集手順.md`, steps 1–9, and added 4 new catches. All are from chowari, caught on 11/28 (中潮, a rainy day with strong southwest wind). There are no catches in our areas for 11/29 yet: most boats had announced they wouldn't sail because of the wind.
+
+**Added (Tokyo Bay 4: inner bay 2, Miura side 2; Sagami Bay 0; Suruga Bay 0)**
+- Inner bay: ゴーゴーガイドサービス (呑川), night boat, シーバス (10+ fish) / えさ政 (羽田), カワハギ 0–6
+- Miura side: 山下丸 (久比里), カワハギ off 鴨居, 0–31 / こうゆう丸 (新安浦), タチウオ 0–44
+
+**Skipped**
+- 弘美丸's キハダ: not on the target species list.
+- かめや: a 西湘 breakwater アオリイカ post with no catch date, already logged for 2026-11.
+- HIT三浦海岸: one new Instagram post with no caption, so its content is unknown.
+- 石田丸, 中根ボート and the other shop/boat blogs: nothing new since the 0:00 run.
+- YouTube: [one search](https://www.youtube.com/results?search_query=東京湾+相模湾+釣り) found no recent videos with an identifiable fishing date.
+
+**Check:** `data/catch-log.js` loads as JavaScript and now has 5382 records (5378 + 4). It has no duplicate IDs, no duplicate date/place/species combinations, and no records missing a source URL. I updated the summary at the top of the file and added a 6:00 section to `logs/2026-11-29.md`. I put temporary files outside the `釣り/` folder and created no new files in it.
+
+**Needs your action:** eight leftover pages from the 11/13 incident are still in the top of the `釣り/` folder: `hit.html`, `ishiguro.html`, `kameya.html`, `nakane.html`, `ssm.html`, `sunny.html`, `super.html`, `tomiura.html`. The rules don't let me delete files there, so please delete these eight by hand.
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3315564 chars / docs/index.html 3315564 / dist/artifact.html 3315405
+=== 2026-11-29 06:03 end (claude exit 0) ===
