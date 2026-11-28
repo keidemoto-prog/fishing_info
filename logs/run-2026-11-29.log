@@ -1,0 +1,24 @@
+﻿
+=== 2026-11-29 00:00 start ===
+auth: long-lived-token
+I ran this 0:00 collection (Sunday 11/29) and added **25 catch reports** to `data/catch-log.js`. The file now has 5,378 records and still loads as valid JavaScript.
+
+- **By area:** Tokyo Bay 19 (inner bay 9, Miura side 10, Boso side 0), Sagami Bay 4, Suruga Bay 2.
+- **Where they came from:** 24 are chowari posts from 11/28, a rainy day with strong southwest wind and swells. Many boats also posted that 11/29 is cancelled for strong winds, so no 11/29 catches were up yet. The 25th is an Ishiguro Fuji shop post on shore cutlassfish (タチウオ) near Shimizu.
+- **Checks:** no duplicate date + spot + species, every record has a source URL, and every species is on the target list. Sea temperature, weather and wind come from Open-Meteo.
+- **Other sources and YouTube:** the boat blogs and shop pages had nothing new since the 18:00 run. One YouTube search found no recent videos that fit.
+
+**One rule call:** the Ishiguro post is from 11/26, which is before the normal window (yesterday and today). I included it because it was newly posted, and it would never be picked up otherwise. The reason is noted in `logs/2026-11-29.md`. If you'd rather keep the window strict, that one record can come out.
+
+During the edit I briefly broke the file's line endings. I restored it from the backup and redid the addition, so the change to the file is just the 28 new lines and the 2-line update-info block.
+
+**Please delete these yourself:** eight scraped pages left over from the 11/13 incident (`hit.html`, `ishiguro.html`, `kameya.html`, `nakane.html`, `ssm.html`, `sunny.html`, `super.html`, `tomiura.html`) are still in the `釣り/` folder. They've been sitting there since 11/13. The single-file page build was once broken by a stray file just like these, so they're worth removing. I left them alone because this run is only allowed to change the data file and logs.
+
+The single-file HTML gets rebuilt automatically afterwards by `run-collect.ps1`.
+
+Sources:
+- [釣割 釣果情報](https://www.chowari.jp/catch/)
+- [イシグロ富士店 ショアタチ記事](https://www.ishiguro-gr.com/enjoy/fishing/detail.php?id=50996)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3312939 chars / docs/index.html 3312939 / dist/artifact.html 3312780
+=== 2026-11-29 00:05 end (claude exit 0) ===
