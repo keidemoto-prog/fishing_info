@@ -45,3 +45,33 @@ I ran the 6:00 collection run for 11/29 (Sunday) from `収集手順.md`, steps 1
 build-single: source = 釣果ログ.html
 build-single: all-in-one 3315564 chars / docs/index.html 3315564 / dist/artifact.html 3315405
 === 2026-11-29 06:03 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-11-29 12:00 start ===
+auth: long-lived-token
+I ran the 12:00 collection run for 11/29 (Sunday), following `収集手順.md` steps 1–9, and added **23 new catches**: Tokyo Bay 20 (inner bay 17, Miura side 3, Boso side 0), Sagami Bay 3, Suruga Bay 0. All were caught on 11/28 (中潮, a rainy day with southwest wind). Nobody in our areas has posted a catch for 11/29 yet.
+
+**Added**
+- **Inner bay (17):** 深川 吉野屋 サワラ and タチウオ, 弁天屋 (five boats in one record, as before), 荒川屋 アジ 3–87, 長崎屋 シロギス up to 173, 濱生丸 マゴチ (top 8) and アコウ, 米元 LTアジ (with a 3.85kg ヒラメ), 鴨下丸kawana マダイ up to 5.68kg. Also 打木屋 (3 boats), 広島屋 (2), 新明丸 (2) and ミナミ釣船 (2).
+- **Miura side (3):** 教至丸 カワハギ and アジ, and SSM浦賀 (rental boat off アシカ島, タイラバ: ワラサ 1, マダイ 2).
+- **Sagami Bay (3):** 光義丸 マダイ 3.1kg, 邦丸 (大磯) アジ五目, 浅八丸 五目 (only the アジ is recorded).
+
+**Skipped**
+- **Not on the species list:** 長崎屋's マダコ, 新明丸's フグ, and the ヤリイカ from 清水.
+- **Outside our areas:** 大原 (外房), 茨城, 福井 and others.
+- **Already logged:** かめや's 相模川河口 シーバス post, which gives only "late November" as the date.
+- **Nothing new:** the other boat and shop blogs since the 6:00 run.
+- **YouTube:** one search found no recent videos.
+
+**Check:** `data/catch-log.js` loads as JavaScript and now has 5405 records (5382 + 23). It has no duplicate IDs, no duplicate date/place/species combinations, no species outside the list, and no records missing a source URL. The only changes are the 23 new records and the update info at the top. I added a 12:00 section to `logs/2026-11-29.md`. Temporary files are in `%TEMP%/t1129c/`, and I created no new files in `釣り/`. `run-collect.ps1` rebuilds the single-file HTML after this.
+
+**Please delete these eight files yourself:** `hit.html`, `ishiguro.html`, `kameya.html`, `nakane.html`, `ssm.html`, `sunny.html`, `super.html` and `tomiura.html`, at the top of the `釣り/` folder. They are scraped pages left over from the 11/13 incident. The rules don't let this run delete files, so they are still there.
+
+Sources:
+- [釣割 釣果情報](https://www.chowari.jp/catch/)
+- [SSM浦賀 釣果情報](https://www.ssm-uraga.jp/fishing)
+- [かめや釣具 平塚店 相模川河口 シーバス](https://kameya-choka.com/kanto-tokai/archives/f-info/546743)
+- [yutura.net](https://yutura.net/channel/37296/video/C4rwO42njOc/) (YouTube search result, not used)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3330491 chars / docs/index.html 3330491 / dist/artifact.html 3330332
+=== 2026-11-29 12:04 end (claude exit 0) ===
