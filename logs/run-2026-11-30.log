@@ -31,3 +31,35 @@ Sources (YouTube search, nothing usable):
 build-single: source = 釣果ログ.html
 build-single: all-in-one 3367167 chars / docs/index.html 3367167 / dist/artifact.html 3367008
 === 2026-11-30 00:05 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-11-30 06:00 start ===
+auth: long-lived-token
+I ran all 9 steps of `収集手順.md` for the 6:00 run on Monday 11/30. **14 new catch records** are now in `data/catch-log.js`: 8 in Tokyo Bay (6 inner bay, 1 Miura side, 1 Boso side), 6 in Sagami Bay and none in Suruga Bay.
+
+- **Date range (step 2):** Because it's Monday morning, the window is Friday 11/27 to Monday 11/30. Earlier runs had already covered Friday through Sunday, so I only picked up reports posted since the 0:00 run.
+- **Sources (step 3):**
+  - Every new record came from 釣割 (chowari). All are trips on 11/29.
+  - The only other new post was HIT三浦海岸's Instagram, which has no caption. I couldn't tell what it shows, so I skipped it.
+  - None of the other shop blogs had new posts, and one YouTube search found nothing recent.
+- **Records (steps 4–6):**
+  - Each new record includes water temperature, weather, wind and waves from Open-Meteo. Because it's same-day data, it may include forecast values.
+  - One record is dated only "2026-11". The 六熊丸 (Oiso) post bundled amadai and tachiuo catches from "the last few days" with no specific day.
+  - I skipped a madako (octopus) report and five boats outside the three bays.
+  - The "last updated" time and run note at the top of the file are updated.
+- **Log (step 7):** The details are added to `logs/2026-11-30.md`.
+- **Check (step 8):** The file loads correctly with 5477 records (5463 + 14). There are no duplicate IDs or duplicate date/spot/species entries, and every new record has a source URL and only allowed species. The change is just the 14 records, a header comment and the 2 updated lines at the top.
+- **Step 9:** I stopped there, as the procedure says. `run-collect.ps1` rebuilds the HTML pages afterwards.
+
+Temporary files went to the system temp folder. The only files I changed in `釣り/` are the data file and the log.
+
+**Two things for you:**
+- **Leftover pages:** the eight pages left over from the 11/13 accident are still in the `釣り/` folder: `hit.html`, `ishiguro.html`, `kameya.html`, `nakane.html`, `ssm.html`, `sunny.html`, `super.html` and `tomiura.html`. They aren't breaking anything, but please delete them by hand.
+- **Old records with off-list fish:** my check found five September records with fish that aren't on the allowed list (1 クロダイ, 4 シマアジ). The rules only allow fixing obvious errors, so I left them; tell me if you want them corrected.
+
+Sources (YouTube search, nothing usable):
+- [東京湾・相模湾の沖釣りのススメ](https://www.youtube.com/channel/UCt8IlqIiU11LM0_3lH1Dp8Q)
+- [東京湾奥 2026年4月下旬](https://www.youtube.com/watch?v=WDU5ToQIW0o)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3375714 chars / docs/index.html 3375714 / dist/artifact.html 3375555
+=== 2026-11-30 06:03 end (claude exit 0) ===
