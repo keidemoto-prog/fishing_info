@@ -27,3 +27,33 @@ Sources:
 build-single: source = 釣果ログ.html
 build-single: all-in-one 3431390 chars / docs/index.html 3431390 / dist/artifact.html 3431231
 === 2026-12-01 00:06 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-01 06:00 start ===
+auth: long-lived-token
+`収集手順.md` の手順1〜9を最後まで実行しました（12/1 火曜 6:00 の回、対象は 11/30〜12/01）。
+
+**追加したのは13件です**（東京湾6・相模湾6・駿河湾1。合計は5567件→5580件）
+- **chowari の新着7件（11/30）**: 棒面丸のカワハギ、忠彦丸のタチウオとアジ、PALLAS のシーバス、豊漁丸とたいぞう丸のアマダイ、焼津・橋安丸のタチウオ
+- **石田丸 11/30**: アジ65匹、マダイ2.9kg
+- **中根ボート 11/30**: マダイ3kg
+
+**過去の回の取りこぼしも足しました**
+- 石田丸の 11/23・26・27 と中根ボートの 11/26 が未登録でした。石田丸の記録は 11/22、中根ボートは 11/23 で止まっていました。
+- 対象期間より前の分ですが、ページに載っている実際の釣果なので追加しました。各レコードとログには「取りこぼしの補充」と書いてあります。
+- 原因はおそらく、石田丸の一覧ページのURLが更新されても変わらないため、新着に見えなかったことです。今後は本文の日付欄で確認するようログに書きました。
+
+**確認したこと**
+- `data/catch-log.js` は正しい JavaScript として読めます。
+- 重複はなく、魚種はすべて対象魚種リスト内、出典URLの欠けもありません。
+- 書き換えたのは `data/catch-log.js` と `logs/2026-12-01.md` だけです。作業用ファイルは `釣り/` の外の一時フォルダに置きました。
+
+**手を付けていないもの**
+- YouTube は1回検索しましたが、直近の該当動画はありませんでした（例: [相模湾 落し込みサビキ](https://www.youtube.com/watch?v=HnfnMK1JZBE)、[東京湾のタチウオ](https://www.youtube.com/watch?v=Ok0AyLCWLqY)。どちらも日付が合わない）。
+- HIT三浦海岸の新しい Instagram 投稿は、説明文がなく中身が分からないので採用していません。
+- 単体HTMLの作り直しは手順書どおりこのあと `run-collect.ps1` が自動で行うので、ここではしていません。スマホ用ページの更新もこの実行からはできないため、行っていません。
+
+**お願い**: `釣り/` フォルダの直下に、11/13 の事故で残った `hit.html`・`ishiguro.html`・`kameya.html`・`nakane.html`・`ssm.html`・`sunny.html`・`super.html`・`tomiura.html` がまだあります。手順書の決まりで消すのは控えたので、不要でしたら手で削除してください。
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3439819 chars / docs/index.html 3439819 / dist/artifact.html 3439660
+=== 2026-12-01 06:05 end (claude exit 0) ===
