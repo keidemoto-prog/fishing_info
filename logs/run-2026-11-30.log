@@ -63,3 +63,36 @@ Sources (YouTube search, nothing usable):
 build-single: source = 釣果ログ.html
 build-single: all-in-one 3375714 chars / docs/index.html 3375714 / dist/artifact.html 3375555
 === 2026-11-30 06:03 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-11-30 12:00 start ===
+auth: long-lived-token
+I finished the 12:00 collection run and did every step in `収集手順.md`, steps 1 through 9. **34 records were added.**
+
+- **Steps 1–2:** Today is Monday 11/30, but this is the noon run, so the normal window applies (11/29–11/30). The Monday weekend sweep only happens on the 6:00 run, which already did it. I only picked up reports posted after the 6:00 run.
+- **Steps 3–4:**
+  - **釣割 (chowari):** 55 new reports were posted after the 6:00 run. 32 of them became records, all for trips on 11/29 (中潮).
+    - 湾奥 (25): アジ, シロギス, カワハギ, タチウオ, マダイ, サワラ, アマダイ, シーバス (up to 83–85cm) and マゴチ. They come from boats in 金沢八景, 横浜, 本牧, 柴, 羽田, 鮫洲, 鶴見川 and 千葉 寒川.
+    - 三浦 (5): ワラサ from 第十五鈴米丸, カワハギ from 平作丸, 教至丸 and 山下丸, and アジ from 教至丸.
+    - 相模湾 (2): タチウオ from 浅八丸, and マダイ caught as a side catch on 飯岡丸's ヤリイカ boat.
+  - **かめや釣具:** 2 records in 相模湾, a 茅ヶ崎沖 カワハギ and a アマダイ report. Neither post gives a specific day, so both are dated "2026-11" with no weather data.
+  - **Skipped:** reports outside the three bays (外房, 茨城, 愛知, 和歌山, etc.) and fish not on the list (スルメイカ, タコ, フグ, スミイカ, マルイカ).
+  - **Other sources:** none of the other shop blogs had a new catch report. 浜千鳥's new post only says its rental boats close for the season from 12/1. One YouTube search found no recent videos.
+- **Water temperature, weather, wind and waves:** these come from Open-Meteo. I fetched one new point (off 千葉港) and reused values for 11/29 that the earlier runs had already fetched. Because it is same-day data, it may include forecast values.
+- **Steps 5–6:** No new record duplicated an existing one. I updated the last-updated time (`lastUpdated`) to "2026-11-30 12:00" and wrote this run's summary into the run note (`lastRunNote`).
+- **Step 7:** I added a "12:00回" section to `logs/2026-11-30.md` with the pages I checked, what I added and what I skipped.
+- **Step 8:** The data file loads without errors in node and now holds 5511 records (5477 + 34). There are no duplicate IDs or duplicate date/spot/fish entries, and every new record has a source URL and only allowed fish. The only change is 34 new lines plus a header comment and the two updated summary lines, with the file's existing line endings kept.
+- **Step 9:** I stopped there. `run-collect.ps1` rebuilds the HTML pages afterwards.
+
+I only changed `data/catch-log.js` and `logs/2026-11-30.md`. All temporary files went to the system temp folder.
+
+**Two things for you (same as earlier runs):**
+- **Leftover pages:** eight pages from the 11/13 accident are still in the `釣り/` folder: `hit.html`, `ishiguro.html`, `kameya.html`, `nakane.html`, `ssm.html`, `sunny.html`, `super.html` and `tomiura.html`. They aren't breaking anything, but please delete them by hand when you can.
+- **Old September records:** five of them list fish that aren't on the allowed list (1 クロダイ, 4 シマアジ). The rules only allow fixing obvious errors, so I left them. Tell me if you want them corrected.
+
+Sources (YouTube search, nothing usable):
+- [【東京湾】良型爆釣！東京湾のタチウオ【船釣り】](https://www.youtube.com/watch?v=Ok0AyLCWLqY)
+- [【相模湾】今年も青物爆釣！相模湾のイナダ五目](https://www.youtube.com/watch?v=7H6kfQ2Vok0)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3396372 chars / docs/index.html 3396372 / dist/artifact.html 3396213
+=== 2026-11-30 12:06 end (claude exit 0) ===
