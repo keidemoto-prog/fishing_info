@@ -96,3 +96,41 @@ Sources (YouTube search, nothing usable):
 build-single: source = 釣果ログ.html
 build-single: all-in-one 3396372 chars / docs/index.html 3396372 / dist/artifact.html 3396213
 === 2026-11-30 12:06 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-11-30 18:00 start ===
+auth: long-lived-token
+I ran all 9 steps in `収集手順.md` for the 18:00 run on 11/30. **27 new catch records were added**, bringing the total to 5538.
+
+**Steps 1–2:** It's Monday at 18:00. The Friday-to-Monday catch-up only applies to the morning run, so this run covered 11/29–11/30. I only looked at posts that appeared after the 12:00 run.
+
+**Steps 3–4: what was added.** Every record comes from 釣割 (chowari), for trips on 11/30 (小潮, sunny, with the south-west wind picking up in the afternoon).
+
+| Area | Count | Main catches |
+|---|---|---|
+| 湾奥 | 7 | 深川吉野屋: アジ (19–99 per angler), サワラ (up to 87cm) and タチウオ (up to 112cm). Also アジ from 黒川丸 and 村本海事, カワハギ from 黒一丸, and シーバス and サワラ from 林遊船 |
+| 三浦 | 8 | ワラサ from four 松輪 boats (up to 6kg), マダイ from せどおと丸, アオリイカ from 太郎八丸, アマダイ up to 54.5cm from 金重丸, and アジ from 房丸 |
+| 房総 | 5 | カワハギ from 上総湊 (2 boats), 勝山 and 洲崎, plus アカハタ and オオモンハタ from 赤沼丸 |
+| 相模湾 | 7 | アジ, タチウオ and アマダイ from 庄治郎丸, アマダイ and ワラサ from 喜久丸, アジ from まごうの丸 and 志平丸, and アオリイカ from 辰丸 |
+| 駿河湾 | 0 | — |
+
+- **Left out:** ヤリイカ, which isn't on the fish list, and reports from outside the three bays (外房, 茨城, 和歌山 and others).
+- **One correction:** 伝五郎丸's post says ワラサ "3～4cm", which must be a typo, so I recorded it as 3〜4kg.
+- **Other sources:** none of the shop blogs had a new catch report. Kameya's only new post was about オオニベ, which isn't on the list, and one YouTube search found no recent videos.
+- **Not checked:** the Ishiguro (駿河湾) page timed out twice, so the next run should look at it again.
+- **Sea and weather values:** these come from Open-Meteo for 11/30. Because it's same-day data, they may include forecast values.
+
+**Steps 5–8:** No new record duplicates an existing one. I updated the last-updated time and the summary at the top of `data/catch-log.js`. I also added an "18:00回" section to `logs/2026-11-30.md` listing the pages I checked, what I added and what I left out. The data file loads without errors in node, every new record has a source link and only allowed fish, and the file's existing line endings are unchanged.
+
+**Step 9:** I stopped there. `run-collect.ps1` rebuilds the HTML pages next.
+
+I only changed `data/catch-log.js` and `logs/2026-11-30.md`. Temporary files went to the system temp folder.
+
+**One thing for you (same as earlier runs):** eight leftover pages from the 11/13 accident are still in the `釣り/` folder: `hit.html`, `ishiguro.html`, `kameya.html`, `nakane.html`, `ssm.html`, `sunny.html`, `super.html` and `tomiura.html`. They aren't breaking anything, but please delete them by hand when you can.
+
+Sources (YouTube search, nothing usable):
+- [【東京湾奥ショアジギング】１１月もイナダのチャンス継続中！！](https://www.youtube.com/watch?v=kstkSEMLRuE)
+- [11月！東京湾【ボートシーバス】オレンジフィッシングボート](https://www.youtube.com/watch?v=nYUQhR1kA98)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3413301 chars / docs/index.html 3413301 / dist/artifact.html 3413142
+=== 2026-11-30 18:06 end (claude exit 0) ===
