@@ -1,0 +1,29 @@
+﻿
+=== 2026-12-01 00:00 start ===
+auth: long-lived-token
+I ran every step in `収集手順.md` (the collection procedure) for the 2026-12-01 00:00 run. **29 new records** are added to `data/catch-log.js`.
+
+**What was added** (Tokyo Bay 22, Sagami Bay 6, Suruga Bay 1)
+- **Tokyo Bay, Miura side (18):** 五郎丸 タチウオ, アジ and カワハギ, and the 松輪 ワラサ/マダイ boats (あまさけや丸, 浜鈴丸, 新徳丸). Also やまてん丸 アマダイ up to 49cm and 7 SSM浦賀 rental-boat catches: ワラサ, マダイ including one over 60cm, and サワラ.
+- **Tokyo Bay, inner bay (4):** まる八 アジ plus a 60cm ヒラメ, and 村本海事 タイラバ. Also included:
+  - 木更津 Mothership Connection: the post gives no counts.
+  - 瀬川丸: it only says "last weekend", so it is saved as month-only ("2026-11") with no sea data.
+- **Sagami Bay (6):** 優神丸 ブリ up to 8.4kg, 愛正丸 アジ plus a 4kg ヒラメ, and the 片瀬 アマダイ boats.
+- **Suruga Bay (1):** 山大丸 シロアマダイ.
+- Almost all trip dates are 11/30. One SSM catch is from 11/29; it was posted on 11/30 and wasn't in the log yet.
+- Where an article had no water temperature or weather, I filled the nearby-observation fields from Open-Meteo. These are same-day values, so they may include forecast data.
+
+**Checks:** the file loads correctly as JavaScript and now has 5,567 records (5,538 before). There are no duplicate records, every species is on the allowed list, and every record has a source URL. Only the new records and the two summary fields at the top of the file changed, and the original line endings were kept.
+
+The other shop blogs had nothing new in the target area, and one YouTube search found no recent videos. URLs checked, rejected entries and how I classified each area are in `logs/2026-12-01.md`.
+
+**Needs you:** 8 leftover pages from the 11/13 mistake are still in the `釣り/` folder: `hit.html`, `ishiguro.html`, `kameya.html`, `nakane.html`, `ssm.html`, `sunny.html`, `super.html` and `tomiura.html`. The procedure doesn't allow me to delete them, so please delete them by hand. They aren't causing problems right now, but they're the same kind of file that broke the phone page in September.
+
+Sources:
+- [釣割 釣果情報](https://www.chowari.jp/catch/)
+- [SSM浦賀 釣果](https://www.ssm-uraga.jp/fishing)
+- [Open-Meteo](https://open-meteo.com/)
+- YouTube search with no recent matches, for example: [東京湾 タチウオ](https://www.youtube.com/watch?v=Ok0AyLCWLqY) and [相模湾 イナダ五目](https://www.youtube.com/watch?v=1NWhGkz374k&pp=ygUKI-a1heW3nemAsg%3D%3D)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3431390 chars / docs/index.html 3431390 / dist/artifact.html 3431231
+=== 2026-12-01 00:06 end (claude exit 0) ===
