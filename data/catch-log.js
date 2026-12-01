@@ -8,11 +8,13 @@
  *   { obs:"観測地点名", waterTempC, weather, windMS, windDir, waveM, airTempC, time:"YYYY-MM-DD" }
  */
 window.CATCH_LOG_META = {
-  lastUpdated: "2026-12-01 18:00",
-  lastRunNote: "10件追加（東京湾6＝湾奥5・三浦1／相模湾3／駿河湾1）。12:00 回以降の chowari 新着（5366990〜5367149、釣行日 11/30・12/1、小潮）: 湾奥＝黒川丸 ショートイシモチ（カサゴ）、林遊船 サワラ、仁丸 アジ・マダイ・イナワラ、黒川本家（新山下）午前アジ、PLAYFUL FISHING ワラサ・アジ／三浦＝平作丸 五目／相模湾＝八隆丸 コマセ五目、安菜丸 マダイ・イナダ、つね丸 ヒラソウダ／駿河湾＝イシグロ静岡中吉田店 清水港内 カマス・タチウオ。他の店ブログ・YouTube は新着なし"
+  lastUpdated: "2026-12-02 00:00",
+  lastRunNote: "1件追加（東京湾1＝三浦1／相模湾0／駿河湾0）。18:00 回以降の chowari 新着（5367157〜5367244）から 走水 政信丸 12/1 アジ五目（アジ 1〜20・デカアジ、カサゴ・マダイ混じり、小潮）。他は関東外・外房・対象魚種外。店ブログ・YouTube は新着なし"
 };
 
 window.CATCH_LOG = [
+  // ---------- 12-02 0:00回 追加分（chowari） ----------
+  {id: "2026-12-01-wanko-miura-00g001", date: "2026-12-01", area: "wanko-miura", spot: "走水港（横須賀市） 政信丸 アジ船", spotType: "沖-釣り船", method: "アジ五目（走水沖）", species: ["アジ","カサゴ","マダイ"], result: "アジ 23〜42cm 1〜20匹（平均30cm、釣れれば30cmオーバーのデカアジ）／外道 カサゴ・マダイ（他オニカサゴ・イシモチ・クロダイ）", tideName: "小潮", waterTempC: null, waterTempSource: "", weather: "", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（走水沖）", waterTempC: 17.1, weather: "晴れ", windMS: 10.25, windDir: "南西", waveM: 1.36, airTempC: 19.1, time: "2026-12-01"}, sourceName: "政信丸（chowari）", sourceUrl: "https://www.chowari.jp/ship/00861/catch/", note: "choka 5367196。オニカサゴ・イシモチ・クロダイは対象外のため species に入れていない。nearby は当日の Open-Meteo 値（予報値を含む可能性あり）"},
   // ---------- 12-01 18:00回 追加分（chowari・イシグロ） ----------
   {id: "2026-12-01-sagami-18f001", date: "2026-12-01", area: "sagami", spot: "小田原新港（小田原市） 八隆丸", spotType: "沖-釣り船", method: "コマセ五目", species: ["イナダ","アマダイ","マダイ","カサゴ","サバ","イワシ"], result: "イナダ 28〜42cm 0〜3匹／アマダイ・マダイ・カサゴ・サバ・ウルメイワシ混じり（他アカボラ・イトヨリ・ホウボウ。朝から風の中）", tideName: "小潮", waterTempC: null, waterTempSource: "", weather: "", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（小田原沖）", waterTempC: 18.5, weather: "晴れ", windMS: 5.92, windDir: "南西", waveM: 0.94, airTempC: 21.3, time: "2026-12-01"}, sourceName: "八隆丸（chowari）", sourceUrl: "https://www.chowari.jp/ship/00813/catch/", note: "choka 5367135。ウルメイワシはイワシとして扱った。nearby は当日の Open-Meteo 値（予報値を含む可能性あり）"},
   {id: "2026-12-01-aoku-18f002", date: "2026-12-01", area: "aoku", spot: "金沢八景平潟（横浜市） 金沢八景 黒川丸", spotType: "沖-釣り船", method: "ショートイシモチ", species: ["カサゴ"], result: "イシモチ 23〜33cm 2〜10匹（30cm前後の良型主体）／良型カサゴ多数交じり", tideName: "小潮", waterTempC: null, waterTempSource: "", weather: "", windMS: null, windDir: "南西", airTempC: null, nearby: {obs: "Open-Meteo（金沢八景沖）", waterTempC: 17.3, weather: "晴れ", windMS: 11.04, windDir: "南西", waveM: 1.36, airTempC: 19.2, time: "2026-12-01"}, sourceName: "金沢八景 黒川丸（chowari）", sourceUrl: "https://www.chowari.jp/ship/00150/catch/", note: "choka 5367134。イシモチは対象外のため species はカサゴのみ。windDir は本文「南西の強く」から。nearby は当日の Open-Meteo 値（予報値を含む可能性あり）"},

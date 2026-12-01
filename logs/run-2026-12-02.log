@@ -1,0 +1,23 @@
+﻿
+=== 2026-12-02 00:00 start ===
+auth: long-lived-token
+`収集手順.md` の手順1〜9を最後まで実行しました。12/2 0:00回で、新しく追加した釣果は1件です。
+
+- **追加した1件**: 東京湾口・走水の政信丸、12/1（小潮）のアジ五目です。アジは23〜42cmで1人1〜20匹、平均30cm。カサゴとマダイも混じっていました。
+- **対象期間**: 水曜の通常回なので、12/1〜12/2 に出た新しい釣果を探しました。
+- **見た情報源**: 釣割には前回の18:00回以降に30件の新着がありましたが、使えたのは政信丸だけです。残りは茨城・外房・関西などの対象エリア外か、ハゼなど対象外の魚でした。船宿・釣具店のブログ10か所と YouTube 検索1回では新着はありませんでした。
+- **データの更新**: `data/catch-log.js` の先頭に追加し、最終更新を「2026-12-02 00:00」にしました。JavaScript として読み込めることを確認済みで、件数は 5623件 → 5624件、重複はありません。
+- **ログ**: `logs/2026-12-02.md` に、見たURL・使わなかった理由・海況の取得元を書きました。
+- **一体型HTML（`tsuriha_all-in-one.html` など）とスマホ用ページ**: 一体型HTMLは手順どおり、このあと `run-collect.ps1` が自動で作り直します。スマホ用ページの更新はこの自動実行からはできないので、README の「スマホで見る」の方法で別に更新する必要があります。
+
+**お願い**: `釣り/` フォルダの直下に、11/13 の事故で残ったファイルが8つ（`hit.html` `ishiguro.html` `kameya.html` `nakane.html` `ssm.html` `sunny.html` `super.html` `tomiura.html`）まだあります。収集手順ではこのフォルダに作ってはいけないファイルで、前にも同じような残りファイルがスマホ用ページを壊したことがあります。私は今回も消していないので、エクスプローラーで手で削除してください。
+
+Sources:
+- [yutura.net](https://yutura.net/channel/37296/video/C4rwO42njOc/)
+- [tsurihack.com/9095](https://tsurihack.com/9095)
+- [tsurihack.com/9104](https://tsurihack.com/9104)
+- [fish.shimano.com 船釣り探見](https://fish.shimano.com/ja-JP/content/fishingstyle/article/fune_tanken/index.html)
+- [chibanippo.co.jp 釣果](https://www.chibanippo.co.jp/fishing/chouka?page=1)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3467319 chars / docs/index.html 3467319 / dist/artifact.html 3467160
+=== 2026-12-02 00:02 end (claude exit 0) ===
