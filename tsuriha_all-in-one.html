@@ -137,11 +137,14 @@
  *   { obs:"観測地点名", waterTempC, weather, windMS, windDir, waveM, airTempC, time:"YYYY-MM-DD" }
  */
 window.CATCH_LOG_META = {
-  lastUpdated: "2026-12-02 00:00",
-  lastRunNote: "1件追加（東京湾1＝三浦1／相模湾0／駿河湾0）。18:00 回以降の chowari 新着（5367157〜5367244）から 走水 政信丸 12/1 アジ五目（アジ 1〜20・デカアジ、カサゴ・マダイ混じり、小潮）。他は関東外・外房・対象魚種外。店ブログ・YouTube は新着なし"
+  lastUpdated: "2026-12-02 06:00",
+  lastRunNote: "2件追加（東京湾0／相模湾1／駿河湾1）。0:00 回以降の chowari 新着（5367275〜5367334）から 早川 隠徳丸 12/1 ワラサ〜ブリ 8kg・イナダ・ショゴ・マダイ、焼津 橋安丸 12/1 朝帰りタチウオ 23〜63本・本サワラ混じり（小潮）。他は関東外・外房・対象魚種外。店ブログ・YouTube は新着なし"
 };
 
 window.CATCH_LOG = [
+  // ---------- 12-02 6:00回 追加分（chowari） ----------
+  {id: "2026-12-01-sagami-06b001", date: "2026-12-01", area: "sagami", spot: "早川漁港（小田原市） 隠徳丸", spotType: "沖-釣り船", method: "青物ほか（釣法の記載なし）", species: ["ワラサ","ブリ","イナダ","ショゴ","マダイ","サバ"], result: "ワラサ〜ブリ 8kgサイズ キャッチ／イナダ・ショゴ・マダイ・サバ（ほか小型）はリリース多数", tideName: "小潮", waterTempC: null, waterTempSource: "", weather: "", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（小田原沖）", waterTempC: 18.5, weather: "晴れ", windMS: 5.92, windDir: "南西", waveM: 0.94, airTempC: 21.3, time: "2026-12-01"}, sourceName: "隠徳丸（chowari）", sourceUrl: "https://www.chowari.jp/ship/00820/catch/", note: "choka 5367334。数の記載はなし。nearby は 12/1 18:00 回で取得した当日の Open-Meteo 値（予報値を含む可能性あり）"},
+  {id: "2026-12-01-suruga-06b002", date: "2026-12-01", area: "suruga", spot: "焼津小川港（焼津市） 橋安丸 朝帰りタチウオ", spotType: "沖-釣り船", method: "朝帰りタチウオ（餌・ジギング）", species: ["タチウオ","サワラ"], result: "タチウオ F2.5〜5 餌 23〜52本・餌とジギング 32〜63本（終始食いが続いた）／本サワラ混じり", tideName: "小潮", waterTempC: null, waterTempSource: "", weather: "", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（焼津沖）", waterTempC: 17.9, weather: "晴れ", windMS: 10.7, windDir: "西", waveM: 1.14, airTempC: 20.0, time: "2026-12-01"}, sourceName: "橋安丸（chowari）", sourceUrl: "https://www.chowari.jp/ship/01719/catch/", note: "choka 5367327。釣行日は chowari 表記の 12/1（朝帰り便）。お客様名は記録しない。nearby は当日の Open-Meteo 値（予報値を含む可能性あり）"},
   // ---------- 12-02 0:00回 追加分（chowari） ----------
   {id: "2026-12-01-wanko-miura-00g001", date: "2026-12-01", area: "wanko-miura", spot: "走水港（横須賀市） 政信丸 アジ船", spotType: "沖-釣り船", method: "アジ五目（走水沖）", species: ["アジ","カサゴ","マダイ"], result: "アジ 23〜42cm 1〜20匹（平均30cm、釣れれば30cmオーバーのデカアジ）／外道 カサゴ・マダイ（他オニカサゴ・イシモチ・クロダイ）", tideName: "小潮", waterTempC: null, waterTempSource: "", weather: "", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（走水沖）", waterTempC: 17.1, weather: "晴れ", windMS: 10.25, windDir: "南西", waveM: 1.36, airTempC: 19.1, time: "2026-12-01"}, sourceName: "政信丸（chowari）", sourceUrl: "https://www.chowari.jp/ship/00861/catch/", note: "choka 5367196。オニカサゴ・イシモチ・クロダイは対象外のため species に入れていない。nearby は当日の Open-Meteo 値（予報値を含む可能性あり）"},
   // ---------- 12-01 18:00回 追加分（chowari・イシグロ） ----------
