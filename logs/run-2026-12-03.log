@@ -30,3 +30,27 @@ Sources:
 build-single: source = 釣果ログ.html
 build-single: all-in-one 3521904 chars / docs/index.html 3521904 / dist/artifact.html 3521745
 === 2026-12-03 00:05 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-03 06:00 start ===
+auth: long-lived-token
+I ran all 9 steps in `収集手順.md` for the 06:00 run on 2026-12-03. **No new catches were added this time.**
+
+**What I checked (12/2–12/3):**
+- **Chowari:** only 4 new reports since the midnight run, all outside the target areas (Wakayama, Akashi, Awaji, Itoshima).
+- **Fishing-boat and shop blogs:** nothing new from 石田丸, かめや, 中根ボート, SSM浦賀, 浜千鳥, サニーサイド, 富浦 or スーパーフィッシング. 浜千鳥 only posted that its rental boats stopped running on 12/1.
+- **イシグロ:** the site was down ("Temporarily Unavailable"), so I couldn't read it.
+- **HIT三浦海岸:** there is a new Instagram post from 12/2, but I couldn't get its caption, so the date and fish are unknown. I skipped it rather than guess, and the next run should check it again.
+- **YouTube and TSURINEWS searches:** nothing new for December.
+
+**Files changed:**
+- In `data/catch-log.js`, only the update time and run note changed. The file still loads as valid JavaScript, with 5,710 records and no duplicate IDs.
+- I added a 06:00 section with the URLs and findings to `logs/2026-12-03.md`.
+- I didn't create any new files in `釣り/`. Scratch work went to a temporary folder.
+
+**Needs you:** eight leftover pages from the 11/13 incident are still in `釣り/`: `hit.html`, `ishiguro.html`, `kameya.html`, `nakane.html`, `ssm.html`, `sunny.html`, `super.html` and `tomiura.html`. They don't break the build, but please delete them yourself. I left them alone because the rules only let me write to `data/catch-log.js` and `logs/`.
+
+Searches that turned up nothing usable: [chibanippo.co.jp](https://www.chibanippo.co.jp/fishing/chouka?page=1), [excite TSURINEWS list](https://www.excite.co.jp/news/source/Tsurinews/?p=2), [tsurihack.com/9104](https://tsurihack.com/9104)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3521732 chars / docs/index.html 3521732 / dist/artifact.html 3521573
+=== 2026-12-03 06:03 end (claude exit 0) ===
