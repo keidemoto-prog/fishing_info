@@ -1,0 +1,40 @@
+﻿
+=== 2026-12-04 00:00 start ===
+auth: long-lived-token
+
+=== 2026-12-04 06:00 start ===
+auth: long-lived-token
+I ran every step (1–9) of `収集手順.md`, the daily catch-collection procedure, for the 06:00 run on Friday 12/4.
+
+**What was added: 18 new catch records**
+- **Tokyo Bay, 5:** cutlassfish (タチウオ) from Shin-Yasuura, filefish (カワハギ) and horse mackerel (アジ) from Kamoi, red sea bream and young yellowtail (マダイ・ワラサ) from Matsuwa, and flounder (ヒラメ) from Ebitori River.
+- **Sagami Bay, 6:** bigfin reef squid (アオリイカ) from Usami and Atami, yellowtail (ブリ) from Oiso, tilefish (アマダイ) from Katase, and filefish plus amberjack (カンパチ) from Usami.
+- **Suruga Bay, 7:**
+  - Three boat catches: cutlassfish from Yaizu-Ogawa, white tilefish from Yaizu, and horse mackerel and tilefish from Kuryo.
+  - Four shore and kayak catches: squid from Numazu (two posts), a grouper (オオモンハタ) from a kayak off Toi, and horse mackerel from Shimizu port.
+- 14 came from the boat-booking site chowari (fishing date 12/3) and 4 from the Ishiguro and Kameya tackle-shop posts (fishing date 12/2).
+
+**Sources with nothing new**
+- Ishidamaru did not go out on 12/3 because of the forecast.
+- Nakane Boat, SSM Uraga, Hamachidori, Sunnyside, Tomiura and Super Fishing had no new posts.
+- HIT Miura-kaigan has a new Instagram post, but it has no caption, so I couldn't read the date or fish. I skipped it.
+- The YouTube and TSURINEWS searches found no December reports.
+
+**Checks**
+- The data file `data/catch-log.js` still loads correctly: 5,768 → 5,786 records.
+- None of the 18 new records duplicates an existing one, all their fish are on the target list, and all have a source link.
+- Water temperature, weather and waves come from Open-Meteo, a free weather data service. Values for 12/3 may still be partly forecast.
+- The run log is in `logs/2026-12-04.md`. Temporary files went to a separate work folder, not into `釣り/`.
+- As step 9 says, `run-collect.ps1` rebuilds the phone page afterwards, so I didn't touch it.
+
+**Two things for you**
+1. **The midnight run did nothing.** Its log has only a start line, with no records added and no notes. I don't know why.
+2. **Please delete 8 leftover files by hand.** They are `hit.html`, `ishiguro.html`, `kameya.html`, `nakane.html`, `ssm.html`, `sunny.html`, `super.html` and `tomiura.html`, directly inside the `釣り/` folder, left over from the 11/13 mishap. The procedure doesn't let me change that folder, so I left them. They aren't affecting the display, but please select all 8 in File Explorer and delete them.
+
+Pages from the web searches (none were used):
+- [Chiba Nippo catch reports](https://www.chibanippo.co.jp/fishing/chouka?page=1)
+- [TSURINEWS article list (excite)](https://www.excite.co.jp/news/source/Tsurinews/?p=2)
+- [Kanagawa Prefecture fisheries report, November](https://www.pref.kanagawa.jp/documents/109725/wadai2026-11.pdf)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3569092 chars / docs/index.html 3569092 / dist/artifact.html 3568933
+=== 2026-12-04 06:04 end (claude exit 0) ===
