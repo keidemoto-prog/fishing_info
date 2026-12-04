@@ -74,3 +74,31 @@ Search results I looked at (none were used):
 build-single: source = 釣果ログ.html
 build-single: all-in-one 3578717 chars / docs/index.html 3578717 / dist/artifact.html 3578558
 === 2026-12-04 12:04 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-04 18:00 start ===
+auth: long-lived-token
+I finished every step (1–9) in `収集手順.md` for the 18:00 run on 2026-12-04 (Friday, so the target period was 12/3–12/4).
+
+**What was added: 37 records** (東京湾 15, 相模湾 22, 駿河湾 0)
+- **chowari: 27 records.** 25 are trips on 12/4 (若潮) and 2 are trips on 12/3 (長潮). They include 伝五郎丸 ワラサ (30 fish for the boat), 庄治郎丸 タチウオ (45–48 on lures), 政信丸 アジ五目, and a 100cm ブリ from ゴーゴーガイドサービス.
+- **サニーサイド: 10 records.** The shop posted these today, but the trips were on 11/15–11/29 (rental boats off 葉山 and 佐島). The log only had their reports up to 11/14, so none are duplicates.
+- **Other sources:** none of the other shop blogs had anything new. Ishiguro's four new posts are all in Aichi and Gifu, outside the three bays. Searches on YouTube and TSURINEWS found nothing new for December.
+
+**Checks (step 8):** `data/catch-log.js` loads in node and now has 5,838 records (5,801 + 37). There are no duplicate IDs and no duplicate date + spot + species combinations, every fish is on the allowed species list, and every record has a source URL. The only change to the file is the 38 new lines plus the two updated META lines, and the original line endings are kept. Notes for this run are appended to `logs/2026-12-04.md`.
+
+**Caveats:**
+- Most nearby sea and weather values come from Open-Meteo. For today's and yesterday's trips they may include forecast values rather than measurements.
+- I did not rebuild the single-file HTML pages; step 9 leaves that to `run-collect.ps1` after this run.
+
+**Something you need to do:** eight leftover files from the 11/13 incident (`hit.html`, `ishiguro.html`, `kameya.html`, `nakane.html`, `ssm.html`, `sunny.html`, `super.html`, `tomiura.html`) are still sitting directly in the `釣り` folder. The rules don't let me delete files there, so please delete them by hand in Explorer. All my working files went to a temporary folder outside `釣り` (`%TEMP%\t1204c`).
+
+Sources:
+- [こじTV (yutura)](https://yutura.net/channel/37296/video/C4rwO42njOc/)
+- [Shimano 船探検](https://fish.shimano.com/ja-JP/content/fishingstyle/article/fune_tanken/index.html)
+- [千葉日報 釣果](https://www.chibanippo.co.jp/fishing/chouka?page=1)
+- [TSURINEWS 記事一覧 (excite)](https://www.excite.co.jp/news/source/Tsurinews/?p=2)
+- [TSURINEWS スミイカ記事](https://www.excite.co.jp/news/article/Tsurinews_tsurinews233800/)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3601739 chars / docs/index.html 3601739 / dist/artifact.html 3601580
+=== 2026-12-04 18:06 end (claude exit 0) ===
