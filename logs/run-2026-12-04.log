@@ -38,3 +38,39 @@ Pages from the web searches (none were used):
 build-single: source = 釣果ログ.html
 build-single: all-in-one 3569092 chars / docs/index.html 3569092 / dist/artifact.html 3568933
 === 2026-12-04 06:04 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-04 12:00 start ===
+auth: long-lived-token
+I'm Claude, running on this PC with access to the vault files. The 12:00 run for 2026-12-04 is finished: **15 new catch records** were added to `data/catch-log.js`.
+
+**What was added** (all fishing date 12/3)
+- **Tokyo Bay, 13 records:**
+  - Inner bay, 5: Kazuhiko-maru (sillago, 59–128), Esamasa (filefish), Kamoshita-maru (red sea bream), Minami Tsurifune (rockfish), Playful Fishing (rockfish).
+  - Miura side, 7: Minosuke-maru and Yamashita-maru (tilefish and filefish), Yamaten-maru (filefish), Heisaku-maru (mixed catch), Kyoshi-maru (horse mackerel, 20–95).
+  - Boso side, 1: Toyokuni-maru (red sea bream, 7 fish).
+- **Sagami Bay, 1:** Sagami River, sea bass 31–75 cm, 3 fish (Kameya Hiratsuka shop).
+- **Suruga Bay, 1:** Kano River mouth in Numazu, sea bass 70 cm (Kameya Fuji shop).
+
+**Sources with nothing usable**
+- Ishidamaru did not go out on 12/3.
+- Ishiguro's one new post is from Tsuruga, outside the three bays.
+- Nakane Boat, SSM Uraga, Hamachidori, Sunnyside, Tomiura, Super Fishing and HIT Miura-kaigan had no new posts.
+- The YouTube and TSURINEWS web searches found no December reports.
+
+**Checks**
+- The data file loads correctly: 5,786 → 5,801 records.
+- None of the 15 new records duplicates an existing one, every fish is on the target list, and every record has a source link.
+- Sea temperature, weather and waves come from Open-Meteo, a free weather data service. Values for 12/3 may still be partly forecast.
+- The run notes are in `logs/2026-12-04.md`. Temporary work files went to a separate folder in Temp, not into `釣り/`.
+- As the instructions say, `run-collect.ps1` rebuilds the phone page and the single-file pages afterwards, so I didn't touch them.
+
+**One thing for you:** 8 leftover files from the 11/13 mishap are still directly inside the `釣り/` folder: `hit.html`, `ishiguro.html`, `kameya.html`, `nakane.html`, `ssm.html`, `sunny.html`, `super.html` and `tomiura.html`. The instructions only let me edit the data file and the logs, so I left them. Please select all 8 in File Explorer and delete them.
+
+Search results I looked at (none were used):
+- [Chiba Nippo catch reports](https://www.chibanippo.co.jp/fishing/chouka?page=1)
+- [Kanagawa Prefecture fisheries report, November 2026](https://www.pref.kanagawa.jp/documents/109725/wadai2026-11.pdf)
+- [TSURINEWS article list (Excite)](https://www.excite.co.jp/news/source/Tsurinews/?p=2)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3578717 chars / docs/index.html 3578717 / dist/artifact.html 3578558
+=== 2026-12-04 12:04 end (claude exit 0) ===
