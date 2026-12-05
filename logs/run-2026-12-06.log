@@ -22,3 +22,31 @@ They are not in git, but a stray file like these once broke the phone page for t
 build-single: source = 釣果ログ.html
 build-single: all-in-one 3682577 chars / docs/index.html 3682577 / dist/artifact.html 3682418
 === 2026-12-06 00:04 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-06 06:00 start ===
+auth: long-lived-token
+The 12/6 06:00 collection run is done. I followed every step (1–9) in `収集手順.md`, and **10 new catch records were added** to `data/catch-log.js`.
+
+**What was added** (target period 12/5–12/6):
+
+| Area | Count | Breakdown |
+|---|---|---|
+| 東京湾 | 5 | 湾奥: えさ政 カワハギ, PALLAS シーバス, TARGET ナイトシーバス 37匹 / 三浦: HIT三浦海岸 ワラサ 70cm・マダイ・カワハギ 26匹 / 房総: 利八丸 アオリイカ |
+| 相模湾 | 3 | 五エム丸 アオリイカ・カワハギ, たいぞう丸 アマダイ 最大48.5cm |
+| 駿河湾 | 2 | 魚磯丸 オオモンハタ 1.9kg, かめや小田原店「沼津の堤防でアオリイカ」 |
+
+- The かめや article has no fishing date, so it's stored as month-only ("2026-12") with no nearby observations, as the procedure says.
+- I filled in near-site water temperature and weather from Open-Meteo for 葉山沖, 羽田沖, 千葉港沖 and 久料沖. Those values may include forecast data.
+- The other shop blogs had nothing new. The two searches for YouTube and TSURINEWS ([search 1](https://yutura.net/channel/37296/video/C4rwO42njOc/), [search 2](https://www.excite.co.jp/news/source/Tsurinews/?p=2)) found no December posts.
+- **Checks:** the file loads correctly in Node, now with 5,976 records. There are no duplicates, all species are on the target list, and every record has a source URL. I added a "06:00 回" section to `logs/2026-12-06.md`.
+- I put all temporary files outside the `釣り/` folder (in `%TEMP%\t1206b`), as the rules require.
+
+**Please delete some leftover files by hand.** 23 stray files from earlier runs are still sitting directly in `釣り/`:
+- From 11/13: `hit.html`, `ishiguro.html`, `kameya.html`, `nakane.html`, `ssm.html`, `sunny.html`, `super.html`, `tomiura.html`
+- From 12/5: nine `s_*.html` files, plus the `m_*.json` and `w_*.json` files (six in total)
+
+They aren't saved in git yet, but a similar stray file broke the phone page for three days in September. I didn't delete them myself because the procedure only lets me change `data/catch-log.js` and `logs/`.
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3688835 chars / docs/index.html 3688835 / dist/artifact.html 3688676
+=== 2026-12-06 06:03 end (claude exit 0) ===
