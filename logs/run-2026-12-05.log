@@ -60,3 +60,29 @@ auth: long-lived-token
 build-single: source = 釣果ログ.html
 build-single: all-in-one 3617558 chars / docs/index.html 3617558 / dist/artifact.html 3617399
 === 2026-12-05 06:05 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-05 12:00 start ===
+auth: long-lived-token
+I ran all 9 steps in `収集手順.md` for the 12:00 run (Saturday, covering 12/4–12/5) and added **24 records**: 15 in Tokyo Bay, 9 in Sagami Bay and 0 in Suruga Bay. The file still loads correctly as JavaScript.
+
+**What was added**
+- **23 from chowari:** 22 trips on 12/4 and 1 on 12/5.
+  - **Tokyo Bay, inner (12):**
+    - 林遊船: サゴシ and ワラサ on 12/5.
+    - 深川 吉野屋: three boats (アジ, サワラ, タチウオ).
+    - 新明丸 (マゴチ), 打木屋 (アジ) and 三喜丸 (アジ, 41–160 fish).
+    - 弁天屋: five boats.
+  - **Tokyo Bay, Miura side (2):** やまてん丸 カワハギ and アマダイ (white amadai up to 53cm).
+  - **Sagami Bay (9):** 五エム丸, 邦丸 大磯, まごうの丸, 福栄丸, 豊幸丸 and 安菜丸 網代.
+- **1 from SSM浦賀:** アオリイカ, 3 squid on 12/4. This is the 15th Tokyo Bay record. The boat didn't publish the exact spot, so I recorded the area from the post's category.
+- **Sea and weather data:** these posts don't include water temperature or weather, so I filled them from Open-Meteo. I fetched 7 nearby points and reused 6 values already saved for 12/4. Today's values may still include forecast data.
+
+**Not added:** ヤリイカ, マダコ and フグ posts, because those fish aren't on the target list; 邦丸's early-morning post, which repeats the same trip; and boats outside the three bays. The other shop and boat blogs had nothing new, and the YouTube and TSURINEWS searches found no December posts.
+
+**Checks:** there are now 5,887 records (5,863 + 24). I confirmed no repeated IDs, no duplicate trips, only fish from the target list, and a source link on every record. I wrote the URLs I checked and my decisions at the top of `logs/2026-12-05.md`, and updated `CATCH_LOG_META` with the time and a one-line summary. As step 9 says, I stopped there; `run-collect.ps1` rebuilds the single-file HTML pages afterwards.
+
+**Please delete these 8 old files yourself:** `hit.html`, `ishiguro.html`, `kameya.html`, `nakane.html`, `ssm.html`, `sunny.html`, `super.html` and `tomiura.html`. They are leftover page copies in the `釣り/` folder from a mistake on 11/13. Pages saved there like this have broken the phone page before. I didn't delete them myself. I made no new files in `釣り/`; my working files are in a temporary folder outside it.
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3632673 chars / docs/index.html 3632673 / dist/artifact.html 3632514
+=== 2026-12-05 12:04 end (claude exit 0) ===
