@@ -86,3 +86,33 @@ I ran all 9 steps in `収集手順.md` for the 12:00 run (Saturday, covering 12/
 build-single: source = 釣果ログ.html
 build-single: all-in-one 3632673 chars / docs/index.html 3632673 / dist/artifact.html 3632514
 === 2026-12-05 12:04 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-05 18:00 start ===
+auth: long-lived-token
+I ran all 9 steps of `収集手順.md` for this evening's run (18:00, Saturday 12/5). It added **48 new catch records** to `data/catch-log.js`.
+
+**What was added** (fishing dates 12/4 and 12/5):
+
+| Area | Records |
+|---|---|
+| 東京湾 (Tokyo Bay) | 29 (inner bay 10, Miura side 14, Boso side 5) |
+| 相模湾 (Sagami Bay) | 18 |
+| 駿河湾 (Suruga Bay) | 1 |
+
+- **Sources:** 44 came from boat reports on chowari, 3 from SSM浦賀 (12/5 trips) and 1 from かめや 平塚店 (12/4 surf マゴチ, 42–51cm, 2 fish).
+- **Nothing new from:** 石田丸, 中根ボート, HIT三浦海岸, 浜千鳥, 富浦, スーパーフィッシング and サニーサイド. The YouTube and TSURINEWS searches also found nothing new.
+- **Not recorded:** イシグロ's one new post is a ヒラスズキ from 南伊豆, which is outside the area and not on the species list. Squid (ヤリイカ), octopus, クロムツ and anything from 外房, 茨城 or other prefectures were also left out, as the rules require.
+- **Sea and weather values:** Water temperature, weather, wind and waves for 12/5 came from Open-Meteo for each spot. These may include forecast values.
+
+**Checks (all passed):**
+- `catch-log.js` still loads as valid JavaScript and now has 5,935 records (5,887 + 48).
+- There are no duplicate IDs and no duplicate date + spot + species combinations.
+- Every species is on the target list, every record has a source URL, and the line endings match the existing file.
+
+The notes for this run (URLs checked, what was skipped and why) are at the top of `logs/2026-12-05.md`. I didn't create any new files in `釣り/`; my working files are in a temporary folder outside the vault. I left the phone page (Artifact) alone, as step 9 says. `run-collect.ps1` rebuilds the single-file HTML automatically after this.
+
+**One thing for you:** 8 leftover files from the 11/13 incident are still sitting in the `釣り/` folder: `hit.html`, `ishiguro.html`, `kameya.html`, `nakane.html`, `ssm.html`, `sunny.html`, `super.html` and `tomiura.html`. The rules don't let me delete files there. Please delete them by hand when you can: open the `釣り` folder in Explorer, select those 8 files and press Delete.
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3663177 chars / docs/index.html 3663177 / dist/artifact.html 3663018
+=== 2026-12-05 18:07 end (claude exit 0) ===
