@@ -1,0 +1,24 @@
+﻿
+=== 2026-12-06 00:00 start ===
+auth: long-lived-token
+I ran all 9 steps of `収集手順.md` for the 12/6 00:00 run and added **31 new catch records** to `data/catch-log.js`.
+
+**Added (target period 12/5–12/6, Sunday):**
+- **By area:** 東京湾 17 (湾奥 5, 三浦 9, 房総 3), 相模湾 12, 駿河湾 2.
+- **By source:**
+  - 29 from 釣割 (chowari), all 12/5 trips (中潮).
+  - 1 from イシグロ伊東店: 12/4, 川奈いるか浜, アオリイカ, ソウダガツオ and ショゴ.
+  - 1 from かめや清水店: 12/4, 三保サーフ, アオリイカ.
+- **No new catches:** the other shop and boat blogs. SSM浦賀's 12/5 posts were already added last run.
+- **Searches:** one YouTube search and one TSURINEWS search found nothing from December. Results came from [chibanippo](https://www.chibanippo.co.jp/fishing/chouka?page=1), [tsurihack](https://tsurihack.com/9104) and the [excite TSURINEWS list](https://www.excite.co.jp/news/source/Tsurinews/?p=2), none of them current.
+
+**Checks:** the file loads correctly with node and now has 5,966 records (5,935 + 31). There are no duplicate IDs or date+spot+species duplicates. Every species is on the allowed list, every record has a source URL, and every record has nearby sea and weather values. Some of those values come from Open-Meteo and may include forecasts. `lastUpdated` and `lastRunNote` are updated, and the details are in `logs/2026-12-06.md`. Rebuilding the single-file pages and pushing to git is left to `run-collect.ps1`, as the instructions say.
+
+**Files you need to delete yourself:** loose files are still sitting directly in the `釣り` folder:
+- From the 11/13 incident: `hit.html`, `ssm.html` and the other `*.html` pages.
+- From the 12/5 06:00 run: `s_*.html`, `m_*.json` and `w_*.json`. That run's log says it moved them away, but they are still there.
+
+They are not in git, but a stray file like these once broke the phone page for three days. I didn't delete them because the instructions only let me change the data file and `logs/`, so please remove them by hand. I made no new files in that folder; my working files are in a temp folder.
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3682577 chars / docs/index.html 3682577 / dist/artifact.html 3682418
+=== 2026-12-06 00:04 end (claude exit 0) ===
