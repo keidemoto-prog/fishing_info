@@ -91,3 +91,30 @@ auth: long-lived-token
 build-single: source = 釣果ログ.html
 build-single: all-in-one 3719106 chars / docs/index.html 3719106 / dist/artifact.html 3718947
 === 2026-12-06 12:05 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-06 18:00 start ===
+auth: long-lived-token
+I ran every step in `収集手順.md` (the 18:00 run for 2026-12-06), and 24 new catch records are now in the log.
+
+**What was added** (all from chowari, fishing day 12/6, tide 中潮):
+- **東京湾 (18):** 7 in 湾奥 and 11 on the 三浦 side.
+  - 湾奥: 林遊船 (シーバス, サワラ), 入舟 (サワラ), 黒一丸 (カワハギ, 2 boats), 仁丸 (アジ), SEAKURO (シーバス).
+  - 三浦: 大松丸, 成銀丸, 正海丸, 房丸, 政信丸, 健洋丸, 孫武丸, 鈴茂丸, 金重丸.
+- **相模湾 (6):** 八隆丸 (アオリイカ), 庄治郎丸 (五目, タチウオ, アマダイ), 島きち丸 (カワハギ, アマダイ).
+- **駿河湾:** none this time.
+- Almost every boat came in early (between 10:00 and 13:00) because of strong southwest wind.
+- Each record has the 12/6 water temperature, weather, wind and waves from Open-Meteo. These values may be partly forecast rather than measured.
+
+**Sources with nothing new:** 石田丸, 中根ボート, 浜千鳥, SSM浦賀, HIT三浦海岸, 富浦, スーパーフィッシング, サニーサイド, イシグロ and かめや had nothing new I could use. かめや only had ワカサギ and イシグロ only had ヒラスズキ, and neither fish is on the list. The YouTube and TSURINEWS searches also found no December posts.
+
+**Checks:** `data/catch-log.js` loads as valid JavaScript with 6,049 records (6,025 + 24). There are no duplicates, every fish is on the allowed list, and every record has a source link and observation values. While writing, I briefly doubled some line endings; I redid the insert from the saved version, so only the new lines changed. The notes for this run are at the top of `logs/2026-12-06.md`.
+
+**For you to do:** there are still leftover scraped files directly in the `釣り/` folder that should be deleted by hand: `hit/ishiguro/kameya/nakane/ssm/sunny/super/tomiura.html` from 11/13, plus `s_*.html`, `m_*.json` and `w_*.json` from 12/5. I didn't delete them, and this run didn't create any new files there. They aren't in git, but they could confuse `build-single.ps1`.
+
+Searches run:
+- [yutura.net](https://yutura.net/channel/37296/video/C4rwO42njOc/), [chibanippo](https://www.chibanippo.co.jp/fishing/chouka?page=1), [anglers.jp](https://anglers.jp//catches/6366013) — none were from December 2026
+- [TSURINEWS list (excite)](https://www.excite.co.jp/news/source/Tsurinews/?p=2), [tsurihack](https://tsurihack.com/8729) — none were in-area December catch reports
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3734045 chars / docs/index.html 3734045 / dist/artifact.html 3733886
+=== 2026-12-06 18:04 end (claude exit 0) ===
