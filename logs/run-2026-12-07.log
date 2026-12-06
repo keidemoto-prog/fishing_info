@@ -20,3 +20,41 @@ Sources: [chowari 釣果](https://www.chowari.jp/catch/), [中根ボート blog]
 build-single: source = 釣果ログ.html
 build-single: all-in-one 3746127 chars / docs/index.html 3746127 / dist/artifact.html 3745968
 === 2026-12-07 00:04 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-07 06:00 start ===
+auth: long-lived-token
+`収集手順.md` の手順1〜9をすべて実行しました（12/7 月曜 06:00 の回）。月曜の朝の回なので、対象期間は12/4〜12/7（金〜月）にしました。
+
+**今回追加したのは2件で、どちらも相模湾です**（東京湾・駿河湾は0件）。
+- **藤八丸（小田原新港）12/6 コマセ五目**：アジ 25〜35cm 2〜10匹、サバ 0〜5匹、イナダ 0〜1匹。風で11時に早上がり。出典は釣割(chowari)です。
+- **石田丸（早川港）12/5**：マアジ 20〜28cm で一番釣った人が30匹、マダイ 1.6kg 51cm と 42cm、タチウオ 1本。天候は曇りのち晴れ。
+
+**新着がなかった情報源**
+- 釣割には前回より新しい投稿が8件ありました。藤八丸の1件以外は、マダコ（対象外の魚）か、外房・茨城・兵庫・福岡の船（対象外の地域）でした。
+- 中根ボート・浜千鳥・SSM浦賀・HIT三浦海岸・スーパーフィッシング・富浦・サニーサイドは、前回から新しい投稿がないか、あっても記録済みでした。
+- イシグロとかめやの新しい投稿は、南伊豆のヒラスズキと山中湖のワカサギで、どちらも対象外でした。
+- YouTube と TSURINEWS は Web 検索しましたが、12月の新しい釣果は見つかりませんでした。
+
+**確認したこと**
+- `data/catch-log.js` が正しく読み込めることを確認しました（全6070件）。記録の重複はなく、出典URLと近くの観測値も全件入っています。
+- 2件の近くの観測値（水温・天気・風・波）は、新しく取り直さず、すでに記録済みの「Open-Meteo（小田原沖）」の12/5・12/6の値を使いました。予報値が混ざっている可能性があります。
+- 最終更新の日時とメモ（`lastUpdated`・`lastRunNote`）を更新し、見たURLと判断の理由を `logs/2026-12-07.md` の先頭に書きました。
+- 作業用のファイルは一時フォルダ（%TEMP%/t1207b/）に置き、`釣り/` フォルダには新しいファイルを作っていません。
+
+**手で削除をお願いしたいファイルがあります。** `釣り/` フォルダの直下に、手順で禁止されている一時ファイルが以前の回から残っています。
+- `hit.html`・`ssm.html` など .html 8個（11/13 から）
+- `s_*.html` 9個
+- `m_*.json`・`w_*.json` 6個（12/5 から）
+
+手順では消してよいファイルが決まっているため、今回は手を付けていません。以前、同じような一時ファイルが原因でスマホ用ページが壊れたことがあるので、早めに削除してください。
+
+スマホ用ページの更新はこの自動実行ではできないため、手順どおり試していません。
+
+Sources:
+- [釣割 最新釣果](https://www.chowari.jp/catch/)
+- [石田丸 釣果](https://www.ishidamaru.com/?post_type=fishing&paged=1)
+- [tsurihack.com](https://tsurihack.com/8729), [anglers.jp](https://anglers.jp//catches/6366013), [excite TSURINEWS 一覧](https://www.excite.co.jp/news/source/Tsurinews/?p=2)（検索結果。採用した記録はなし）
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3747504 chars / docs/index.html 3747504 / dist/artifact.html 3747345
+=== 2026-12-07 06:02 end (claude exit 0) ===

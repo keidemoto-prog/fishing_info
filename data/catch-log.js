@@ -8,11 +8,14 @@
  *   { obs:"観測地点名", waterTempC, weather, windMS, windDir, waveM, airTempC, time:"YYYY-MM-DD" }
  */
 window.CATCH_LOG_META = {
-  lastUpdated: "2026-12-07 00:00",
-  lastRunNote: "19件追加（東京湾13＝湾奥7・三浦5・房総1／相模湾5／駿河湾1）。chowari 18件（釣行日 12/6 中潮が17件、愛正丸は本文から 12/5）＋中根ボート 12/5 の1件（前回までの巡回で漏れていた記事）。石田丸・浜千鳥・SSM浦賀・HIT三浦海岸・富浦・スーパーフィッシング・サニーサイド・イシグロ・かめやは新着なし、YouTube・TSURINEWS 検索も新着なし"
+  lastUpdated: "2026-12-07 06:00",
+  lastRunNote: "2件追加（東京湾0／相模湾2／駿河湾0）。chowari 藤八丸 12/6 コマセ五目（5371095）＋石田丸 12/5（アジ頭30・マダイ1.6kg）。月曜朝の回で 12/4〜12/7 を対象に巡回、中根ボート・浜千鳥・SSM浦賀・HIT三浦海岸・富浦・スーパーフィッシング・サニーサイド・イシグロ・かめやは新着なし（対象外のみ）、YouTube・TSURINEWS 検索も新着なし"
 };
 
 window.CATCH_LOG = [
+  // ---------- 12-07 06:00回 追加分（chowari 1・石田丸 1） ----------
+  {id: "2026-12-06-sagami-07b001", date: "2026-12-06", area: "sagami", spot: "小田原新港（小田原市） 藤八丸 コマセ五目船", spotType: "沖-釣り船", method: "コマセ五目", species: ["アジ","サバ","イナダ"], result: "アジ 25〜35cm 2〜10匹 / サバ 35〜45cm 0〜5匹 / イナダ 35〜45cm 0〜1匹（風が早く吹き11時早上がり）", tideName: "中潮", waterTempC: null, waterTempSource: "", weather: "", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（小田原沖）", waterTempC: 18.0, weather: "弱い雨", windMS: 6.07, windDir: "南", waveM: 1.44, airTempC: 20.1, time: "2026-12-06"}, sourceName: "藤八丸（chowari）", sourceUrl: "https://www.chowari.jp/ship/00843/catch/", note: "choka 5371095。nearby は既存の当日 Open-Meteo 値を流用（予報値を含む可能性あり）"},
+  {id: "2026-12-05-sagami-07b002", date: "2026-12-05", area: "sagami", spot: "早川港（小田原市） 石田丸", spotType: "沖-ボート", method: "アジ（コマセ）・マダイ ほか", species: ["アジ","マダイ","タチウオ"], result: "マアジ 20〜28cm 頭30匹／マダイ 1.6kg 51cm・42cm／タチウオ 4本指 1本（アジは武山根沖側・富士山根沖側、穏やかな一日）", tideName: "中潮", waterTempC: null, waterTempSource: "", weather: "曇りのち晴れ", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（小田原沖）", waterTempC: 18.0, weather: "曇り", windMS: 4.8, windDir: "北東", waveM: 0.74, airTempC: 16.0, time: "2026-12-05"}, sourceName: "石田丸 釣果", sourceUrl: "https://www.ishidamaru.com/?post_type=fishing&paged=1", note: "nearby は既存の当日 Open-Meteo 値を流用（予報値を含む可能性あり）"},
   // ---------- 12-07 00:00回 追加分（chowari 18・中根ボート 1） ----------
   {id: "2026-12-06-wanko-boso-07a001", date: "2026-12-06", area: "wanko-boso", spot: "保田港（鋸南町） 東丸 マダイ船", spotType: "沖-釣り船", method: "コマセマダイ", species: ["マダイ","アジ"], result: "マダイ 0.7〜1.4kg 0〜2枚 / アジ・イサキ交じり（水温急上昇で上り際にポツポツ）", tideName: "中潮", waterTempC: 22, waterTempSource: "東丸 船長コメント（chowari 5371006「水温22℃近く」）", weather: "", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（保田沖）", waterTempC: 18.0, weather: "霧雨", windMS: 12.2, windDir: "南西", waveM: 2.22, airTempC: 19.7, time: "2026-12-06"}, sourceName: "東丸（chowari）", sourceUrl: "https://www.chowari.jp/ship/01018/catch/", note: "choka 5371006。nearby は当日の Open-Meteo 値（予報値を含む可能性あり）。waterTempC は本文「水温22℃近くまで急上昇」より（概数）"},
   {id: "2026-12-06-sagami-07a002", date: "2026-12-06", area: "sagami", spot: "宇佐美港（伊東市） 直正丸 カワハギ船", spotType: "沖-釣り船", method: "カワハギ（午前）", species: ["カワハギ"], result: "カワハギ（数の記載なし）", tideName: "中潮", waterTempC: null, waterTempSource: "", weather: "", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（宇佐美沖）", waterTempC: 18.0, weather: "雨", windMS: 7.05, windDir: "南西", waveM: 1.46, airTempC: 20.7, time: "2026-12-06"}, sourceName: "直正丸（chowari）", sourceUrl: "https://www.chowari.jp/ship/01283/catch/", note: "choka 5370965。nearby は当日の Open-Meteo 値（予報値を含む可能性あり）"},
