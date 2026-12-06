@@ -1,0 +1,22 @@
+﻿
+=== 2026-12-07 00:00 start ===
+auth: long-lived-token
+I ran every step in `収集手順.md` for the Monday 00:00 run. I added **19 new catch records** to `data/catch-log.js`.
+
+- **Period covered:** 12/6–12/7. The instructions only widen the range to Fri–Mon for Monday's morning run, and this was the midnight run, so the normal range applied.
+- **By area:** Tokyo Bay 13 (inner bay 7, Miura side 5, Boso side 1), Sagami Bay 5, Suruga Bay 1.
+- **Sources:** 18 came from chowari: 17 trips on 12/6, plus 愛正丸, which I dated 12/5 because its post says 12/6 was cancelled and the catch was from the day before. The last one is a 中根ボート blog post with 12/5 catches that earlier runs had missed; the post's title had changed to 「しばらく雨ですね。」.
+- **Skipped:** 4 in-area reports had only fish not on the target list (キンメ, ムツ, ヤリイカ, フグ). The Outer Boso and other out-of-area boats were skipped too.
+- **Nothing new from:** the other nine blogs (石田丸, 浜千鳥, SSM浦賀 and the rest) or the YouTube and TSURINEWS searches.
+- **Sea and weather data:** I filled the nearby values from Open-Meteo. Values for 12/6 may include forecast figures.
+- **One water temperature from an article:** 東丸 wrote that the water rose to "nearly 22℃". I recorded it as 22, but it's roughly 4℃ above the Open-Meteo value of 18.0℃ for the same day, so it may be worth a look.
+- **Checks:** the file loads as valid JavaScript with 6,068 records (6,049 + 19). There are no duplicates, every species is on the target list, and every record has a source URL and nearby values. `lastUpdated` and `lastRunNote` are updated, and the run notes are in `logs/2026-12-07.md`.
+
+**This needs you:** 23 leftover files from earlier runs are still loose in the `釣り/` folder: `hit.html`, `ishiguro.html`, `s_*.html`, `m_*.json`, `w_*.json` and others, dated 11/13 and 12/5. They aren't in git, but this is how the folder broke in the past. The instructions don't allow me to touch them, so please delete them by hand. I created no new files in `釣り/` other than the log.
+
+I didn't rebuild the single-file HTML pages; `run-collect.ps1` does that next.
+
+Sources: [chowari 釣果](https://www.chowari.jp/catch/), [中根ボート blog](https://ameblo.jp/nakane-boat/entry-12986621788.html), [chibanippo 釣果](https://www.chibanippo.co.jp/fishing/chouka?page=1), [TSURINEWS list](https://www.excite.co.jp/news/source/Tsurinews/?p=2), [tsurihack](https://tsurihack.com/8729)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3746127 chars / docs/index.html 3746127 / dist/artifact.html 3745968
+=== 2026-12-07 00:04 end (claude exit 0) ===
