@@ -89,3 +89,29 @@ Sources:
 build-single: source = 釣果ログ.html
 build-single: all-in-one 3772537 chars / docs/index.html 3772537 / dist/artifact.html 3772378
 === 2026-12-07 12:06 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-07 18:00 start ===
+auth: long-lived-token
+I ran all 9 steps of `収集手順.md` for the 18:00 run on 2026-12-07. **21 new catch records** were added to `data/catch-log.js`.
+
+- **Steps 1–2:** It's Monday 18:00, which counts as a normal run, so I looked for catches from 12/6 and 12/7.
+- **Step 3, chowari:** 28 posts were newer than the last one the 12:00 run picked up. After dropping posts outside the five areas and fish not on the species list, 21 remained, all fished on 12/7.
+- **Step 3, other sources:** There was nothing new to add.
+  - The 10 shop and boat blogs had no new reports for these areas. イシグロ had new posts, but they were all from 伊勢湾, 福井, 南伊豆 or a stocked trout pond.
+  - Two web searches (YouTube and TSURINEWS) found nothing new for December.
+- **Step 4:** I used the spot names each boat already has in the log. I fetched 12/7 sea and weather values from Open-Meteo for 10 nearby points and put them in `nearby`.
+- **Steps 5–6:** The records went at the top of the list, with `lastUpdated` set to "2026-12-07 18:00" and the run note: 東京湾17（湾奥3・三浦7・房総7）／相模湾4／駿河湾0.
+- **Step 7:** I added an "18:00 回" section at the top of `logs/2026-12-07.md`.
+- **Step 8:** The file loads as valid JavaScript with 6131 records (6110 + 21). There are no duplicate IDs or duplicate date + spot + species entries. Every species is on the allowed list, and every record has a source URL and `nearby` values.
+- **Step 9:** I stopped there. `run-collect.ps1` rebuilds the single-file HTML pages afterwards. I didn't create any files in `釣り/`; my working files are in the temp folder.
+
+**Your action needed:** 23 leftover files from earlier runs are still in the `釣り/` folder, which breaks the folder's no-new-files rule. They are the 8 files `hit.html`, `ishiguro.html`, `kameya.html`, `nakane.html`, `ssm.html`, `sunny.html`, `super.html` and `tomiura.html` from 11/13, plus the `s_*.html`, `m_*.json` and `w_*.json` files from 12/5. A stray file like this once broke the phone page for 3 days. Please delete them by hand; I left them alone because the rules say not to touch anything other than the data and log files.
+
+Sources (searches only, no new records from them):
+- [chibanippo.co.jp](https://www.chibanippo.co.jp/fishing/chouka?page=1)
+- [tsurihack.com](https://tsurihack.com/9128)
+- [excite TSURINEWS list](https://www.excite.co.jp/news/source/Tsurinews/?p=2)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3785840 chars / docs/index.html 3785840 / dist/artifact.html 3785681
+=== 2026-12-07 18:04 end (claude exit 0) ===
