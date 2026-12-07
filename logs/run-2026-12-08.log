@@ -34,3 +34,31 @@ Sources:
 build-single: source = 釣果ログ.html
 build-single: all-in-one 3795315 chars / docs/index.html 3795315 / dist/artifact.html 3795156
 === 2026-12-08 00:04 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-08 06:00 start ===
+auth: long-lived-token
+I ran every step in `収集手順.md` (the routine catch-log collection) for the 06:00 run on Tue 2026-12-08. **2 catches were added, both from Sagami Bay.**
+
+**Added** (fishing date 12/7, both from the chowari catch site):
+- **五エム丸** (Hayama), squid tip-run boat: アオリイカ 0.4–0.8kg, 0–3 per person. The post gave a water temperature of 19.6℃, so I recorded that as the measured value.
+- **たいぞう丸** (Hayama), アマダイ boat: アマダイ 25–44cm, 0–5, with some サバ.
+
+For the nearby weather and sea data, I reused the Open-Meteo values for off Hayama on 12/7 that an earlier run had already saved. They may include forecast values.
+
+**Nothing new from the other sources:**
+- The shop and boat blogs haven't changed since the midnight run.
+- The new Ishiguro posts are all outside the three bays (Ise Bay, the Enshu-nada beaches, Aichi).
+- The web searches for YouTube and TSURINEWS found no December items.
+- Other new chowari posts were either fish not on the list (ヤリイカ, アカムツ, フグ) or boats outside the area.
+
+**Checks and files:**
+- `data/catch-log.js` loads as valid JavaScript with 6,148 records (6,146 + 2), and there are no duplicate IDs or duplicate catches.
+- The summary at the top of that file and today's note in `logs/2026-12-08.md` are updated.
+- I didn't regenerate the all-in-one HTML or update the phone page; the instructions say `run-collect.ps1` and a separate step handle those.
+- My working files are in a temp folder outside `釣り/`. I created no new files in `釣り/`.
+
+**One thing for you to do:** earlier runs broke the rule and left 23 scraped files in the `釣り/` folder: `hit.html`, `ssm.html`, the `s_*.html` files, and the `m_*.json` / `w_*.json` files, dated 11/13 and 12/5. The instructions don't let me delete files, so they're still there. A stray file like this once broke the phone page for three days. Please delete them by hand, or tell me to and I'll do it.
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3796696 chars / docs/index.html 3796696 / dist/artifact.html 3796537
+=== 2026-12-08 06:02 end (claude exit 0) ===

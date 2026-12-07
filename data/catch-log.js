@@ -8,11 +8,14 @@
  *   { obs:"観測地点名", waterTempC, weather, windMS, windDir, waveM, airTempC, time:"YYYY-MM-DD" }
  */
 window.CATCH_LOG_META = {
-  lastUpdated: "2026-12-08 00:00",
-  lastRunNote: "15件追加（東京湾5＝湾奥2・三浦2・房総1／相模湾7／駿河湾3）。chowari 一覧 p1〜7 の 12/7 大潮ぶん14件（18時回より後の投稿）＋イシグロ 12/6 大井川サーフのヒラメ。石田丸・中根ボート・浜千鳥・SSM浦賀・HIT三浦海岸・富浦・スーパーフィッシング・サニーサイド・かめやは新着なし、YouTube・TSURINEWS 検索も新着なし"
+  lastUpdated: "2026-12-08 06:00",
+  lastRunNote: "2件追加（東京湾0・相模湾2・駿河湾0）。chowari 12/7 大潮の五エム丸 TRアオリ（水温19.6℃）・たいぞう丸 アマダイ五目。石田丸・中根ボート・浜千鳥・SSM浦賀・HIT三浦海岸・富浦・スーパーフィッシング・サニーサイド・かめやは新着なし、イシグロ新着はエリア外、YouTube・TSURINEWS 検索も新着なし"
 };
 
 window.CATCH_LOG = [
+  // ---------- 12-08 06:00回 追加分（chowari 2） ----------
+  {id: "2026-12-07-sagami-08b001", date: "2026-12-07", area: "sagami", spot: "葉山芝崎港（葉山町） 五エム丸 TRアオリ船", spotType: "沖-釣り船", method: "ティップラン", species: ["アオリイカ"], result: "アオリイカ 0.40〜0.80kg 0〜3杯（3名で3・3・0杯）。水温が前日より2℃以上上がり朝から渋い", tideName: "大潮", waterTempC: 19.6, waterTempSource: "五エム丸 釣果投稿（chowari）「水温爆上がりの19.6℃」", weather: "", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（葉山沖）", waterTempC: 17.8, weather: "雨", windMS: 6.58, windDir: "北", waveM: 1.04, airTempC: 14.6, time: "2026-12-07"}, sourceName: "五エム丸（chowari）", sourceUrl: "https://www.chowari.jp/ship/00318/catch/", note: "chowari 釣果一覧（12/8 6時時点）。nearby は既存の Open-Meteo（葉山沖）12/7 値（予報値を含む可能性あり）"},
+  {id: "2026-12-07-sagami-08b002", date: "2026-12-07", area: "sagami", spot: "葉山鐙摺港（葉山町） たいぞう丸 アマダイ五目船", spotType: "沖-釣り船", method: "アマダイ五目", species: ["アマダイ", "サバ"], result: "アマダイ 25〜44cm 0〜5匹。アラ・オニカサゴ・イトヨリ・ガンゾウ・サバ混じり（潮流れずアタリ少なめ、水温急上昇で澄み潮）", tideName: "大潮", waterTempC: null, waterTempSource: "", weather: "", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（葉山沖）", waterTempC: 17.8, weather: "雨", windMS: 6.58, windDir: "北", waveM: 1.04, airTempC: 14.6, time: "2026-12-07"}, sourceName: "たいぞう丸（chowari）", sourceUrl: "https://www.chowari.jp/ship/00449/catch/", note: "chowari 釣果一覧（12/8 6時時点）。nearby は既存の Open-Meteo（葉山沖）12/7 値（予報値を含む可能性あり）"},
   // ---------- 12-08 00:00回 追加分（chowari 14・イシグロ 1） ----------
   {id: "2026-12-07-aoku-08a001", date: "2026-12-07", area: "aoku", spot: "金沢八景平潟（横浜市） 野毛屋釣船店 タイ船（ひとつテンヤ）", spotType: "沖-釣り船", method: "ひとつテンヤ", species: ["マダイ", "サワラ"], result: "マダイ 0.4〜1.5kg 0〜2枚（深場に移動してトップ2）／サワラ 6.2kg 1本", tideName: "大潮", waterTempC: null, waterTempSource: "", weather: "", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（金沢八景沖）", waterTempC: 16.5, weather: "雨", windMS: 6.89, windDir: "北", waveM: 0.9, airTempC: 14.7, time: "2026-12-07"}, sourceName: "野毛屋釣船店（chowari）", sourceUrl: "https://www.chowari.jp/ship/00834/catch/", note: "chowari 釣果一覧（12/8 0時時点）。nearby は当日の Open-Meteo 値（予報値を含む可能性あり）"},
   {id: "2026-12-07-aoku-08a002", date: "2026-12-07", area: "aoku", spot: "金沢漁港（横浜市） 忠彦丸 ライトアジ船", spotType: "沖-釣り船", method: "ライトアジ", species: ["アジ"], result: "アジ（数・サイズの記載なし）", tideName: "大潮", waterTempC: null, waterTempSource: "", weather: "", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（金沢八景沖）", waterTempC: 16.5, weather: "雨", windMS: 6.89, windDir: "北", waveM: 0.9, airTempC: 14.7, time: "2026-12-07"}, sourceName: "忠彦丸（chowari）", sourceUrl: "https://www.chowari.jp/ship/00703/catch/", note: "chowari 釣果一覧（12/8 0時時点）。nearby は当日の Open-Meteo 値（予報値を含む可能性あり）"},
