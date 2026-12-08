@@ -1,0 +1,23 @@
+﻿
+=== 2026-12-09 00:00 start ===
+auth: long-lived-token
+I ran the 00:00 collection pass from steps 1–9 of `収集手順.md` and added 19 new catches to `data/catch-log.js`, which now holds 6,213 records.
+
+**What was added (fishing day 12/8 大潮, plus one from 12/7)**
+- **東京湾, 9:**
+  - 湾奥 (2): 林遊船 (sea bass) and 黒川丸 (アジ).
+  - 三浦 (6): 五郎丸 (アジ and カワハギ), あまさけや丸 (マダイ and カワハギ), 浜鈴丸 (マダイ) and こうゆう丸 (タチウオ).
+  - 房総 (1): 赤沼丸 (アオリイカ).
+- **相模湾, 8:** 優神丸, 六熊丸, 瀬戸丸 at 熱海, 道乗丸, 治久丸 (2 records), 雅裕丸 and 佐島海楽園.
+- **駿河湾, 2:** 山大丸 (シロアマダイ) and one イシグロ post from 12/7 (沼津湾内, アジ and カワハギ).
+
+Eighteen came from chowari and one from イシグロ. The other shop and boat blogs had nothing new, and the two web searches for YouTube and TSURINEWS found no December catches. I skipped posts where the only fish weren't on the target list (フグ, キンメダイ, ヤリイカ) and posts from outside the three bays (外房, 愛知, and others).
+
+Where an article gave no water temperature or weather, I filled in nearby readings from Open-Meteo. These may include forecast values rather than measurements. I updated `lastUpdated` and `lastRunNote` and wrote this run's notes to `logs/2026-12-09.md`. The file loads as valid JavaScript, with no duplicate records, every species on the target list and a source URL on every new record.
+
+**Needs your action:** 23 stray files from earlier runs are still sitting directly in the `釣り/` folder: `hit.html`, `ssm.html`, the `s_*.html` files, the `m_*.json` and `w_*.json` files, and others. This kind of file once broke the phone page for 3 days. The instructions only let me write to `data/` and `logs/`, so I didn't delete them. Please delete them by hand; all of these runs have been asking for that since 12/5.
+
+I created no new files in `釣り/` other than the log, and I didn't commit anything because `run-collect.ps1` handles that.
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3837784 chars / docs/index.html 3837784 / dist/artifact.html 3837625
+=== 2026-12-09 00:04 end (claude exit 0) ===
