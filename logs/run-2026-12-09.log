@@ -21,3 +21,35 @@ I created no new files in `釣り/` other than the log, and I didn't commit anyt
 build-single: source = 釣果ログ.html
 build-single: all-in-one 3837784 chars / docs/index.html 3837784 / dist/artifact.html 3837625
 === 2026-12-09 00:04 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-09 06:00 start ===
+auth: long-lived-token
+I ran steps 1–9 of `収集手順.md` (the 06:00 run on Wed 12/9) and added **8 new catch reports** to `data/catch-log.js`. Earlier I said 9; it came to 8.
+
+**What was added** (all fished on 12/8, all from the chowari listings):
+- **Tokyo Bay (5):**
+  - 鴨下丸kawana: マダイ 0.5–1.3kg, 0–5 per person
+  - 新明丸: マゴチ 36–54cm, 0–9 per person
+  - 三喜丸: LTアジ 16–29cm, 2–98 per person
+  - 忠彦丸: two separate posts, one for the アジ船 and one for the ライトアジ船. Neither gave counts or sizes.
+- **Sagami Bay (2):**
+  - 椿丸: アマダイ 25–36cm, 0–3 per person
+  - 豊幸丸: the target アマダイ was not caught, only カサゴ
+- **Suruga Bay (1):**
+  - 橋安丸: タチウオ, 25–59 on bait and 39–40 on jigs
+
+**What I checked:**
+- Every report has its own sea temperature, weather, wind and wave values. I pulled four new places from Open-Meteo (大黒, 小田原, 焼津, 小坪) and reused one value already in the file.
+- I left out pufferfish posts (not on the species list) and boats from 和歌山 and 愛知 (outside the three bays).
+- The other boat and shop blogs had nothing new. Two web searches, including YouTube, found nothing from December.
+- The data file loads correctly: 6,221 records (6,213 + 8), no repeated reports, and every new one has a source link.
+- I updated the "last updated" note at the top of the file and added a 06:00 section to `logs/2026-12-09.md`.
+- I didn't create any files in `釣り/`; all working files are in a temp folder.
+
+**Needs your action:** Pages from earlier runs are still sitting directly in `釣り/`. These are `hit/ishiguro/kameya/nakane/ssm/sunny/super/tomiura.html` from 11/13 and 15 files from 12/5 (`s_*.html`, `m_*.json`, `w_*.json`). They break the rule against new files in that folder, and a similar leftover once broke the phone page. Today's build ran fine with them there. I didn't delete them because I didn't create them. Please delete them by hand when you can.
+
+Sources: [Kanagawa prefecture search result](https://www.pref.kanagawa.jp/documents/109725/wadai2026-11.pdf), [chiba nippo fishing](https://www.chibanippo.co.jp/fishing/chouka?page=1). Neither had any December catches.
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3842904 chars / docs/index.html 3842904 / dist/artifact.html 3842745
+=== 2026-12-09 06:03 end (claude exit 0) ===
