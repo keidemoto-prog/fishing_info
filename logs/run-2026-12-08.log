@@ -62,3 +62,23 @@ For the nearby weather and sea data, I reused the Open-Meteo values for off Haya
 build-single: source = 釣果ログ.html
 build-single: all-in-one 3796696 chars / docs/index.html 3796696 / dist/artifact.html 3796537
 === 2026-12-08 06:02 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-08 12:00 start ===
+auth: long-lived-token
+I ran the 12:00 collection in `収集手順.md` from step 1 through step 9. It added **20 catch records** to `data/catch-log.js`: 14 in Tokyo Bay, 4 in Sagami Bay and 2 in Suruga Bay. The file still loads as valid JavaScript, now with 6,168 records (6,148 + 20), and none of them are duplicates.
+
+**The 06:00 run missed posts.** The catch site chowari now shows 5 posts per page instead of 15. Paging through it (pages 1–22), I found 18 posts dated 12/7 that the earlier run had skipped. The 06:00 log says pages 2 onward were already done, which was wrong. They came from 弁天屋 (3 boats), 米元 (2), 荒川屋, 長崎屋, ミナミ, えさ政, ゴーゴー, 山下丸 (2), 丸又丸, 豊国丸, 弘美丸, 浅八丸 and ふじ丸 (2). I've noted in the log that future runs should keep paging until posts from before the target dates appear.
+
+**Two records from the かめや blog, plus two judgment calls on them:**
+- **江の島 シロギス, 12/8.** The article doesn't say whether it was from a pier, rocks or beach, so I recorded it as 堤防 (pier) and said so in the note.
+- **まなぶ丸 シロアマダイ.** The fishing day is unclear: the article has no date, the list page says 12/7, and the photo filename says 12/4. I recorded the date as month only, "2026-12".
+
+The other boat and shop blogs had nothing new, and web searches for new YouTube videos and articles turned up nothing.
+
+I logged the run at the top of `logs/2026-12-08.md`, and the "last updated" note at the top of the data file now says 12:00. Per step 9, the phone page wasn't rebuilt here; `run-collect.ps1` does that after this.
+
+**Please delete these by hand.** The `釣り` folder has leftover files that earlier runs saved there against the rules: `hit.html`, `ishiguro.html`, `kameya.html`, `nakane.html`, `ssm.html`, `sunny.html`, `super.html` and `tomiura.html` (from 11/13), plus nine `s_*.html` files and six `m_*.json` / `w_*.json` files (from 12/5). A stray file like these broke the phone page for three days in September, so they're worth removing. I didn't delete them myself, and this run put its work files in a temp folder outside the vault.
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3809347 chars / docs/index.html 3809347 / dist/artifact.html 3809188
+=== 2026-12-08 12:05 end (claude exit 0) ===
