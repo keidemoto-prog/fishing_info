@@ -32,3 +32,29 @@ Sources:
 build-single: source = 釣果ログ.html
 build-single: all-in-one 3886194 chars / docs/index.html 3886194 / dist/artifact.html 3886035
 === 2026-12-10 00:08 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-10 06:00 start ===
+auth: long-lived-token
+I ran all 9 steps in `収集手順.md` for the 2026-12-10 6:00 run. **7 new catches were added**, all from chowari for 12/9: 4 in Tokyo Bay, 2 in Sagami Bay and 1 in Suruga Bay.
+
+| Area | Boat | Catch |
+|---|---|---|
+| Inner Tokyo Bay | 打木屋 (Yokohama) | Morning light-tackle aji: 17–28cm, 1–43 fish |
+| Inner Tokyo Bay | 忠彦丸 (Kanazawa) | Aji (no count or size given) |
+| Tokyo Bay mouth, Miura side | 棒面丸 (Matsuwa) | Light-tackle madai (one good-sized fish), plus saba |
+| Tokyo Bay mouth, Miura side | 棒面丸 (Matsuwa) | Kawahagi: 6–15 fish |
+| Sagami Bay | 豊漁丸 (Hiratsuka) | Amadai: 20–42cm, 1–3 fish |
+| Sagami Bay | 二階屋丸 (Usami) | Aori-ika: 2–7 squid |
+| Suruga Bay | 橋安丸 (Yaizu) | Tachiuo: 20–62 fish per angler |
+
+- **Left out:** posts for squid not on the species list (ヤリイカ, マルイカ) and posts from outside the three bays (Chiba's outer coast, Aichi, Wakayama, Hyogo).
+- **HIT三浦海岸:** they made a new Instagram post on 12/9, but neither their site nor the Instagram page shows any text, so I couldn't read a catch and left it out. Earlier runs handled these posts the same way.
+- **Other sources:** none of the other boat blogs and tackle-shop pages had anything new. The YouTube and TSURINEWS searches also found no December reports for these bays. The two searches pulled up [this video](https://www.youtube.com/watch?v=MgC1H8u8BwQ) (filmed in November) and the [TSURINEWS article list](https://www.excite.co.jp/news/source/Tsurinews/?p=2); neither was used.
+- **Sea and weather readings:** I fetched new values only for off Yokohama port on 12/9. The other records reuse same-day readings that the 0:00 run already collected for the same spots.
+- **Check:** `data/catch-log.js` still loads as valid JavaScript and now holds 6,295 entries (6,288 + 7). There are no duplicates, every new species is on the list, and every new entry has a source URL. The update time and run summary at the top of the file are updated, and the notes for this run are appended to `logs/2026-12-10.md`.
+
+**Needs you:** stray files from earlier runs are still sitting directly in the `釣り/` folder. They are `hit/ishiguro/kameya/nakane/ssm/sunny/super/tomiura.html` (11/13), nine `s_*.html` files, and six `m_*.json` / `w_*.json` files (12/5). They aren't committed to git, but the rules say nothing extra should be in this folder, so please delete them by hand. I didn't create any files there myself; my working files are in a temp folder.
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3890662 chars / docs/index.html 3890662 / dist/artifact.html 3890503
+=== 2026-12-10 06:03 end (claude exit 0) ===
