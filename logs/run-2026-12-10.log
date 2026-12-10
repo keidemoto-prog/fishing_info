@@ -85,3 +85,20 @@ auth: long-lived-token
 build-single: source = 釣果ログ.html
 build-single: all-in-one 3905492 chars / docs/index.html 3905492 / dist/artifact.html 3905333
 === 2026-12-10 12:04 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-10 18:00 start ===
+auth: long-lived-token
+I ran all 9 steps in `収集手順.md` for the 18:00 run on 2026-12-10 (a normal run, covering 12/9–12/10). **19 catches were added**: Tokyo Bay 13, Sagami Bay 6, Suruga Bay 0.
+
+- **Where they came from:** all 19 are 12/10 posts on chowari (the main catch-report site). They include Matsuwa kawahagi and madai boats, Shiohei-maru at Sajima, Shojiro-maru tachiuo and amadai at Hiratsuka, and Rihachi-maru at Katsuyama.
+- **Other sources:** none of the boat and shop blogs had new in-scope posts since the 12:00 run. Ishiguro's new posts were マルイカ (not on the species list) or outside the target areas, and the YouTube and TSURINEWS searches found no December posts.
+- **Left out:** catches outside the target areas (Kamogawa, Wakayama, Aichi) and species not on the list (ヤリイカ, マルイカ).
+- **Sea and weather data:** filled from Open-Meteo for 11 nearby points. Because the catches were today, these values may still include forecasts.
+- **Files changed:** `data/catch-log.js` now has 6,337 records (6,318 + 19). It loads as valid JavaScript, with no duplicate entries, every species on the allowed list, and a source link on every record. The run summary at the top is updated to 18:00, and an 18:00 section is added to `logs/2026-12-10.md`.
+- **Not done here, as the instructions say:** `run-collect.ps1` rebuilds the single-file HTML after this run, and the phone page has to be updated separately.
+
+My temporary files are in `%TEMP%\t1210d\`, and I created nothing new in `釣り/`. Files left by earlier runs are still in the `釣り/` folder: 8 `*.html` from 11/13 and 9 `s_*.html` plus 6 `m_*.json`/`w_*.json` from 12/5. They break the folder's "no new files" rule. Nothing reads them, but they should be deleted by hand.
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3918038 chars / docs/index.html 3918038 / dist/artifact.html 3917879
+=== 2026-12-10 18:03 end (claude exit 0) ===
