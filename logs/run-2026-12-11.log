@@ -26,3 +26,31 @@ Search sources:
 build-single: source = 釣果ログ.html
 build-single: all-in-one 3922721 chars / docs/index.html 3922721 / dist/artifact.html 3922562
 === 2026-12-11 00:03 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-11 06:00 start ===
+auth: long-lived-token
+I ran every step in `収集手順.md` (the 9-step fishing-catch collection procedure). This was the normal 06:00 run on Friday 12/11, covering catches from 12/10 to 12/11. **0 records were added.**
+
+- **chowari:** 10 new posts since the last run, but all are outside the three bays (Aichi, Wakayama, Hyogo, Tokushima).
+- **Ishidamaru:** did not go out on 12/10 because of strong north wind.
+- **HIT Miura Kaigan:** has a new Instagram post from 12/10, but it has no caption, so there's no catch info to record (same call as earlier runs).
+- **Other boat and shop blogs:** nothing new since the last run (Nakane, Hamachidori, SSM, Super Fishing, Tomiura, Sunnyside, Ishiguro, Kameya).
+- **YouTube and TSURINEWS searches:** nothing from December 2026.
+
+**File changes:**
+- `data/catch-log.js`: only the two metadata lines changed (`lastUpdated` is now 2026-12-11 06:00, plus a run note). The file still loads as valid JavaScript with 6344 records and no duplicate IDs.
+- My first edit turned the file's mixed line endings into CRLF everywhere, which made 288 lines show as changed. I rebuilt the file from the committed copy so only the two metadata lines differ.
+- `logs/2026-12-11.md`: added a "06:00 回" section with the URLs checked, what was rejected and why, and the checks above.
+
+**Needs you:** 23 leftover files from past runs (`hit.html`, `s_*.html`, `m_*.json`, `w_*.json`, etc., dated 11/13 and 12/5) are still in the `釣り/` folder. The procedure doesn't let me delete them, and it records that files like these once broke the phone page build. Please delete them by hand.
+
+I didn't run the HTML rebuild, commit or push; `run-collect.ps1` does those after this.
+
+Sources:
+- [千葉日報 釣果](https://www.chibanippo.co.jp/fishing/chouka?page=1)
+- [TSURINEWS 記事一覧 (excite)](https://www.excite.co.jp/news/source/Tsurinews/?p=2)
+- [神奈川県 漁況情報 2026-11](https://www.pref.kanagawa.jp/documents/109725/wadai2026-11.pdf)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3922700 chars / docs/index.html 3922700 / dist/artifact.html 3922541
+=== 2026-12-11 06:02 end (claude exit 0) ===
