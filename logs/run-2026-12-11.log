@@ -1,0 +1,28 @@
+﻿
+=== 2026-12-11 00:00 start ===
+auth: long-lived-token
+I ran the 12/11 00:00 collection, following `収集手順.md` steps 1–9. It added **7 records** to `data/catch-log.js`: 0 for Tokyo Bay, 4 for Sagami Bay and 3 for Suruga Bay. All are 12/10 catches (大潮) from chowari:
+
+- **相模湾:** 椿丸 アマダイ、豊漁丸 LTアジ五目、ゆうせい丸 マダイ船・アマダイ船
+- **駿河湾:** 魚磯丸 マダイ五目・泳がせ（オオモンハタ 船中15匹）・マダイ狙い
+
+**Checks:** the file still loads as valid JavaScript. It now has 6344 records (6337 + 7). The new records have no duplicates, every species is on the target list, every record has a source URL, and the line endings are unchanged (CRLF). `CATCH_LOG_META` is updated.
+
+**Nearby values:** these come from Open-Meteo for 12/10. Three points are new (小坪・逗子沖, 久料沖, 片瀬沖). 平塚沖 reuses the value from the 12/10 18:00 run. Because they were taken on the day itself, they may include forecast values.
+
+**Nothing new from the other sources:**
+- The boat and shop blogs had no new catches. 石田丸 did not sail on 12/10 because of strong north wind.
+- The new イシグロ posts (51185, 51186, 51188) are outside the target area: 南伊豆, 伊東 and 伊勢湾.
+- The YouTube and TSURINEWS searches found no December 2026 catch reports.
+
+**Log:** written to `logs/2026-12-11.md`. My working files are in `%TEMP%/t1211a/`, not in `釣り/`.
+
+**Needs your action:** 23 leftover files are still in the `釣り/` folder: 8 `.html` files from 11/13 (hit, ishiguro, kameya, nakane, ssm, sunny, super, tomiura), 9 `s_*.html` files and 6 `m_*.json` / `w_*.json` files from 12/5. Earlier runs created them, which breaks the rule against adding files to this folder. The procedure doesn't allow this run to delete files, so please delete them by hand. The same kind of stray file broke the phone page in September.
+
+Search sources:
+- [こじTV (yutura)](https://yutura.net/channel/37296/video/C4rwO42njOc/)
+- [「TSURINEWS」記事一覧 (excite)](https://www.excite.co.jp/news/source/Tsurinews/?p=2)
+- [千葉日報 釣果](https://www.chibanippo.co.jp/fishing/chouka?page=1)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3922721 chars / docs/index.html 3922721 / dist/artifact.html 3922562
+=== 2026-12-11 00:03 end (claude exit 0) ===
