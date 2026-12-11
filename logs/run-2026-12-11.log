@@ -54,3 +54,40 @@ Sources:
 build-single: source = 釣果ログ.html
 build-single: all-in-one 3922700 chars / docs/index.html 3922700 / dist/artifact.html 3922541
 === 2026-12-11 06:02 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-11 12:00 start ===
+auth: long-lived-token
+I ran all 9 steps in `収集手順.md` for today's 12:00 collection (Friday, so it covered catches from 12/10 to 12/11). **9 records were added: 5 in Tokyo Bay, 4 in Sagami Bay, none in Suruga Bay.**
+
+**What was added**
+- **chowari (8, all from 12/10):**
+  - Kubiri: 巳之助丸 カワハギ, 山下丸 アマダイ, 山下丸 カワハギ
+  - Haneda: えさ政 カワハギ
+  - Shiramazu: 松大丸 コマセ五目. I put this under the Tokyo Bay Boso-side area to match its earlier records.
+  - Hayama: たいぞう丸 アマダイ五目
+  - Koshigoe: 孝太郎丸 タイ船, 飯岡丸 アマダイ船
+- **かめや小田原店 (1):** 弘美丸 マダイ off Odawara, up to 3kg, 11 fish. The post doesn't say which day they fished, so the date is just "2026-12" and there's no nearby weather data. It may be the same trip as the 弘美丸 records already logged for 12/7 to 12/9, and the record's note says so.
+- Nearby sea temperature and weather come from Open-Meteo for 12/10 at 6 points. Because it's so recent, some values may be forecasts rather than measurements.
+
+**What wasn't added**
+- The other boat and shop blogs had nothing new. 石田丸 didn't go out on 12/10 because of strong north wind.
+- The other new chowari posts were outside the three bays (Chiba's outer coast, Aichi, Wakayama, Hyogo, Yamagata, Fukui and others).
+- The other new かめや post is a fishing-rod sales ad, not a catch report.
+- The YouTube and TSURINEWS searches found nothing from December.
+
+**Checks:** `data/catch-log.js` still loads as valid JavaScript, now with 6353 records. There are no duplicate IDs and no duplicate date + spot + species. All species are on the allowed list. The existing lines weren't touched; only the new records and the two summary lines changed.
+
+**Files:** Besides `data/catch-log.js`, I added a "12:00 回" section to `logs/2026-12-11.md`. My working files are in a temp folder outside `釣り/`. I didn't rebuild the HTML, commit or push; `run-collect.ps1` does those after this.
+
+**Needs you:** 23 files left over from past runs (`hit.html`, `s_*.html`, `m_*.json`, `w_*.json` and others, dated 11/13 and 12/5) are still in the `釣り/` folder. The procedure doesn't let me delete them, and it notes that files like these once broke the phone page build. Please delete them by hand.
+
+Sources:
+- [chowari 釣果](https://www.chowari.jp/catch/)
+- [かめや釣具 小田原店 547062](https://kameya-choka.com/kanto-tokai/archives/f-info/547062)
+- [TSURINEWS 記事一覧 (excite)](https://www.excite.co.jp/news/source/Tsurinews/?p=2)
+- [anglers.jp](https://anglers.jp//catches/6366013)
+- [千葉日報](https://www.chibanippo.co.jp/articles/717719)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3928827 chars / docs/index.html 3928827 / dist/artifact.html 3928668
+=== 2026-12-11 12:04 end (claude exit 0) ===
