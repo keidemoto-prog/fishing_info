@@ -91,3 +91,30 @@ Sources:
 build-single: source = 釣果ログ.html
 build-single: all-in-one 3928827 chars / docs/index.html 3928827 / dist/artifact.html 3928668
 === 2026-12-11 12:04 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-11 18:00 start ===
+auth: long-lived-token
+I ran every step in `収集手順.md` for the 12/11 18:00 collection. **36 new catches** went into `data/catch-log.js` (Tokyo Bay 17, Sagami Bay 19, Suruga Bay 0).
+
+- **Steps 1–2 (date and period):** Today is Friday 2026-12-11, so I used the normal period: 12/10 and 12/11.
+- **Step 3 (sources):**
+  - **chowari:** I read pages 1–14, back to the last post already recorded. That gave 31 catches from 12/11 and 5 from 12/10 that were posted after the 12:00 run.
+  - **Boat and shop blogs:** Nothing new in the target areas. Ishiguro's new posts were outside the area (Mie, Enshu, Aichi) or about fish not on the list.
+  - **YouTube and TSURINEWS searches:** Found nothing from December 2026.
+- **Step 4 (records):**
+  - Only fish on the target list went into `species`. Off-list fish (イサキ, シマアジ, ヤリイカ, キンメダイ and others) appear only in the result text.
+  - Catch posts with only off-list fish were skipped: ヤリイカ ×2, キンメダイ/クロムツ ×2, イシモチ ×1.
+  - Sea temperature, weather, wind and waves for `nearby` came from Open-Meteo at 18 points near the ports.
+  - The 12/11 nearby values are for today, so some of them may be forecasts rather than observations.
+- **Steps 5–6 (adding and summary):** None of the new records duplicates an existing date + spot + fish combination. I updated `lastUpdated` and `lastRunNote` at the top of the file.
+- **Step 7 (log):** I added an 18:00 section to `logs/2026-12-11.md` with the URLs checked, the posts left out and why, and the judgement calls I made.
+- **Step 8 (check):** The file loads as valid JavaScript with 6,389 records (6,353 + 36). There are no duplicate IDs or missing source URLs. The new lines use the same line endings as the lines around them.
+- **Step 9:** I stopped there. `run-collect.ps1` rebuilds the single-file HTML afterwards; I did not touch it.
+
+I didn't create any files in `釣り/`; temporary files are in `%TEMP%`. **One thing needs your action:** earlier runs left 23 scraped files in the `釣り/` folder (`hit.html`, `s_*.html`, `m_*.json`, `w_*.json` and others, dated 11/13 and 12/5). The instructions say an earlier stray file like these broke the phone page, so they should be deleted by hand. I didn't delete them, because this task's rules only let me write to `data/catch-log.js` and `logs/`.
+
+Search sources: [YouTube results](https://www.youtube.com/watch?v=lOFv2PtQX9g), [TSURINEWS list (excite)](https://www.excite.co.jp/news/source/Tsurinews/?p=2). Neither had anything from December 2026.
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3952498 chars / docs/index.html 3952498 / dist/artifact.html 3952339
+=== 2026-12-11 18:05 end (claude exit 0) ===
