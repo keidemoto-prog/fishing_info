@@ -84,3 +84,43 @@ Sources:
 build-single: source = 釣果ログ.html
 build-single: all-in-one 3987506 chars / docs/index.html 3987506 / dist/artifact.html 3987347
 === 2026-12-12 12:05 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-12 18:00 start ===
+auth: long-lived-token
+`収集手順.md` の手順1〜9を、18:00回（通常回、対象は12/11〜12/12）としてすべて実行しました。
+
+**追加したもの**
+- 釣割（chowari）から**60件**を追加しました（東京湾39・相模湾21・駿河湾0）。
+  - 56件が12/12（中潮）の当日分、4件が12/11分のあとから投稿された分です。
+  - 主な場所は、松輪・間口・佐島・長井・片瀬・腰越・平塚・大磯・伊東・宇佐美・金沢八景・江戸川放水路・勝山・洲崎などです。
+- ほかの情報源には、新しい釣果はありませんでした。
+  - 石田丸・中根ボート・浜千鳥・SSM浦賀・サニーサイド・HIT三浦海岸・スーパーフィッシング・富浦・かめや：新着なし
+  - イシグロ：新着が2件ありましたが、焼津発でした。これまで焼津は範囲外としてきたので入れていません。
+  - YouTube・TSURINEWS：Web検索で12月の新しい記事は見つかりませんでした。
+- 入れなかったもの：ヤリイカ・タコ・キンメだけの投稿と、茨城・外房・関西などの範囲外の地域です。
+- 近くの海況（`nearby`）は Open-Meteo の20地点から入れました。12/12分は予報の値が混じっている可能性があります。
+
+**確認したこと**
+- `data/catch-log.js` は JavaScript として正しく読めます（6443件から6503件に増えました）。
+- 既存の記録との重複はありません。魚種はすべて対象リスト内で、出典URLもすべて付いています。
+- 改行の形式も、ファイルのほかの部分と同じです。
+- 最終更新とメモ（META）を書き換え、`logs/2026-12-12.md` に18:00回の記録を書き足しました。
+- 作業用のファイルはパソコンの一時フォルダに置きました。`釣り/` フォルダには新しいファイルを作っていません。
+
+**手で削除をお願いしたいファイル（前回からの続き）**
+`釣り/` フォルダの中に、以前の回が保存した一時ファイルがまだ残っています。
+- `hit.html` など html 8個（11/13）
+- `s_*.html` 9個（12/5）
+- `m_*.json` と `w_*.json` 6個（12/5）
+
+どれも情報源ページや海況データのコピーで、消しても困らないものです。ただ、手順書ではこのフォルダで私が触ってよいのは `data/catch-log.js` と `logs/` だけなので、私は消していません。エクスプローラーで選んで削除してください。
+
+Sources:
+- [千葉日報 釣果](https://www.chibanippo.co.jp/fishing/chouka?page=1)
+- [神奈川県 wadai2026-11](https://www.pref.kanagawa.jp/documents/109725/wadai2026-11.pdf)
+- [TSURINEWS 記事一覧（excite）](https://www.excite.co.jp/news/source/Tsurinews/?p=2)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4026409 chars / docs/index.html 4026409 / dist/artifact.html 4026250
+=== 2026-12-12 18:07 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
