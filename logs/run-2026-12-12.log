@@ -45,3 +45,42 @@ Search results checked (nothing relevant):
 build-single: source = 釣果ログ.html
 build-single: all-in-one 3974205 chars / docs/index.html 3974205 / dist/artifact.html 3974046
 === 2026-12-12 06:04 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-12 12:00 start ===
+auth: long-lived-token
+収集手順.md の12:00回を、手順1〜9まですべて実行しました。
+
+**結果：21件追加**（東京湾15・相模湾5・駿河湾1）
+
+- **釣割（chowari）18件**：すべて12/11の釣果で、前回（06:00）のあとに投稿されたもの
+  - 東京湾：守山丸、PLAYFUL FISHING、豊国丸、フィッシュオン大勝、三喜丸×2、米元釣船店、弁天屋×5（5船ぶんまとめた投稿を船ごとに分割）、新明丸、荒川屋、安田丸
+  - 相模湾：まごうの丸×3（3船ぶんまとめた投稿を船ごとに分割）
+- **かめや釣具 3件**
+  - 熱海沖アマダイ：釣行日の記載がないため、日付は「2026-12」（月のみ）
+  - 狩野川河口のシーバス78cm（12/11）
+  - 西湘サーフのアジ（12/12）
+- **ほかの情報源**：石田丸・中根ボート・浜千鳥・SSM浦賀・サニーサイド・HIT三浦海岸・スーパーフィッシング・富浦・イシグロは新着なしでした。YouTube・TSURINEWS も Web検索で見つかりませんでした。
+- **海況（nearby）**：Open-Meteo の9地点から入れました。予報値が含まれている可能性があります。
+
+**確認したこと**
+- `data/catch-log.js` を JavaScript として読み込めることを確認しました（6422件→6443件）。
+- 重複なし、魚種はすべて対象リスト内、出典URLの欠けもありません。
+- META（最終更新・メモ）を更新し、`logs/2026-12-12.md` に12:00回の記録を書きました。
+
+**途中で一度失敗しました**：1回目の追記では、ファイルの改行の形式（CRLF）を読み違えたため、レコードがファイル先頭の説明文の中に入ってしまいました。読み込み件数が増えないことで気づき、作業前のバックアップで元に戻してから正しく入れ直しました。いまのファイルは正常です。この件はログにも書いてあります。
+
+**手で削除をお願いしたいファイル**：`釣り/` の直下に、以前の回が保存したらしい一時ファイルが残っています。
+- `hit.html` などの html 8個（11/13）
+- `s_*.html` 9個（12/5）
+- `m_*.json` 3個と `w_*.json` 3個（12/5）
+
+手順書では、このフォルダで触ってよいのは `data/catch-log.js` と `logs/` だけと決まっているため、私は消していません。どれも釣りの情報源ページや海況データのコピーで、なくなっても困らないものです。エクスプローラーで選んで削除してください。
+
+Sources:
+- [千葉日報 釣果](https://www.chibanippo.co.jp/fishing/chouka?page=1)
+- [anglers.jp](https://anglers.jp//catches/6366013)
+- [神奈川県 wadai2026-11](https://www.pref.kanagawa.jp/documents/109725/wadai2026-11.pdf)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 3987506 chars / docs/index.html 3987506 / dist/artifact.html 3987347
+=== 2026-12-12 12:05 end (claude exit 0) ===
