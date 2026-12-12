@@ -33,3 +33,31 @@ auth: long-lived-token
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4047176 chars / docs/index.html 4047176 / dist/artifact.html 4047017
 === 2026-12-13 00:05 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-13 06:00 start ===
+auth: long-lived-token
+I ran every step in `収集手順.md` (the 6:00 run on Sunday 12/13) and added **15 new catches** to `data/catch-log.js`: 6 Tokyo Bay, 7 Sagami Bay, 2 Suruga Bay.
+
+- **Steps 1–2:** It is Sunday, so this was a normal run covering catches from 12/12 and 12/13.
+- **Step 3, catch reports:**
+  - **chowari:** 42 new posts since the last run. 14 were in the target areas with target fish, all from 12/12. They cover boats out of 金田, 腰越, 早川, 宇佐美, 小坪, 松輪, 平塚, 金沢, 大黒, 葉山, 久料 and 網代.
+  - **Shop and boat blogs:** HIT三浦海岸 had 3 new posts from 12/12 (including a 71cm マダイ). I combined them into one record, as earlier runs did. The other 9 blogs had nothing new.
+  - **YouTube and articles:** one search turned up nothing for 12/12.
+- **Step 4, sea and weather data:** No post gave usable figures, so I took values from Open-Meteo for 11 nearby points. The 12/12 values may still include forecast data.
+- **Steps 5–6:** No duplicates were added. The last-updated time is now "2026-12-13 06:00" with a one-line summary.
+- **Step 7:** I added a "06:00 回" section to `logs/2026-12-13.md` listing the URLs checked, the posts I skipped and the judgement calls I made.
+- **Step 8:** The file loads correctly in node and passes the syntax check, with 6,549 records (6,534 + 15). There are no duplicate IDs or duplicate date+spot+fish entries, every fish is on the allowed list, and every record has a source URL.
+- **Step 9:** Stopped there. As the instructions say, `run-collect.ps1` rebuilds the single-file pages afterwards.
+
+All temporary files went in the system temp folder; I created nothing in `釣り/`.
+
+**Needs your action:** about 23 stray files from earlier runs are still in the `釣り/` folder: `hit.html`, `s_*.html`, `m_*.json`, `w_*.json` and others. The rules say only `data/catch-log.js` and `logs/` may be changed there, so I didn't delete them. Please delete them by hand. Two past incidents started with files like these: one broke the phone page for 3 days and one blocked git push for 5 days.
+
+Search sources checked (none had a usable catch):
+- [Kanagawa Prefecture fisheries report](https://www.pref.kanagawa.jp/documents/25063/tb20261106.pdf)
+- [千葉日報 catch reports](https://www.chibanippo.co.jp/fishing/chouka?page=1)
+- [日刊ゲンダイ article](https://www.nikkan-gendai.com/articles/view/life/378745/2)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4057331 chars / docs/index.html 4057331 / dist/artifact.html 4057172
+=== 2026-12-13 06:04 end (claude exit 0) ===
