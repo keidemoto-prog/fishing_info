@@ -93,3 +93,26 @@ YouTube の確認に使った検索結果：
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4090558 chars / docs/index.html 4090558 / dist/artifact.html 4090399
 === 2026-12-13 12:08 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-13 18:00 start ===
+auth: long-lived-token
+I ran the 18:00 collection (steps 1–9 of `収集手順.md`) and added **48 catch records** to `data/catch-log.js`: 32 for Tokyo Bay, 16 for Sagami Bay and none for Suruga Bay.
+
+**What was collected (12/13, 中潮)**
+- **Tokyo Bay:** 47 came from 釣割 (chowari), covering 松輪・走水・金沢・新山下・江戸川・千葉寒川・金谷・勝山 and nearby ports. Highlights: 成銀丸 had ワラサ with a top catch of 11, and やまてん丸 had a 44cm シロアマダイ. SSM浦賀 added 1: a ブリ from 金田湾イイゴ根.
+- **Sagami Bay:** includes 八隆丸 アマダイ 53cm, 愛正丸 シロアマダイ 52cm, ゆうせい丸 マダイ (12 for the boat), plus 宇佐美 and 伊東.
+- **Suruga Bay:** nothing. The three new イシグロ articles are freshwater spots outside the target area, and no new かめや posts showed up.
+- **Other sources:** 石田丸, 中根ボート, HIT, サニーサイド, 富浦 and スーパーフィッシング had nothing new. 浜千鳥's page didn't download on either try. The web search found nothing for 12/13.
+- Records with no target species, and those outside the area (白間津・下田・外房・茨城 etc.), were left out as the procedure says.
+
+**Checks:** `data/catch-log.js` loads as valid JavaScript (6648 records = 6600 + 48). There are no duplicates, every added species is on the allowed list, and every record has a source URL. Sea temperature and weather (`nearby`) come from Open-Meteo for 21 points. Because it's today's date, those values may include forecasts.
+
+**I changed 3 existing records:** the 3 SSM浦賀 records added at 12:00 had the wrong boat type. SSM浦賀 is a rental-boat service, so I changed them from 沖-釣り船 to 沖-ボート, matching its other 48 records. The procedure allows fixing obvious errors, and I noted it in the log.
+
+The log is added to `logs/2026-12-13.md`. The single-file HTML gets rebuilt automatically by `run-collect.ps1` afterwards, so I didn't touch it.
+
+**Needs you:** 23 leftover files from earlier runs are still sitting directly in the `釣り/` folder: `hit.html`, the `s_*.html` files, `m_*.json`, `w_*.json` and so on. I didn't create them, but they're the same kind of file that broke the phone page in a past incident. The procedure forbids creating files in that folder but doesn't say whether to delete them, so I've left them alone. Please delete them in File Explorer, or tell me to and I'll remove them.
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4122191 chars / docs/index.html 4122191 / dist/artifact.html 4122032
+=== 2026-12-13 18:07 end (claude exit 0) ===
