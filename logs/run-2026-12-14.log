@@ -1,0 +1,48 @@
+﻿
+=== 2026-12-14 00:00 start ===
+auth: long-lived-token
+`収集手順.md` の手順1〜9を最後まで実行し、今回（12/14 0:00の回）は釣果を **38件追加** しました。
+
+**結果**
+- 内訳は東京湾24件・相模湾11件・駿河湾3件です。
+  - 釣割（chowari）で12/13の新しい投稿を拾って37件。
+  - 石田丸の12/13の記事で1件（マアジ 最大20匹・カサゴ）。
+- 月曜ですが0時の回なので、これまでどおり「朝の回」とは扱わず、対象は12/13〜12/14にしました。
+- `data/catch-log.js` が正しく読めることを確認しました。全部で6686件です。追加した38件は、同じ記録の二重登録・リストにない魚種・出典URLの書き忘れのいずれもありません。
+- 記録（見たページ・採らなかった投稿・判断の理由）は `logs/2026-12-14.md` に残しました。
+
+**途中であったこと**
+1回目の書き込みで、追加分の行の改行の形式がファイルの他の部分と違ってしまいました。このファイルは今回の作業前は変更がなかったので、元に戻してから書き直しました。最終的な中身は正しい状態です。
+
+**確認していただきたいこと**
+- **このフォルダに不要なファイルが残ったまま**です（`hit.html`・`s_*.html`・`m_*.json`・`w_*.json` など24個。11/13と12/5の回に誤って作られたもの）。決まりでは、私は釣果データと記録以外のファイルを触れないので、そのままにしています。過去に同じような残りファイルでスマホ用ページが壊れたことがあるので、Dropboxのこのフォルダから手で削除していただくのをおすすめします。
+- 浜千鳥（久里浜）のページが2回続けて開けませんでした（時間切れ）。向こうのサイトの一時的な不調かもしれません。続くようなら知らせてください。
+- 毎回の手順どおり、Web検索で12/13の釣果記事やYouTubeも探しましたが、使えるものはありませんでした。
+
+Sources:
+- [千葉日報 今週の釣果](https://www.chibanippo.co.jp/fishing/chouka?page=1)
+- [日刊ゲンダイ 東京湾のアジ記事](https://www.nikkan-gendai.com/articles/view/life/378745/2)
+- [神奈川県 漁況情報 2026年11月号](https://www.pref.kanagawa.jp/documents/109725/wadai2026-11.pdf)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4147011 chars / docs/index.html 4147011 / dist/artifact.html 4146852
+=== 2026-12-14 00:06 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-14 06:00 start ===
+auth: long-lived-token
+I've finished this morning's 06:00 run (Monday): **10 new catches added** to `data/catch-log.js`, 4 in Tokyo Bay, 6 in Sagami Bay and none in Suruga Bay. The file loads correctly as JavaScript and has 6,696 records, with no duplicates.
+
+- **What was added:** all 10 are 12/13 catches from chowari, posted after the midnight run. Tokyo Bay: PALLAS (Daikoku canal, sea bass), 釣り船鶴 (マゴチ・ヒラメ), and 五郎丸 in Kamoi (カワハギ up to 38 fish, タチウオ). Sagami Bay: まなぶ丸 (53cm アマダイ), 太一丸, 五エム丸 (one post covering three boats, split into one record each), and たいぞう丸.
+- **Other sources:** the boat and shop blogs had nothing new, and web searches found nothing for 12/13. Hamachidori's site timed out for the third run in a row.
+- **Nearby conditions:** sea temperature, weather and wind come from Open-Meteo for 6 points. They may include forecast values.
+- **Log:** the summary for this run is added to `logs/2026-12-14.md`.
+- **Phone page:** steps 1–8 are done. The single-file HTML is rebuilt automatically by `run-collect.ps1`, but this run can't update the phone page (claude.ai Artifact) — use the method in the README.
+
+**Two problems during the run (both fixed):**
+1. When I edited one line with `sed`, it changed the line endings of the whole data file. I rebuilt the file from the last committed version plus only the new lines. The only difference from that version is now the added records and the 2 summary lines at the top.
+2. When writing the log I put the text in a double-quoted shell string, so the backticks in it ran as commands. That tried to run `data/catch-log.js` and a file under `/` as shell scripts. Both stopped immediately on syntax errors, and `git status` shows nothing was created or changed. It's recorded in the log.
+
+**Needs you:** the 23 leftover files from earlier runs are still sitting directly in the `釣り/` folder (`hit.html`, the `s_*.html` files, `m_*.json`, `w_*.json` and so on). The procedure forbids creating files there, but it doesn't say whether to delete them, so I've left them. Please delete them in File Explorer, or tell me to and I'll remove them.
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4153588 chars / docs/index.html 4153588 / dist/artifact.html 4153429
+=== 2026-12-14 06:05 end (claude exit 0) ===
