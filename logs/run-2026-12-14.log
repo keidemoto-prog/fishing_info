@@ -46,3 +46,25 @@ I've finished this morning's 06:00 run (Monday): **10 new catches added** to `da
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4153588 chars / docs/index.html 4153588 / dist/artifact.html 4153429
 === 2026-12-14 06:05 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-14 12:00 start ===
+auth: long-lived-token
+I ran the 12:00 collection, steps 1–9 of 収集手順.md, and added **46 catches** to `data/catch-log.js`: 28 in Tokyo Bay, 16 in Sagami Bay and 2 in Suruga Bay. The file passes `node --check` and loads with 6,742 records. None of the new records duplicates another record's id or date + spot + species.
+
+- **chowari (35 records):** 12/13 catches posted after the last run. These include 弁天屋 (one post covering 5 boats, split into one record each), 4 ちがさき丸 boats, 豊国丸 (マダイ up to 3.2kg), 長崎屋 (シロギス up to 120), 海渡 (田子の浦) and 山大丸 (清水).
+- **Sunnyside (9 records):** on 12/14 they posted catches from 12/7 to 12/13 all at once. Some of these are older than the usual "today and yesterday" window. I included them because earlier runs had no chance to pick them up; the last Sunnyside record before this was 11/29.
+- **HIT 三浦海岸 (1):** 12/13, ワラサ up to 68cm, 4 fish.
+- **Kameya (1):** カサゴ around 横須賀. The post only gives "early December", so I recorded it as month-only (`2026-12`) with no nearby conditions.
+- **Sea conditions:** water temperature, weather and wind come from Open-Meteo for 22 spots and dates. They may include forecast values.
+- **Skipped:** posts with only non-target fish (ヤリイカ, マダコ, フグ, etc.) and everything outside the three bays.
+- **Other sources:** 石田丸, 中根ボート, SSM浦賀, イシグロ and the rest had nothing new. Two web searches found no 12/13 articles or YouTube videos.
+
+The details for this run are added to `logs/2026-12-14.md`. The single-file HTML is rebuilt automatically by `run-collect.ps1`; the phone page has to be updated separately, as the README describes.
+
+**Needs your attention:**
+- **Hamachidori's site** has timed out for the 4th run in a row, so its catches aren't being collected.
+- **Leftover files:** 23 pages and files saved by earlier runs are still loose in the `釣り/` folder (`hit.html`, the `s_*.html` files, `m_*.json`, `w_*.json` and so on). They don't break the page build now, but the procedure forbids extra files there. Please delete them in File Explorer, or tell me to and I'll do it.
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4183229 chars / docs/index.html 4183229 / dist/artifact.html 4183070
+=== 2026-12-14 12:08 end (claude exit 0) ===
