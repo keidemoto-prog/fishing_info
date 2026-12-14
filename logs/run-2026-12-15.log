@@ -1,0 +1,21 @@
+﻿
+=== 2026-12-15 00:00 start ===
+auth: long-lived-token
+I ran every step in `収集手順.md` for the 0:00 run on 2026-12-15, searching fishing dates 12/14–12/15. I added 4 new catch records (Tokyo Bay 2, Sagami Bay 2, Suruga Bay 0) to `data/catch-log.js`, and the file still loads correctly as JavaScript.
+
+**What was added** (all from the Chowari catch listings, and all from fishing on 12/13):
+- **Aishō-maru (Hayama), horse mackerel mixed-catch boat:** horse mackerel 11–30 per angler, yellowtail (warasa) 3.8–6.5 kg, flounder (6 on the boat), red sea bream 3.1 kg. The 12/14 trip was cancelled, so I took the catch from the post's look-back at 12/13.
+- **Minoru-maru (Uraga), daytime squid boat:** bigfin reef squid 0.4–0.7 kg, 0–4 per angler.
+- **Masami-maru (Koshigoe):** yellowtail, flounder and tilefish. The post gives no counts or sizes.
+- **Tsuri-Taki (Funabashi), light-tackle horse mackerel boat:** horse mackerel 17–25 cm, 10–30 per angler.
+
+There was almost nothing from 12/14 itself: heavy rain and north wind kept many boats in port. The Ishiguro tackle-shop blog had 2 new posts, but neither qualified (one was mainly a non-target fish, the other outside the areas). The other shop and boat blogs had nothing new. Web and YouTube searches found nothing usable. Where an article had no sea temperature or weather, I used Open-Meteo values for each spot.
+
+**Checks:** there are no duplicates, every fish is on the target list, and each new record has a source URL and nearby sea and weather data. The update time and run summary at the top of the file are updated. Notes on what was checked are in `logs/2026-12-15.md`. I kept my working files in a temp folder, so the only new file in `釣り/` is that log.
+
+**Needs your attention:**
+- **Leftover files:** pages that earlier runs saved by mistake are still in `釣り/`: `hit.html`, `ssm.html` and the like (from 11/13), `s_*.html`, and `m_*.json` / `w_*.json` (from 12/5). The rules don't let a run delete files, so please delete them yourself. In September, a file like these broke the phone page for 3 days.
+- **Hamachidori:** the Hamachidori site (Kurihama) has now timed out on 6 runs in a row.
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4202136 chars / docs/index.html 4202136 / dist/artifact.html 4201977
+=== 2026-12-15 00:04 end (claude exit 0) ===
