@@ -19,3 +19,25 @@ There was almost nothing from 12/14 itself: heavy rain and north wind kept many 
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4202136 chars / docs/index.html 4202136 / dist/artifact.html 4201977
 === 2026-12-15 00:04 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-15 06:00 start ===
+auth: long-lived-token
+I ran all 9 steps of `収集手順.md` for the 06:00 Tuesday run. It added **10 new catch records** to `data/catch-log.js`: 7 Tokyo Bay, 2 Sagami Bay, 1 Suruga Bay.
+
+- **Where they came from:** all 10 are chowari posts from boats in the target areas. Nine are trips on 12/13 that were posted late, and one is from 12/14 (棒面丸, 松輪: マダイ and イナダ). Bad weather on 12/14 meant few boats went out.
+  - Tokyo Bay: ひらい丸 (3 boats: LTアジ, タチウオ, カワハギ), Friend☆Ship サワラ, こうゆう丸 タチウオ, 東丸 ワラサ, plus the 棒面丸 trip above.
+  - Sagami Bay: 海真丸 and 椿丸 アマダイ.
+  - Suruga Bay: 真正丸 アオリイカ and アジ.
+- **Sea and weather values:** none of the posts gave a water temperature or weather, so each record uses nearby values from Open-Meteo. I didn't make up any numbers.
+- **Shop and boat blogs:** nothing new to add. HIT三浦海岸 has one new Instagram post, but I couldn't read its caption, so I skipped it. The 浜千鳥 site timed out again (7 runs in a row).
+- **Web and YouTube searches:** nothing from 12/14 for these areas.
+- **Header and log:** the file's "last updated" note is set to 2026-12-15 06:00, and the run is recorded in `logs/2026-12-15.md`.
+- **Check:** the file still loads as valid JavaScript (6,781 records, up from 6,771), with no repeated IDs and no duplicate date + place + fish entries.
+
+Building the single-page HTML is left to `run-collect.ps1`, which does it after this step. I did all scratch work in the temp folder and created no new files in `釣り/`.
+
+**Needs your action:** 23 stray scraped files from earlier runs are still in the `釣り/` folder (hit.html, s_*.html, m_*.json, w_*.json and others). The rules don't allow these files there, and one like them broke the phone page once before. I didn't delete them; please remove them by hand.
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4208649 chars / docs/index.html 4208649 / dist/artifact.html 4208490
+=== 2026-12-15 06:03 end (claude exit 0) ===
