@@ -29,3 +29,40 @@ auth: long-lived-token
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4235699 chars / docs/index.html 4235699 / dist/artifact.html 4235540
 === 2026-12-16 00:03 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-16 06:00 start ===
+auth: long-lived-token
+I finished the 06:00 collection run, following every step in `収集手順.md` from 1 to 9. One record was added.
+
+**Steps 1–2:** Today is 2026-12-16, a Wednesday, so this is a normal run covering 12/15–12/16.
+
+**Step 3 (sources):**
+- **chowari:** I checked 30 pages (150 posts). After removing posts already recorded or already checked, 3 new ones were left. Only たいぞう丸 qualified. 太一丸 caught only ホウボウ, which isn't on the target list, and Extreme (Hamamatsu) is outside the area.
+- **Shop blogs:** 石田丸, 中根ボート, SSM浦賀, かめや, イシグロ, スーパーフィッシング, 富浦, and サニーサイド had no new posts. HIT三浦海岸 has one new Instagram post, but its text can't be read, so I didn't use it. 浜千鳥 timed out again (11 runs in a row).
+- **WebSearch:** nothing new from TSURINEWS or YouTube.
+
+**Steps 4–5:** I added one record to the top of `data/catch-log.js`:
+- たいぞう丸 (葉山), 12/15, アマダイ五目: シロ・アカアマダイ 23–50.5cm, 0–7 fish.
+- The duplicate check found no existing record with the same date, spot and species.
+- The nearby weather data uses the same Open-Meteo 葉山沖 numbers as the 愛正丸 record from the same port and day. A fresh query for that day came back with slightly different wind and air-temperature numbers, so I kept the same values for consistency.
+
+**Step 6:** I updated `lastUpdated` to "2026-12-16 06:00" and set `lastRunNote` to "1件追加（東京湾0・相模湾1・駿河湾0）…".
+
+**Step 7:** I added a "06:00 回" section to `logs/2026-12-16.md` with the URLs checked, what was rejected and why, and the check results.
+
+**Step 8:** The file passes `node --check` and loads correctly: 6822 records, no duplicate ids.
+
+**Step 9:** I stopped there. `run-collect.ps1` rebuilds the single-file HTML after this.
+
+**One thing you need to do:** there are 23 leftover files directly in the `釣り/` folder (`hit.html`, the `s_*.html` files, `m_*.json`, `w_*.json`, and so on), from 11/13 and 12/5. The instructions forbid files there, so you need to delete them by hand. I didn't delete them myself.
+
+Sources:
+- [chowari 釣果情報](https://www.chowari.jp/catch/)
+- [たいぞう丸 釣果](https://www.chowari.jp/ship/00449/catch/)
+- [Tsurinews (excite)](https://www.excite.co.jp/news/article/Tsurinews_tsurinews233800/)
+- [yutura こじTV!](https://yutura.net/channel/37296/video/C4rwO42njOc/)
+- [terukosan 休日は釣りに夢中!](https://terukosan.com/holiday-fishing-flathead-yokohama-20261212/)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4236480 chars / docs/index.html 4236480 / dist/artifact.html 4236321
+=== 2026-12-16 06:02 end (claude exit 0) ===
