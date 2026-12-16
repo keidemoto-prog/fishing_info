@@ -66,3 +66,36 @@ Sources:
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4236480 chars / docs/index.html 4236480 / dist/artifact.html 4236321
 === 2026-12-16 06:02 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-16 12:00 start ===
+auth: long-lived-token
+I ran all 9 steps of `収集手順.md` for the 12:00 collection on 2026-12-16.
+
+**Result: 21 catches added** (Tokyo Bay 15, Sagami Bay 6, Suruga Bay 0). All are from chowari and are fishing trips from 12/15. The boats posted them late, so they weren't in the list during the 00:00 and 06:00 runs.
+- **Tokyo Bay:** 弁天屋 (5 boats), 米元 (2), 荒川屋 (2), えさ政, 新明丸, ゴーゴーガイド, 打木屋, 長崎屋, 山下丸.
+- **Sagami Bay:** 五エム丸 (3 boats), 孝太郎丸, 弘美丸, 太一丸.
+- **Sea and weather values:** none of the posts gave a water temperature. I filled in nearby water temperature and weather from Open-Meteo for 12/15. These may include forecast values.
+
+**Other sources:**
+- No new posts on the shop and boat blogs (石田丸, 中根ボート, SSM浦賀, HIT, イシグロ, サニーサイド, etc.).
+- かめや had one new post, a fish not on our list.
+- 浜千鳥 timed out again (12 runs in a row now).
+- The TSURINEWS and YouTube searches found nothing for this period.
+
+**Fix to an earlier run:** the 06:00 run skipped 太一丸's catch as "only off-list fish". chowari's species field also lists カンパチ, which is on the list, so I added it this time and noted the fix in the log. No count or size was given for the カンパチ.
+
+**Checks:** `data/catch-log.js` loads as valid JavaScript with 6843 records. There are no duplicate IDs, and the new records don't repeat any existing date + spot + species. All new species are on the target list. I updated `lastUpdated` and `lastRunNote`, and added a 12:00 section to `logs/2026-12-16.md`. My working files are in a temp folder outside `釣り/`.
+
+**Needs you:** 23 leftover files from earlier runs are still sitting directly in `釣り/`: `hit.html`, `s_*.html` and others from 11/13, plus `m_*.json` and `w_*.json` from 12/5. The procedure doesn't allow me to touch them. Please delete them by hand. A similar stray file once broke the phone page for 3 days.
+
+The all-in-one HTML gets rebuilt automatically by `run-collect.ps1` after this run, so I left it alone.
+
+Sources (searches only, no usable results):
+- [TSURINEWS article list (excite)](https://www.excite.co.jp/news/source/Tsurinews/?p=14)
+- [千葉日報 catch reports](https://www.chibanippo.co.jp/fishing/chouka?page=1)
+- [こじTV (yutura)](https://yutura.net/channel/37296/video/C4rwO42njOc/)
+- [terukosan.com (BS釣りビジョン show listing)](https://terukosan.com/holiday-fishing-flathead-yokohama-20261212/)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4250470 chars / docs/index.html 4250470 / dist/artifact.html 4250311
+=== 2026-12-16 12:04 end (claude exit 0) ===
