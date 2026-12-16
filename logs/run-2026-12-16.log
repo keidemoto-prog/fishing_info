@@ -99,3 +99,36 @@ Sources (searches only, no usable results):
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4250470 chars / docs/index.html 4250470 / dist/artifact.html 4250311
 === 2026-12-16 12:04 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-16 18:00 start ===
+auth: long-lived-token
+I ran the 18:00 collection run in `収集手順.md` (steps 1–9) for 12/15–12/16 and added **30 catch records**: 19 Tokyo Bay, 10 Sagami Bay, 1 Suruga Bay.
+
+**What was added:**
+- **chowari (29):** 26 catches from today, 12/16, plus 3 posts for 12/15 that went up late (守山丸, PLAYFUL FISHING, 平作丸).
+  - Highlights: 庄治郎丸 タチウオ 3–52 (largest 121cm), a 57cm シロアマダイ, and good ワラサ boats out of 松輪 (正海丸 1–9, 成銀丸 0–3).
+- **かめや 清水店 (1):** a 72cm ワラサ from the Shizuoka surf on 12/15.
+- **Sea and weather values:** no post gave a water temperature, so I filled in nearby values from Open-Meteo. Today's values may still include forecast data.
+
+**Other sources:**
+- No new posts on the shop and boat blogs: 石田丸, 中根ボート, SSM浦賀, HIT, サニーサイド, スーパーフィッシング, 富浦.
+- イシグロ had two new posts, but both are outside our areas.
+- 浜千鳥 timed out again. That's 13 runs in a row now.
+- The TSURINEWS and YouTube searches found nothing for this period.
+
+**Skipped:** posts with only off-list fish (ヤリイカ, イシモチ, フグ, etc.) and boats outside our areas (勝浦, 飯岡, 鴨川, 大原).
+
+**Checks:** `data/catch-log.js` loads as valid JavaScript with 6873 records (6843 + 30). There are no duplicate IDs, and the new records don't repeat any existing date + spot + species. All new species are on the target list, and every new record has a source URL and nearby values. I updated `lastUpdated` and `lastRunNote`, and added an 18:00 section to `logs/2026-12-16.md`. My working files are in a temp folder outside `釣り/`. `run-collect.ps1` rebuilds the all-in-one HTML after this run, so I left it alone.
+
+**Needs you:** 23 leftover files from earlier runs are still sitting directly in `釣り/`: `hit.html` and 7 others from 11/13, 9 `s_*.html` files, and 6 `m_*.json` / `w_*.json` files from 12/5. The procedure doesn't allow me to touch them, so please delete them by hand. A similar stray file once broke the phone page for 3 days.
+
+Sources (searches only, no usable results):
+- [tsurihack.com/7960](https://tsurihack.com/7960)
+- [excite TSURINEWS article](https://www.excite.co.jp/news/article/Tsurinews_tsurinews233800/)
+- [千葉日報 catch reports](https://www.chibanippo.co.jp/fishing/chouka?page=1)
+- [こじTV (yutura)](https://yutura.net/channel/37296/video/C4rwO42njOc/)
+- [anglers.jp/catches/6366013](https://anglers.jp//catches/6366013)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4270428 chars / docs/index.html 4270428 / dist/artifact.html 4270269
+=== 2026-12-16 18:06 end (claude exit 0) ===
