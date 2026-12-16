@@ -27,3 +27,28 @@ auth: long-lived-token
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4290110 chars / docs/index.html 4290110 / dist/artifact.html 4289951
 === 2026-12-17 00:05 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-17 06:00 start ===
+auth: long-lived-token
+I ran all the steps in `収集手順.md` for the 06:00 run on Thursday 2026-12-17, the normal run covering 12/16–12/17. **I added 0 records** because nothing new and usable came out in the six hours since the 00:00 run.
+
+**What I checked:**
+- **chowari (pages 1–15):** 53 Kanto/Shizuoka items. 37 are already in the log. The other 16 were all turned down in the 00:00 run, either because the fish isn't on the target list (ヤリイカ, マダコ, フグ, クロムツ and others) or because the spot is outside the three bays (御宿, 大原, 勝浦, 鴨川 and others).
+- **Boat and shop blogs:** 石田丸, 中根ボート, SSM浦賀, HIT三浦海岸, イシグロ, スーパーフィッシング, 富浦, and サニーサイド have no new catches. かめや釣具 has three new posts, but they are a reel pre-order notice and a points-day sale, with no catch reports.
+- **浜千鳥:** timed out, as it has on every run for a while; the log counts this as the 15th in a row. If it keeps failing, it may be worth checking whether the site has moved or now blocks automated access.
+- **YouTube and TSURINEWS:** two web searches found nothing for the target dates.
+
+**What I changed:**
+- `data/catch-log.js`: only the `lastUpdated` / `lastRunNote` lines, now showing "0件追加". The file still loads as valid JavaScript with 6,903 records.
+- `logs/2026-12-17.md`: added a 06:00 entry at the top listing the URLs I checked and the result.
+- My working files are in the temp folder. I created nothing new in `釣り/`.
+
+**One thing for you to do:** about 23 leftover files from the 11/13 and 12/05 runs are still in the `釣り/` folder, against the rules: `hit.html`, `s_*.html`, `m_*.json`, `w_*.json` and others. They're pages earlier runs saved by mistake, and the same kind of file broke the phone page for three days in September. I didn't delete them because I didn't create them and deleting can't be undone, so please delete them yourself. Everything in the folder ending in `.html` or `.json` except `tsuriha_all-in-one.html` and `釣果ログ.html` can go.
+
+Sources:
+- [anglers.jp catch 6289025](https://anglers.jp//catches/6289025)
+- [Shizuoka fisheries monthly report gepo2512](https://fish-exp.pref.shizuoka.jp/05wait/gepo_pdf/gepo2512.pdf)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4290107 chars / docs/index.html 4290107 / dist/artifact.html 4289948
+=== 2026-12-17 06:02 end (claude exit 0) ===
