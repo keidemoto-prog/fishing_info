@@ -31,3 +31,23 @@ Sources:
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4323498 chars / docs/index.html 4323498 / dist/artifact.html 4323339
 === 2026-12-18 00:02 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-18 06:00 start ===
+auth: long-lived-token
+I ran all 9 steps in `収集手順.md` for the 06:00 run on 2026-12-18. **No new catches were found, so 0 records were added.**
+
+- **Period searched:** 12/17 to 12/18. It's Friday, so this was a normal run, not the Monday weekend catch-up.
+- **chowari:** all 20 pages show the same posts as the 00:00 run. 17 aren't in the log yet, and earlier runs already rejected them all: either the area is outside our range (Ohara, Katsuura, Iioka and similar) or the fish isn't on the target list.
+- **Shop and boat blogs:** nothing new from Ishida-maru, Nakane Boat, SSM Uraga, Kameya, Ishiguro, Super Fishing, Tomiura or Sunnyside. Hamachidori timed out again, for the 19th run in a row.
+- **One post skipped:** HIT三浦海岸 put up a new Instagram post on 12/17. It has no caption I could read, so there's no date or fish to record. Their 12/12–13 posts called it the last trip of the season, so this may be a season-closing post. The next run will check it again.
+- **Web searches:** two searches (YouTube and TSURINEWS) turned up nothing from these dates.
+
+I updated only the two META lines (`lastUpdated` = "2026-12-18 06:00" and `lastRunNote`) in `data/catch-log.js`. The file passes `node --check` and still loads with 6,954 records. I added a 06:00 entry at the top of `logs/2026-12-18.md`. Rebuilding the single-file HTML is left to `run-collect.ps1`, as the procedure says.
+
+**One thing for you to do:** 23 leftover files from earlier runs are still sitting directly in `釣り/`: `hit.html`, `s_*.html`, `m_*.json`, `w_*.json` and others, dated 11/13 and 12/5. The rules for this folder ban them and a file like these broke the phone page once before. I didn't delete them myself, so please delete them by hand. My working files went to the temp folder only.
+
+Search sources: [pref.kanagawa.jp](https://www.pref.kanagawa.jp/documents/113910/06.pdf), [tsurihack.com](https://tsurihack.com/9128), [chibanippo.co.jp](https://www.chibanippo.co.jp/fishing/chouka?page=1), [excite/Tsurinews](https://www.excite.co.jp/news/article/Tsurinews_tsurinews233800/). None of them had catches from these dates.
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4323489 chars / docs/index.html 4323489 / dist/artifact.html 4323330
+=== 2026-12-18 06:02 end (claude exit 0) ===

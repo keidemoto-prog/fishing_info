@@ -8,8 +8,8 @@
  *   { obs:"観測地点名", waterTempC, weather, windMS, windDir, waveM, airTempC, time:"YYYY-MM-DD" }
  */
 window.CATCH_LOG_META = {
-  lastUpdated: "2026-12-18 00:00",
-  lastRunNote: "1件追加（東京湾0・相模湾1・駿河湾0）。chowari の愛正丸 12/16 アジ五目船（12/17 表記の遅れ投稿）。12/17 夜〜12/18 0時の新着はほかに無し、直ブログも新着なし（イシグロ・かめやの新着はエリア外／釣果なし）、浜千鳥はタイムアウト"
+  lastUpdated: "2026-12-18 06:00",
+  lastRunNote: "0件追加（東京湾0・相模湾0・駿河湾0）。12/18 0時〜6時の新着なし（chowari は前回と同じ顔ぶれ、直ブログも新着なし。HIT三浦海岸の新しいInstagram投稿 12/17 はキャプションが取れず不採用）、浜千鳥はタイムアウト"
 };
 
 window.CATCH_LOG = [
