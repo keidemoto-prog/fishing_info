@@ -8,11 +8,13 @@
  *   { obs:"観測地点名", waterTempC, weather, windMS, windDir, waveM, airTempC, time:"YYYY-MM-DD" }
  */
 window.CATCH_LOG_META = {
-  lastUpdated: "2026-12-17 18:00",
-  lastRunNote: "15件追加（東京湾9・相模湾6・駿河湾0）。chowari の 12/17 昼〜夕方の投稿（12/17 釣行13件・12/16 遅れ投稿2件）。直ブログは新着なし（イシグロ新着3件は愛知・浜松でエリア外）、浜千鳥はタイムアウト"
+  lastUpdated: "2026-12-18 00:00",
+  lastRunNote: "1件追加（東京湾0・相模湾1・駿河湾0）。chowari の愛正丸 12/16 アジ五目船（12/17 表記の遅れ投稿）。12/17 夜〜12/18 0時の新着はほかに無し、直ブログも新着なし（イシグロ・かめやの新着はエリア外／釣果なし）、浜千鳥はタイムアウト"
 };
 
 window.CATCH_LOG = [
+  // ---------- 12-18 00:00回 追加分（chowari 1） ----------
+  {id: "2026-12-16-sagami-18a001", date: "2026-12-16", area: "sagami", spot: "葉山鐙摺港（葉山町） 愛正丸 アジ五目船", spotType: "沖-釣り船", method: "アジ五目（サバエサ・アジの泳がせ・落とし込み）", species: ["アジ","ワラサ","ヒラメ","サバ"], result: "アジ 20〜40cm 6〜24匹 / ワラサ 3.3〜4.2kg 0〜2匹（2本の方が2人） / ヒラメ 1.7〜2.4kg 0〜2匹 / デカサバ交じり", tideName: "小潮", waterTempC: null, waterTempSource: "", weather: "", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（葉山沖）", waterTempC: 19.8, weather: "曇り", windMS: 7.3, windDir: "北", waveM: 0.48, airTempC: 9.5, time: "2026-12-16"}, sourceName: "愛正丸（chowari）", sourceUrl: "https://www.chowari.jp/ship/00451/catch/", note: "choka 5377707。chowari 表記の釣行日は 12/17 だが本文で 12/17 は定休日、釣果は「12月16日（水）釣果プレイバック」のアジ五目船と明記されているため 12/16 とした。chowari 釣果一覧（12/18 0時時点）。nearby は同日同地点の既存レコードの Open-Meteo 値を流用"},
   // ---------- 12-17 18:00回 追加分（chowari 15） ----------
   {id: "2026-12-17-wanko-miura-17e001", date: "2026-12-17", area: "wanko-miura", spot: "松輪江奈漁港（三浦市） 成銀丸 カワハギ船", spotType: "沖-釣り船", method: "カワハギ", species: ["カワハギ"], result: "カワハギ 15〜28cm 3〜9匹（悪天候で3名、良型多い）", tideName: "小潮", waterTempC: null, waterTempSource: "", weather: "", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（松輪沖）", waterTempC: 21.4, weather: "雨", windMS: 9.32, windDir: "北", waveM: 1.72, airTempC: 16.6, time: "2026-12-17"}, sourceName: "成銀丸（chowari）", sourceUrl: "https://www.chowari.jp/ship/00332/catch/", note: "choka 5377684。chowari 釣果一覧（12/17 18時時点）。nearby は Open-Meteo 値（予報値を含む可能性あり）"},
   {id: "2026-12-17-wanko-boso-17e002", date: "2026-12-17", area: "wanko-boso", spot: "伊戸漁港（館山市） 九左衛門丸", spotType: "沖-釣り船", method: "午前マダイ五目", species: ["マダイ"], result: "マダイ 1.0〜4.0kg 合計3匹", tideName: "小潮", waterTempC: null, waterTempSource: "", weather: "雨", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（伊戸沖）", waterTempC: 22.4, weather: "雨", windMS: 7.78, windDir: "北", waveM: 2.42, airTempC: 17.6, time: "2026-12-17"}, sourceName: "九左衛門丸（chowari）", sourceUrl: "https://www.chowari.jp/ship/00983/catch/", note: "choka 5377683。chowari 釣果一覧（12/17 18時時点）。nearby は Open-Meteo 値（予報値を含む可能性あり）"},
