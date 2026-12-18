@@ -23,3 +23,37 @@ auth: long-lived-token
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4356564 chars / docs/index.html 4356564 / dist/artifact.html 4356405
 === 2026-12-19 00:05 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-19 06:00 start ===
+auth: long-lived-token
+I ran all 9 steps of `収集手順.md` for the 12/19 06:00 run and added 11 new catch records to `data/catch-log.js`.
+
+**What was added:** catches from 12/18. Ten came from 釣割 (chowari) and one from HIT三浦海岸's Instagram.
+- **相模湾 (5):** 孝太郎丸 マダイ, 弘美丸 マダイ・アジ・サバ, 優神丸 ブリ up to 7kg, 浅八丸 タチウオ, まなぶ丸 アマダイ
+- **東京湾 (6):** 山下丸 アマダイ and カワハギ, 教至丸 カワハギ and アジ, HIT三浦海岸 rental-boat カワハギ, えさ政 カワハギ (羽田)
+- **駿河湾 (0):** nothing new.
+
+**Left out:** catches of non-target fish (キンメ, アカムツ, メジナ) and boats outside the covered areas (外房 and 熱海).
+
+**Checks and updates:**
+- `node --check` passes and the file loads: 7,047 records, no duplicate IDs, no duplicate date + spot + species, every species is on the allowed list.
+- `CATCH_LOG_META` is updated.
+- This run's notes (URLs checked, decisions) are appended to `logs/2026-12-19.md`.
+- I didn't create any files in `釣り/`; all temporary work stayed in %TEMP%.
+
+**Things to know:**
+- The 12/18 weather and sea values (`nearby`) were reused from the 00:00 run's Open-Meteo data. They may include forecast values, not just observations.
+- 浜千鳥's site timed out again (22 runs in a row now).
+- The YouTube and TSURINEWS searches found nothing from 12/18–19.
+- **Please delete by hand:** the leftover files directly in `釣り/` are still there. They are `hit.html`, `ishiguro.html`, `kameya.html`, `nakane.html`, `ssm.html`, `sunny.html`, `super.html` and `tomiura.html` (from 11/13), nine `s_*.html` files, and six `m_*.json` / `w_*.json` files (from 12/5). The instructions don't allow me to delete them.
+
+Sources for the web search:
+- [tsurihack.com](https://tsurihack.com/9095)
+- [anglers.jp](https://anglers.jp//catches/6366013)
+- [chibanippo.co.jp](https://www.chibanippo.co.jp/articles/717719)
+- [TSURINEWS list (excite)](https://www.excite.co.jp/news/source/Tsurinews/?p=2)
+- [静岡県水産・海洋技術研究所](https://fish-exp.pref.shizuoka.jp/05wait/gepo_pdf/gepo2512.pdf)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4363398 chars / docs/index.html 4363398 / dist/artifact.html 4363239
+=== 2026-12-19 06:05 end (claude exit 0) ===
