@@ -51,3 +51,37 @@ Search sources: [pref.kanagawa.jp](https://www.pref.kanagawa.jp/documents/113910
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4323489 chars / docs/index.html 4323489 / dist/artifact.html 4323330
 === 2026-12-18 06:02 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-18 12:00 start ===
+auth: long-lived-token
+`収集手順.md` の手順1〜9をすべて実行しました（12:00回）。追加したのは13件で、`data/catch-log.js` は正しく読み込めることを確認済みです。
+
+**追加した13件（すべて釣割の 12/16〜17 の釣果）**
+- **東京湾奥（4件）**: PALLAS（大黒運河）12/17 ブリ・シーバス、12/16 シーバス／Mothership Connection（木更津）サワラ・イナダ・シーバス／ゴーゴーガイドサービス（呑川）シーバス
+- **東京湾口・三浦側（5件）**: 山下丸 カワハギ／教至丸 カワハギとアジ・マダイ／房丸 アジ 22〜43cm／浜鈴丸 マダイ 竿頭12匹
+- **東京湾口・房総側（1件）**: 松大丸（白間津）ソーダカツオ
+- **相模湾（3件）**: 浅八丸・豊漁丸・たいぞう丸 のアマダイほか
+- **駿河湾**: 0件
+
+**その他の結果**
+- 近くの海の水温・天気・風・波は Open-Meteo の値を入れました。
+- 船宿・釣具店のブログに対象の新着はありませんでした。浜千鳥はサイトが応答せず、これで20回連続です。
+- YouTube・TSURINEWS の検索でも、対象期間の釣果は見つかりませんでした。
+- 今回の13件は、0時・6時の回で「新着なし」とされていた時間帯のものです。今回の確認で拾えたので、取りこぼしはありません。
+
+**確認したこと**
+- データファイルは正しく読み込めました（全6967件）。
+- 同じ記録の重複や、ID の重複はありません。
+- 作業ログは `logs/2026-12-18.md` の先頭に書きました。スマホ用ページの作り直しは、このあと `run-collect.ps1` が自動で行います。
+
+**手で削除していただきたいファイル（前回から継続）**
+`釣り/` フォルダの直下に、以前の回が残した作業ファイルがあります。`hit.html`・`ishiguro.html` など8個（11/13）、`s_` で始まる `.html` 9個、`m_`・`w_` で始まる `.json` 6個（12/5）です。収集手順ではこのフォルダに作業ファイルを置くことが禁止されているため、今回は手を付けていません。Dropbox のフォルダを開いて削除してください。
+
+Sources:
+- [こじTV!](https://yutura.net/channel/37296/video/C4rwO42njOc/)
+- [千葉日報 釣果](https://www.chibanippo.co.jp/fishing/chouka?page=1)
+- [静岡県水産・海洋技術研究所 gepo2512](https://fish-exp.pref.shizuoka.jp/05wait/gepo_pdf/gepo2512.pdf)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4313631 chars / docs/index.html 4313631 / dist/artifact.html 4313472
+=== 2026-12-18 12:04 end (claude exit 0) ===
