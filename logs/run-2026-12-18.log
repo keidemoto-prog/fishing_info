@@ -85,3 +85,39 @@ Sources:
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4313631 chars / docs/index.html 4313631 / dist/artifact.html 4313472
 === 2026-12-18 12:04 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-18 18:00 start ===
+auth: long-lived-token
+I ran every step (1–9) in `収集手順.md` for the 18:00 run. 45 new catches went into `data/catch-log.js`.
+
+**What was added (12/17–12/18 trips):**
+- **東京湾: 24**
+  - 湾奥 7: mostly アジ boats from 金沢八景 and 横浜, plus 2 シーバス
+  - 湾口三浦 11: マダイ・ワラサ boats from 松輪, カワハギ, アジ, and one new 中根ボート blog post (マダイ 50cm, アジ, カワハギ)
+  - 湾口房総 6: タチウオ, カワハギ, ワラサ, アジ
+- **相模湾: 20.** カワハギ, アマダイ, マダイ, タチウオ, アジ and アオリイカ from 佐島, 長井, 腰越, 片瀬, 平塚 and 宇佐美.
+- **駿河湾: 1.** シロアマダイ from 清水 (山大丸).
+
+All but the 中根ボート post came from 釣割 (chowari). The weather was good on 12/18, so many boats went out and posted that day. Water temperature and weather for each catch come from Open-Meteo. For 12/18 these may include forecast values, because the day isn't over yet.
+
+**Checked:**
+- The file loads as valid JavaScript: 7,012 records (6,967 + 45).
+- There are no duplicate records, and every fish is on the allowed list.
+- The update time and summary note at the top of the file are updated.
+- A dated entry is added at the top of `logs/2026-12-18.md`.
+
+**Nothing new from:**
+- 石田丸, SSM浦賀, HIT三浦海岸, かめや, イシグロ, スーパーフィッシング, 富浦 and サニーサイド
+- Two web searches for YouTube and TSURINEWS
+- 浜千鳥, which timed out again (21 runs in a row)
+
+I left out boats outside the target area (大原, 勝浦, 飯岡 and others) and fish not on the list, such as ヤリイカ, キンメ and マダコ.
+
+**Needs your attention:** 23 old leftover files from earlier runs are still loose in the `釣り/` folder. They are `hit.html`, `s_*.html`, `m_*.json`, `w_*.json` and others, dated 11/13 and 12/5. The rules don't allow me to tidy that folder, so I didn't delete them. Please delete them yourself in Explorer. Today's 06:00 and 12:00 runs flagged the same thing.
+
+As the instructions say, `run-collect.ps1` will rebuild `tsuriha_all-in-one.html` and the other single-file pages after this. The phone page (Artifact) has to be updated separately.
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4341533 chars / docs/index.html 4341533 / dist/artifact.html 4341374
+=== 2026-12-18 18:06 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
