@@ -28,3 +28,30 @@ auth: long-lived-token
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4429260 chars / docs/index.html 4429260 / dist/artifact.html 4429101
 === 2026-12-20 00:05 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 1
+
+=== 2026-12-20 06:00 start ===
+auth: long-lived-token
+I ran the 06:00 collection from `収集手順.md`, steps 1 to 9, and added **19 new catch records** to `data/catch-log.js`. All are fishing trips from 12/19, and all came from chowari.
+
+- **Tokyo Bay: 9.** Six from the inner bay (豆や, PALLAS, 3 from 忠彦丸, えさ政) and three from the Miura side of the bay mouth (2 from 棒面丸, 岩伊丸).
+- **Sagami Bay: 6.** たいぞう丸, 二階屋丸, 豊漁丸, 隠徳丸, 飯岡丸, 浅八丸.
+- **Suruga Bay: 4.** 3 from 魚磯丸 (久料) and 1 from 橋安丸 (焼津).
+
+**How I checked:**
+- **Duplicates:** none. No new record matches an existing one on date, spot and fish.
+- **Fish species:** all are on the allowed list. Posts for fish not on the list (キハダ, トラフグ, ヤリイカ, etc.) and posts from outside the three bays were skipped.
+- **Nearby sea and weather values:** four new points came from Open-Meteo (久料沖, 焼津沖, 羽田沖, 東京港沖). The rest reuse 12/19 values already in the file. Because these were fetched on the day itself, they may include forecast values.
+- **File check:** `node --check` passes and the file loads with 7169 records (7150 + 19). The update time and summary at the top of the file (`CATCH_LOG_META`) are updated.
+- **Log:** I added a 06:00 section to `logs/2026-12-20.md` with the URLs checked, the skipped posts and the judgement calls.
+
+**Other sources:** the other shop and boat pages had nothing new. HIT三浦海岸 has a new post from 12/19 17:30, but it has no caption, so there was nothing to record. One YouTube/web search for 12/19 found no usable catches.
+
+As the instructions say, rebuilding the single-file HTML is left to `run-collect.ps1`. All temporary files went to `%TEMP%`, and I created no new files in `釣り/`.
+
+**Needs your attention:** old leftover files are still in the `釣り/` folder: `hit.html`, `s_*.html`, `m_*.json`, `w_*.json` and the others listed in the log. They date from 11/13 and 12/5, and earlier logs have already asked for them to be deleted. I did not delete them myself. Since the same kind of stray file has broken the phone page before, please delete them by hand.
+
+Search result (nothing used): [TSURINEWS via Excite](https://www.excite.co.jp/news/article/Tsurinews_tsurinews156367/), [anglers.jp](https://anglers.jp//catches/6366013)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4441814 chars / docs/index.html 4441814 / dist/artifact.html 4441655
+=== 2026-12-20 06:06 end (claude exit 0) ===
