@@ -80,3 +80,25 @@ Sources:
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4465958 chars / docs/index.html 4465958 / dist/artifact.html 4465799
 === 2026-12-20 12:04 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-20 18:00 start ===
+auth: long-lived-token
+I ran every step in `収集手順.md` (the 18:00 collection run) and added **18 new catch records** to `data/catch-log.js`.
+
+- **Breakdown:** Tokyo Bay 10 (inner bay 4, Miura side of the bay mouth 3, Boso side 3), Sagami Bay 8, Suruga Bay 0.
+- **Where they came from:** 17 come from chowari: 9 trips on 12/20 and 8 on 12/19. Many boats came in early on 12/20 because of rain and north wind. The 18th is a Kameya Hiratsuka shop post about flathead (マゴチ) in the Sagami River. It only says "December", so it's saved as month-only, as the instructions require.
+- **Sea and weather readings:** each record has nearby readings from Open-Meteo. The 12/20 values include some forecast, because the day isn't over yet.
+- **Left out:** fish not on the target list (squid, イシモチ, goby, ムツ and others) and boats outside the areas (Kamogawa, Ohara). One Ishiguro post (cutlassfish at Shimizu) was dated 12/18, which is before the 12/19–12/20 window.
+- **Other sources:** Ishidamaru, Nakane Boat, SSM, HIT, Hamachidori, Super Fishing, Tomiura and Sunnyside had nothing new. One web search for YouTube videos found nothing for these dates.
+- **Checks:** the file passes a syntax check and loads correctly (7,224 records, up from 7,206). There are no duplicate IDs or duplicate catches, and every fish name is on the target list. The summary line at the top of the file shows 2026-12-20 18:00.
+- **Log:** I added an 18:00 section to `logs/2026-12-20.md` with the URLs checked and the judgement calls.
+
+I didn't create any files in `釣り/`; my working files are in the temp folder. Step 9 hands off to `run-collect.ps1`, which rebuilds the single-file HTML pages, so I didn't touch those.
+
+**Needs you:** old leftover files are still in the `釣り/` folder: `hit.html`, `ishiguro.html`, `kameya.html`, `nakane.html`, `ssm.html`, `sunny.html`, `super.html` and `tomiura.html` (from 11/13), plus nine `s_*.html` files and six `m_*.json` / `w_*.json` files (from 12/5). They are the same kind of stray file that broke the phone page in September. I didn't create them and didn't delete them; please delete them by hand.
+
+Sources: [chowari](https://www.chowari.jp/catch/), [Kameya Hiratsuka post](https://kameya-choka.com/kanto-tokai/archives/f-info/547367), [Ishiguro post 51342](https://www.ishiguro-gr.com/enjoy/fishing/detail.php?id=51342), [Chiba Nippo catch reports](https://www.chibanippo.co.jp/fishing/chouka?page=1), [tsurihack](https://tsurihack.com/9104)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4477884 chars / docs/index.html 4477884 / dist/artifact.html 4477725
+=== 2026-12-20 18:04 end (claude exit 0) ===
