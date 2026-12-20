@@ -19,3 +19,38 @@ auth: long-lived-token
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4495821 chars / docs/index.html 4495821 / dist/artifact.html 4495662
 === 2026-12-21 00:04 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-21 06:00 start ===
+auth: long-lived-token
+I ran all 9 steps in `収集手順.md` for the 06:00 run on 2026-12-21. Because it's Monday morning, the target window was Friday to Monday (12/18–12/21).
+
+**6 new records added** to `data/catch-log.js` (Tokyo Bay 5, Sagami Bay 0, Suruga Bay 1):
+- **12/20, chowari:**
+  - PALLAS (大黒運河) caught シーバス.
+  - 橋安丸 (焼津) ran its overnight タチウオ trip: 28–43 on bait, 32 on テンヤ, 21–40 on jigs.
+- **12/19, HIT三浦海岸 rental boats (4 groups):**
+  - カワハギ, 23 fish
+  - シーバス and イナダ
+  - カワハギ and マダイ
+  - シーバス and ショゴ
+
+**Sources checked:**
+- chowari had only 11 new posts since the 00:00 run, and only 2 were in our area.
+- The other shop blogs (石田丸, 中根ボート, SSM浦賀, かめや, イシグロ, etc.) had nothing new.
+- One YouTube/news search found no catches from the target period.
+
+**Checks:** the file passes `node --check` and loads with 7,257 records (7,251 + 6). There are no duplicate IDs, no duplicate date/spot/species entries, and every species is on the allowed list.
+
+I added this run's notes (URLs checked, what was skipped and why) to `logs/2026-12-21.md`. I didn't rebuild the HTML files, as step 9 says; `run-collect.ps1` does that afterwards.
+
+**One thing for you to do:** 23 leftover files from earlier runs are still sitting in the `釣り/` folder. They are `hit.html`, `ssm.html`, `s_*.html`, `m_*.json`, `w_*.json` and similar, dated 11/13 and 12/5. The rules say nothing extra should be in that folder; a file like these broke the phone page once before. I didn't create them and left them alone. Please delete them by hand.
+
+Sources:
+- [pref.kanagawa.jp](https://www.pref.kanagawa.jp/documents/113910/06.pdf)
+- [tsurihack.com](https://tsurihack.com/5271)
+- [anglers.jp](https://anglers.jp//catches/6366013)
+- [excite.co.jp Tsurinews](https://www.excite.co.jp/news/article/Tsurinews_tsurinews156367/)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4499776 chars / docs/index.html 4499776 / dist/artifact.html 4499617
+=== 2026-12-21 06:02 end (claude exit 0) ===
