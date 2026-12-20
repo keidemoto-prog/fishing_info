@@ -55,3 +55,28 @@ Search result (nothing used): [TSURINEWS via Excite](https://www.excite.co.jp/ne
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4441814 chars / docs/index.html 4441814 / dist/artifact.html 4441655
 === 2026-12-20 06:06 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-20 12:00 start ===
+auth: long-lived-token
+The 12:00 run of the catch-collection procedure is done. I worked through steps 1–9 of `収集手順.md` in order. Only files the procedure allows were changed: `data/catch-log.js` and `logs/2026-12-20.md`.
+
+**Results**
+- **37 catches added**, all from 12/19 and all from chowari (the catch-report site). By area: Tokyo Bay 29 (inner bay 24, Miura side of the bay mouth 3, Bōsō side 2), Sagami Bay 7, Suruga Bay 1.
+  - Examples: Nagasakiya kisu (シロギス) 53–152 per angler, Yonemoto LT aji up to 90, Yonemoto tachiuo 13–28, Hōkokumaru madai 13 for the boat (biggest 2.15kg).
+- **No 12/20 catches yet.** Many boats cancelled today for the storm forecast.
+- **The blogs had no new posts:** Ishidamaru, Nakane Boat, SSM, HIT, Kameya, Ishiguro, Hamachidori, Super Fishing, Tomiura and Sunnyside showed nothing new since the last run. The YouTube search also turned up nothing for the target dates.
+- **Left out:** catches with only species outside the target list (squid, octopus, puffer, etc.) and boats outside the target area (Ōhara, Iioka, Futomi). Matsudaimaru (Shiramazu) was left out because it only caught non-target fish.
+- **Check:** the JavaScript file loads correctly with 7,206 records (7,169 + 37), with no duplicate IDs or duplicate catches and no species outside the list.
+- Water temperature and weather come from Open-Meteo for 12/19. Because I fetched them the same day, they may include forecast values (noted in each record).
+
+**Needs your action:** leftover files from earlier runs are still sitting in the `釣り/` folder: `hit.html`, `ishiguro.html`, the `s_*.html` files, the `m_*.json` / `w_*.json` files and others, 23 in total. The procedure lists a case where a stray file like these broke the phone page. Deleting files is outside what this run is allowed to touch, so I left them alone. Please delete them by hand, for example in Explorer.
+
+As step 9 says, `run-collect.ps1` rebuilds the single-file HTML automatically after this. I did not try to update the phone page.
+
+Sources:
+- [chowari catch reports](https://www.chowari.jp/catch/)
+- Search results checked (none had catches for the target dates): [千葉日報 釣果](https://www.chibanippo.co.jp/fishing/chouka?page=1), [anglers.jp](https://anglers.jp//catches/6366013)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4465958 chars / docs/index.html 4465958 / dist/artifact.html 4465799
+=== 2026-12-20 12:04 end (claude exit 0) ===
