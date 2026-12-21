@@ -1,0 +1,24 @@
+﻿
+=== 2026-12-22 00:00 start ===
+auth: long-lived-token
+I ran the 00:00 collection pass in `収集手順.md` for 2026-12-22 and added 8 new catch records to `data/catch-log.js`, which now holds 7282 entries.
+
+**What was added**
+- **Suruga Bay (1):** a boat from 久料港 (Numazu) on 12/21, which caught マダイ, アマダイ and アジ (best angler 10 アジ).
+- **Sagami Bay (6) and Tokyo Bay mouth, Miura side (1):** 7 rental-boat catches from 12/17–12/19 that サニーサイド (Hayama) posted late, on 12/21. They include a 76cm マダイ off 江の島, a mixed catch led by ヒラメ and オオモンハタ off 亀城根, and マハタ/マゴチ off 剣崎.
+- For each record I took the weather, wind, sea temperature and waves from Open-Meteo, since the posts didn't give them. Values for 12/21 may still partly be forecasts.
+
+**Checks (steps 5–8)**
+- I confirmed none of the 8 duplicates an existing record (same date, place and fish).
+- `node --check` passes and the file loads.
+- `lastUpdated` and `lastRunNote` are updated.
+- The run's notes are in the new file `logs/2026-12-22.md`: URLs visited, entries rejected (outside the three bays or fish not on the list), and judgement calls. For example, one Sunnyside trip to 南房総沖 was left out as outside the area.
+
+**Nothing new** on the other boat and shop blogs or YouTube; the search returned only old articles ([chibanippo](https://www.chibanippo.co.jp/articles/717719), [anglers.jp](https://anglers.jp//catches/6366013), [tsurihack](https://tsurihack.com/5271)).
+
+**Step 9:** I didn't rebuild the single-file HTML or commit; `run-collect.ps1` does both after this.
+
+**Your action needed:** there are still 26 stray files in the `釣り/` folder (`hit.html`, `s_*.html`, `m_*.json`, `w_*.json`, and others) left by earlier runs on 11/13 and 12/05. The rules forbid new files there. I didn't delete them myself, so please delete them by hand. Every log entry since then has flagged them.
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4516230 chars / docs/index.html 4516230 / dist/artifact.html 4516071
+=== 2026-12-22 00:03 end (claude exit 0) ===
