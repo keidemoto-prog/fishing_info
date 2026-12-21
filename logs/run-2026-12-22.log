@@ -22,3 +22,21 @@ I ran the 00:00 collection pass in `収集手順.md` for 2026-12-22 and added 8 
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4516230 chars / docs/index.html 4516230 / dist/artifact.html 4516071
 === 2026-12-22 00:03 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-22 06:00 start ===
+auth: long-lived-token
+I ran every step of `収集手順.md` (the 06:00 run on 2026-12-22, covering catches from 12/21–12/22). It found **1 new record**.
+
+- **New record:** PALLAS FISHING GUIDE SERVICE, Daikoku canal in Yokohama (inner Tokyo Bay), 12/21, sea bass. The post gives no count or size. Nearby conditions come from Open-Meteo off Yokohama port: water 15.7℃, drizzle, north wind 7.2 m/s, waves 0.7 m. That day's values may include forecast data.
+- **Nothing else new:** chowari's other new posts were outside the target areas or were species not on the list (Hyogo pufferfish, Fukui squid). All the shop and boat blogs are the same as at the 00:00 run. One web search found no catches or YouTube videos from the period.
+- **Files changed:** I added the record to `data/catch-log.js` and updated its metadata. I also added a 06:00 entry at the top of `logs/2026-12-22.md`.
+- **Check:** `node --check` passes. The file loads with 7,283 records, with no duplicate ids and no duplicate date + spot + species combinations.
+- **Step 9:** rebuilding the single HTML files is left to `run-collect.ps1`, as the instructions say.
+
+**Needs your action:** leftover files from earlier runs are still sitting directly in `釣り/`. That's 17 `.html` files (`hit.html`, `s_*.html`, etc.) and 6 `.json` files (`m_*.json`, `w_*.json`), from 11/13 and 12/5. The instructions say not to create files in that folder, and a similar stray file broke the phone page in September. I didn't delete them. Please remove them by hand, or tell me to and I will.
+
+Search results checked (none usable): [yutura こじTV](https://yutura.net/channel/37296/video/C4rwO42njOc/), [千葉日報 釣果](https://www.chibanippo.co.jp/fishing/chouka?page=1), [anglers.jp](https://anglers.jp//catches/6366013)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4516947 chars / docs/index.html 4516947 / dist/artifact.html 4516788
+=== 2026-12-22 06:02 end (claude exit 0) ===

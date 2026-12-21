@@ -137,11 +137,13 @@
  *   { obs:"観測地点名", waterTempC, weather, windMS, windDir, waveM, airTempC, time:"YYYY-MM-DD" }
  */
 window.CATCH_LOG_META = {
-  lastUpdated: "2026-12-22 00:00",
-  lastRunNote: "8件追加（東京湾1・相模湾6・駿河湾1。東京湾の内訳＝湾口三浦1）。chowari 1（12/21 の釣行）＋サニーサイド 7（12/17〜19 の釣行、12/21 掲載の遅れ投稿）"
+  lastUpdated: "2026-12-22 06:00",
+  lastRunNote: "1件追加（東京湾1・相模湾0・駿河湾0。東京湾の内訳＝湾奥1）。chowari 1（12/21 大黒運河 PALLAS シーバス）。各店ブログ・サニーサイドは前回から更新なし"
 };
 
 window.CATCH_LOG = [
+  // ---------- 12-22 06:00回 追加分（chowari 1） ----------
+  {id: "2026-12-21-aoku-22b001", date: "2026-12-21", area: "aoku", spot: "大黒運河（横浜市） PALLAS FISHING GUIDE SERVICE", spotType: "沖-釣り船", method: "シーバス・ルアー（ガイド船）", species: ["シーバス"], result: "シーバスが釣れました（数・サイズ記載なし）", tideName: "中潮", waterTempC: null, waterTempSource: "", weather: "", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（横浜港沖）", waterTempC: 15.7, weather: "霧雨", windMS: 7.22, windDir: "北", waveM: 0.72, airTempC: 5.5, time: "2026-12-21"}, sourceName: "PALLAS FISHING GUIDE SERVICE（chowari）", sourceUrl: "https://www.chowari.jp/ship/01428/catch/", note: "choka 5380503。chowari 釣果一覧（12/22 6時時点）。nearby の 12/21 は Open-Meteo（予報値を含む可能性あり）。"},
   // ---------- 12-22 00:00回 追加分（chowari 1・サニーサイド 7） ----------
   {id: "2026-12-21-suruga-22a001", date: "2026-12-21", area: "suruga", spot: "久料港（沼津市） 魚磯丸（マダイ五目→アマダイ・アジ）", spotType: "沖-釣り船", method: "マダイ五目→後半2時間 近場のアマダイ・アジ", species: ["マダイ","アマダイ","アジ"], result: "マダイ 型程度（反応は良いが喰い渋り、サバも邪魔）/ アマダイ / アジ 小〜中 竿頭10匹", tideName: "中潮", waterTempC: null, waterTempSource: "", weather: "", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（久料沖）", waterTempC: 20.2, weather: "弱い雨", windMS: 7.56, windDir: "東", waveM: 0.64, airTempC: 8.5, time: "2026-12-21"}, sourceName: "魚磯丸（chowari）", sourceUrl: "https://www.chowari.jp/ship/01244/catch/", note: "choka 5380451。イトヨリは対象外。chowari 釣果一覧（12/22 0時時点）。nearby の 12/21 は Open-Meteo（予報値を含む可能性あり）。"},
   {id: "2026-12-19-sagami-22a002", date: "2026-12-19", area: "sagami", spot: "亀城根沖 サニーサイド（シースタイル艇・ジグ/ひとつテンヤ）", spotType: "沖-ボート", method: "ジグ・ひとつテンヤ（水深40-50m）", species: ["ヒラメ","オオモンハタ","カワハギ","アカハタ","カサゴ"], result: "ヒラメ 1（9〜10時頃・水深50m）/ オオモンハタ 1（帰港間際・水深40m）/ カワハギ 1 / アカハタ 1 / カサゴ 1", tideName: "若潮", waterTempC: null, waterTempSource: "", weather: "", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（亀城根沖）", waterTempC: 21.2, weather: "晴れ時々曇り", windMS: 7.31, windDir: "北東", waveM: 0.78, airTempC: 13.5, time: "2026-12-19"}, sourceName: "湘南サニーサイドマリーナ 釣果情報", sourceUrl: "https://www.sunnyside.co.jp/fishing/", note: "12/21 掲載の遅れ投稿（前日より前の釣行だが未記録のため追加）。フエフキダイ3は対象外。"},
