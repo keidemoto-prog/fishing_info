@@ -54,3 +54,34 @@ Sources:
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4499776 chars / docs/index.html 4499776 / dist/artifact.html 4499617
 === 2026-12-21 06:02 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-21 12:00 start ===
+auth: long-lived-token
+I followed every step of 収集手順.md for the 12:00 run (Monday at noon is a regular run, so it covered 12/20–12/21). I added **9 new records** to `data/catch-log.js`.
+
+**What was added** (all from chowari):
+- **Tokyo Bay, 5:**
+  - 平作丸 (Kurihama), カワハギ, 12/21
+  - 教至丸 (Hashirimizu), アジ and マダイ
+  - PLAYFUL FISHING, シーバス
+  - えさ政, カワハギ
+  - 松大丸 (Shiramazu), ソウダガツオ
+- **Sagami Bay, 4:**
+  - 浅八丸, アマダイ
+  - 五エム丸, three boats: アオリイカ, アマダイ (up to 53cm) and カワハギ
+- **Suruga Bay:** none.
+
+**Other sources:** None of the shop blogs had a usable new catch. 石田丸 only posted a "not sailing" notice, and かめや's new post was ワカサギ from Lake Yamanaka, which isn't on the species list. The required web search for YouTube videos turned up nothing for these dates. Many boats aren't sailing on 12/21 because of rough weather.
+
+**Checks:** The file still loads as valid JavaScript. It now has 7266 records (7257 + 9), with no duplicate IDs, no duplicate catches, and only species from the list. I wrote what I looked at and the reasoning behind each choice in `logs/2026-12-21.md`. I created no new files in `釣り/`; working files went to the temp folder. Step 9 says to stop here, so I didn't rebuild the single-file HTML myself. `run-collect.ps1` rebuilds it automatically after this run.
+
+**⚠ Leftover files for you to delete:** Page files saved by earlier runs are still in the top of the `釣り/` folder: `hit.html`, `ssm.html` and 6 more from 11/13, nine `s_*.html` files, and six `m_*.json` / `w_*.json` files from 12/5. They don't break the build right now, but the rules ban files like these. Please delete them in Explorer when you get a chance. I didn't delete them, because the rules only let me write inside `data/catch-log.js` and `logs/`.
+
+Sources:
+- [千葉日報 釣果](https://www.chibanippo.co.jp/fishing/chouka?page=1)
+- [anglers.jp](https://anglers.jp//catches/6366013)
+- [tsurihack](https://tsurihack.com/9104)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4505811 chars / docs/index.html 4505811 / dist/artifact.html 4505652
+=== 2026-12-21 12:03 end (claude exit 0) ===
