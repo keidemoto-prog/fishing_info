@@ -35,3 +35,40 @@ auth: long-lived-token
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4548405 chars / docs/index.html 4548405 / dist/artifact.html 4548246
 === 2026-12-23 00:04 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-23 06:00 start ===
+auth: long-lived-token
+`収集手順.md` の手順1〜9を最後まで実行しました。12/23 06:00回の追加は**1件**です。
+
+**追加した釣果（東京湾1・相模湾0・駿河湾0）**
+- 12/22 福丸（上総湊港・富津市）カワハギ 14〜26cm、2〜10匹。近くの海況は Open-Meteo の値を入れました（水温17.7℃・晴れ時々曇り・北東の風7.4m/s・波0.46m）。12/22 当日分なので予報値が混ざっている可能性があります。
+
+**見たけれど記録しなかったもの**
+- chowari の新着は3件だけで、福丸以外の2件は対象外です。
+  - 愛正丸（葉山）：キンメ・クロムツなどで、対象魚種に入っていません。
+  - 第八鶴丸（鴨川）：外房なのでエリア外です。
+- 石田丸・中根ボート・SSM浦賀・HIT三浦海岸・かめや・イシグロ・サニーサイド・浜千鳥・スーパーフィッシング・富浦・釣りビジョンは、どれも前回から更新がありませんでした。
+- YouTube も含めて1回ウェブ検索しましたが、対象期間の釣果や動画は見つかりませんでした。
+
+**確認したこと**
+- `data/catch-log.js` は JavaScript として正しく読めました（全7331件）。
+- 番号（id）の重複も、「日付・場所・魚種」が同じ記録の重複もありません。
+- 最終更新の日時とメモを更新し、`logs/2026-12-23.md` にこの回の記録を書き足しました。
+- 作業用のファイルは一時フォルダだけに置き、`釣り/` に新しいファイルは作っていません。
+- スマホ用ページなどの再生成はこの後 `run-collect.ps1` が自動で行うので、手順どおりここでは触っていません。
+
+**手で消していただきたいファイル**
+`釣り/` の直下に、以前の回が保存してしまったページのコピーが残っています（手順書では作ってはいけないファイルです）。
+- `hit.html`・`ssm.html` など8個（11/13）
+- `s_*.html` 9個と `m_*.json`・`w_*.json` 6個（12/5）
+
+今のところスマホ用ページの生成は正しく動いていますが、残しておく理由はないので、Dropbox 上で手で削除してください。
+
+Sources:
+- [chibanippo 釣果](https://www.chibanippo.co.jp/fishing/chouka?page=1)
+- [tsurihack 9104](https://tsurihack.com/9104)
+- [日刊ゲンダイ 東京湾アジ](https://www.nikkan-gendai.com/articles/view/life/378745/2)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4549067 chars / docs/index.html 4549067 / dist/artifact.html 4548908
+=== 2026-12-23 06:02 end (claude exit 0) ===
