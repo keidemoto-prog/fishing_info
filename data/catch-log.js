@@ -8,11 +8,14 @@
  *   { obs:"観測地点名", waterTempC, weather, windMS, windDir, waveM, airTempC, time:"YYYY-MM-DD" }
  */
 window.CATCH_LOG_META = {
-  lastUpdated: "2026-12-22 06:00",
-  lastRunNote: "1件追加（東京湾1・相模湾0・駿河湾0。東京湾の内訳＝湾奥1）。chowari 1（12/21 大黒運河 PALLAS シーバス）。各店ブログ・サニーサイドは前回から更新なし"
+  lastUpdated: "2026-12-22 12:00",
+  lastRunNote: "2件追加（東京湾2・相模湾0・駿河湾0。東京湾の内訳＝湾奥2）。chowari 2（12/21 海老取川 PLAYFUL FISHING・呑川 ゴーゴーガイドサービス シーバス）。各店ブログ・サニーサイドは前回から更新なし"
 };
 
 window.CATCH_LOG = [
+  // ---------- 12-22 12:00回 追加分（chowari 2） ----------
+  {id: "2026-12-21-aoku-22c001", date: "2026-12-21", area: "aoku", spot: "海老取川（大田区） PLAYFUL FISHING", spotType: "沖-釣り船", method: "シーバス ルアー", species: ["シーバス"], result: "ブレードでランカーを筆頭にシーバス連発（数の記載なし）。最近はジグ（投次郎30〜50g）も好調", tideName: "中潮", waterTempC: null, waterTempSource: "", weather: "", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（羽田沖）", waterTempC: 15.0, weather: "霧雨", windMS: 9.6, windDir: "北", waveM: 0.64, airTempC: 6.2, time: "2026-12-21"}, sourceName: "PLAYFUL FISHING（chowari）", sourceUrl: "https://www.chowari.jp/ship/01426/catch/", note: "choka 5380578。chowari 釣果一覧（12/22 12時時点）。nearby の 12/21 は Open-Meteo（予報値を含む可能性あり）。"},
+  {id: "2026-12-21-aoku-22c002", date: "2026-12-21", area: "aoku", spot: "呑川（大田区） ゴーゴーガイドサービス シーバス便", spotType: "沖-釣り船", method: "シーバス ビッグベイト（ガイド船）", species: ["シーバス"], result: "雨のビッグベイト便でシーバス（数・サイズ記載なし）", tideName: "中潮", waterTempC: null, waterTempSource: "", weather: "雨", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（羽田沖）", waterTempC: 15.0, weather: "霧雨", windMS: 9.6, windDir: "北", waveM: 0.64, airTempC: 6.2, time: "2026-12-21"}, sourceName: "ゴーゴーガイドサービス（chowari）", sourceUrl: "https://www.chowari.jp/ship/01725/catch/", note: "choka 5380528。記事に「雨のビックベイト便」とあるので weather は雨。chowari 釣果一覧（12/22 12時時点）。nearby の 12/21 は Open-Meteo（予報値を含む可能性あり）。"},
   // ---------- 12-22 06:00回 追加分（chowari 1） ----------
   {id: "2026-12-21-aoku-22b001", date: "2026-12-21", area: "aoku", spot: "大黒運河（横浜市） PALLAS FISHING GUIDE SERVICE", spotType: "沖-釣り船", method: "シーバス・ルアー（ガイド船）", species: ["シーバス"], result: "シーバスが釣れました（数・サイズ記載なし）", tideName: "中潮", waterTempC: null, waterTempSource: "", weather: "", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（横浜港沖）", waterTempC: 15.7, weather: "霧雨", windMS: 7.22, windDir: "北", waveM: 0.72, airTempC: 5.5, time: "2026-12-21"}, sourceName: "PALLAS FISHING GUIDE SERVICE（chowari）", sourceUrl: "https://www.chowari.jp/ship/01428/catch/", note: "choka 5380503。chowari 釣果一覧（12/22 6時時点）。nearby の 12/21 は Open-Meteo（予報値を含む可能性あり）。"},
   // ---------- 12-22 00:00回 追加分（chowari 1・サニーサイド 7） ----------
