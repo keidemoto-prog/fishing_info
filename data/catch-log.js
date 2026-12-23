@@ -8,8 +8,8 @@
  *   { obs:"観測地点名", waterTempC, weather, windMS, windDir, waveM, airTempC, time:"YYYY-MM-DD" }
  */
 window.CATCH_LOG_META = {
-  lastUpdated: "2026-12-24 00:00",
-  lastRunNote: "18件追加（東京湾10・相模湾7・駿河湾1。東京湾の内訳＝湾奥4・湾口三浦5・湾口房総1）。chowari の 12/23 釣行分（ゆうせい丸・五郎丸・野毛屋・かめだや・太郎八丸ほか）と石田丸ブログ（12/23 アジ・ヒラメ）。他の店ブログ・イシグロは対象エリアの新着なし"
+  lastUpdated: "2026-12-24 06:00",
+  lastRunNote: "0件追加（東京湾0・相模湾0・駿河湾0）。前回（0時）以降の chowari 新着4件はエリア外（和歌山・兵庫）か対象外の魚（濱生丸 カミナリイカ）。店ブログ・イシグロも新着なし。12/24 の釣行分は次回以降"
 };
 
 window.CATCH_LOG = [

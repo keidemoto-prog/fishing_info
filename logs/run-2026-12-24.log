@@ -21,3 +21,37 @@ Each record has nearby sea temperature, weather, wind and waves from Open-Meteo.
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4600009 chars / docs/index.html 4600009 / dist/artifact.html 4599850
 === 2026-12-24 00:04 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-24 06:00 start ===
+auth: long-lived-token
+`収集手順.md` の手順1〜9を最後まで実行しました。今回（12/24 6:00の回）追加できた釣果は **0件** です。
+
+**結果**
+- **釣割（chowari）**：前回（0時）以降の新着は4件でしたが、どれも記録の対象外でした。1件は横浜・濱生丸のカミナリイカで、対象魚種に入っていません。残る3件は和歌山・兵庫の船で、エリア外です。
+- **船宿・釣具店ブログ**：石田丸・中根ボート・SSM浦賀・HIT三浦海岸・かめや・イシグロ・サニーサイド・浜千鳥・スーパーフィッシング・富浦マリンボートを見ましたが、どこも前回から新着がありませんでした。
+- **Web検索・YouTube**：2回検索しましたが、対象期間の釣果記事も動画も見つかりませんでした。
+- 朝6時の時点なので、12/24の釣行分はまだ出ていません。次の回以降で拾えます。
+
+**更新したファイル**
+- `data/catch-log.js`：最終更新日時と「0件追加」のメモだけを書き換えました。JavaScriptとして正しく読めることを確認済みです（7,408件、IDの重複なし）。
+- `logs/2026-12-24.md`：6時の回の記録（見たURL・判断の理由）を書き足しました。
+- 作業中の一時ファイルはすべてPCの一時フォルダ（%TEMP%）に置きました。`釣り/` フォルダには新しいファイルを作っていません。
+- スマホ用の単体HTMLの再生成は手順9のとおり、この後 `run-collect.ps1` が自動で行います。
+
+**手で消していただきたいファイル（前から残っているもの）**
+`釣り/` フォルダの直下に、手順書で禁止されている一時ファイルが残ったままです。今回作ったものではなく、11/13と12/5の過去の実行で作られたものです。
+- `hit.html`・`ssm.html` など8個（11/13）
+- `s_` で始まる `.html` 9個（12/5）
+- `m_` と `w_` で始まる `.json` 6個（12/5）
+
+これらがあると、以前のようにスマホ用ページの生成が誤作動するおそれがあります。手順書でAIが触ってよいのは `data/catch-log.js` と `logs/` だけと決まっているので、私は消していません。エクスプローラーで `釣り` フォルダを開き、上のファイルを選んで削除してください。
+
+Sources:
+- [chowari 釣果](https://www.chowari.jp/catch/)
+- [tsurihack.com/5271](https://tsurihack.com/5271)
+- [anglers.jp/catches/6300631](https://anglers.jp//catches/6300631)
+- [yutura.net こじTV](https://yutura.net/channel/37296/video/C4rwO42njOc/)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4599978 chars / docs/index.html 4599978 / dist/artifact.html 4599819
+=== 2026-12-24 06:02 end (claude exit 0) ===
