@@ -1,0 +1,23 @@
+﻿
+=== 2026-12-24 00:00 start ===
+auth: long-lived-token
+I ran all 9 steps in `収集手順.md` (the 00:00 run for 2026-12-24) and added **18 new catch records** to `data/catch-log.js`. The file passes `node --check`, has 7,408 records (7,390 + 18), and none of the new records duplicate an existing one.
+
+**What was added** (all fished 12/23 except one from 12/22):
+- **Tokyo Bay (10):**
+  - Inner bay: かめだや (シロギス 28〜100), 忠彦丸 (アジ), 野毛屋 (マダイ up to 2.8kg), はやぶさ丸 (アジ up to 48cm).
+  - Miura side of the bay mouth: 太郎八丸, 新徳丸 and 房丸 (マダイ); 五郎丸 (アジ and カワハギ).
+  - Boso side of the bay mouth: 福丸 (カワハギ).
+- **Sagami Bay (7):** 椿丸 (カワハギ), ゆうせい丸 (アマダイ; マダイ and ワラサ), 政美丸 (マダイ on 12/22, no count given), 佐島海楽園 (カワハギ), まなぶ丸 (アマダイ 51cm), and 石田丸's blog (アジ, plus a 56cm ヒラメ).
+- **Suruga Bay (1):** 山大丸 in 清水 (シロアマダイ).
+
+Each record has nearby sea temperature, weather, wind and waves from Open-Meteo. The 12/22–23 values may include forecast numbers, as in earlier runs.
+
+**Sources with nothing new for the area:** 中根ボート, SSM浦賀, HIT三浦海岸, かめや, サニーサイド, 浜千鳥, スーパーフィッシング, 富浦 and イシグロ (イシグロ's three new posts are all outside the area). One YouTube web search turned up nothing for the period ([search result example](https://anglers.jp//catches/6366013), an old 2024 record).
+
+`lastUpdated` is now 2026-12-24 00:00 and `lastRunNote` is set. The run notes are in `logs/2026-12-24.md`. My temporary files are in `%TEMP%\t1224a\`; I created nothing new in `釣り/` except that log. As step 9 says, rebuilding the single-file HTML is left to `run-collect.ps1`.
+
+**Needs your action:** 23 leftover scrape files from earlier runs are still sitting directly in `釣り/`. They date from 11/13 and 12/5: `hit.html`, `ssm.html` and the other `*.html`, the `s_*.html` files, and the `m_*.json` / `w_*.json` files. The rules say nothing new should be in that folder, and a similar stray file broke the phone page in September. I didn't delete them; please remove them by hand.
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4600009 chars / docs/index.html 4600009 / dist/artifact.html 4599850
+=== 2026-12-24 00:04 end (claude exit 0) ===
