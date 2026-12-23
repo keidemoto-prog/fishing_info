@@ -72,3 +72,30 @@ Sources:
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4549067 chars / docs/index.html 4549067 / dist/artifact.html 4548908
 === 2026-12-23 06:02 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-23 12:00 start ===
+auth: long-lived-token
+I ran the 12:00 collection in `収集手順.md` all the way through and added **13 new fishing reports** to `data/catch-log.js`: 11 from Tokyo Bay, 2 from Sagami Bay and none from Suruga Bay.
+
+- **Inner Tokyo Bay, 9:** all from the Kanazawa-Hakkei boats.
+  - 米元釣船店: two boats, LT horse mackerel (top angler 95 fish) and hairtail.
+  - 弁天屋: six boats. They came in one post, so I split it into one record per boat.
+  - 荒川屋: big horse mackerel, plus a 72cm flounder.
+- **Mouth of Tokyo Bay, Miura side, 2:** 山下丸 in Kurihama, tilefish and filefish.
+- **Sagami Bay, 2:** 孝太郎丸 in Koshigoe, tilefish up to 51cm and red sea bream.
+
+All 13 are trips from Dec 22, taken from the 釣割 (chowari) catch list. Where an article had no water temperature or weather, I filled the nearby conditions from Open-Meteo (Kanazawa-Hakkei, Koshigoe and Kamoi). Some of those Dec 22 values may be forecasts rather than measurements.
+
+The shop blogs (石田丸, 中根ボート, SSM浦賀, HIT, かめや, イシグロ, サニーサイド and others) had nothing new since the last run. One YouTube search found no videos or reports for this period.
+
+**Checks:** `node --check` passes and the file loads with 7,344 records (7,331 + 13). There are no duplicate IDs, and none of the new records repeat an existing date, spot and species. I added the 12:00 section at the top of `logs/2026-12-23.md`. I did all temporary work in a separate temp folder and created no new files in `釣り/`. Per step 9, I didn't rebuild the single-file HTML or the phone page: `run-collect.ps1` rebuilds the HTML after this, and the phone page has to be updated separately.
+
+**For you:** 23 leftover files from earlier runs are still sitting in `釣り/`: `hit.html` and seven other `.html` files from Nov 13, nine `s_*.html`, and six `m_*.json` / `w_*.json` from Dec 5. They broke the phone page once before, so please delete them by hand. I left them alone because the instructions only let me edit `data/catch-log.js` and `logs/`.
+
+Sources:
+- [chowari.jp catch list](https://www.chowari.jp/catch/)
+- Search results checked (none covered Dec 22): [tsurihack.com/8729](https://tsurihack.com/8729), [tsurihack.com/7960](https://tsurihack.com/7960), [tsurihack.com/8777](https://tsurihack.com/8777), [tsurihack.com/8482](https://tsurihack.com/8482), [tsurihack.com/9104](https://tsurihack.com/9104), [pref.kanagawa.jp 06.pdf](https://www.pref.kanagawa.jp/documents/113910/06.pdf), [pref.kanagawa.jp 12-05.pdf](https://www.pref.kanagawa.jp/documents/11497/12-05.pdf), [chibanippo](https://www.chibanippo.co.jp/articles/649868), [excite/Tsurinews](https://www.excite.co.jp/news/article/Tsurinews_tsurinews233800/), [anglers.jp](https://anglers.jp//catches/6366013)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4557934 chars / docs/index.html 4557934 / dist/artifact.html 4557775
+=== 2026-12-23 12:02 end (claude exit 0) ===
