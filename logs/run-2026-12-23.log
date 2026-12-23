@@ -99,3 +99,29 @@ Sources:
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4557934 chars / docs/index.html 4557934 / dist/artifact.html 4557775
 === 2026-12-23 12:02 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-23 18:00 start ===
+auth: long-lived-token
+I ran all 9 steps of 収集手順.md for the 2026-12-23 18:00 run and added **46 catches**: Tokyo Bay 25 (inner bay 4, Miura side of the bay mouth 18, Boso side 3), Sagami Bay 21, Suruga Bay 0.
+
+- **Where they came from:** all 46 are from chowari, which I read until I reached the last post the 12:00 run had recorded. Eight were caught on 12/22 but posted later that day; the other 38 are from 12/23. The main boats were 巳之助丸, 成銀丸, 庄治郎丸 (four boats), 五エム丸 and 黒川本家.
+- **The other sources:** the shop and boat blogs have nothing new since the last run. The new イシグロ posts are all from 愛知 and 掛川, outside our area. One YouTube search found no videos for these dates.
+- **Not recorded:** squid other than アオリイカ (ヤリイカ, スルメイカ, マルイカ), fish not on the target list, and boats outside the area (伊豆南部, 外房, 茨城 and further away).
+- **Judgement calls:**
+  - One boat's write-up gave a sea temperature of 13–15℃. I recorded 13℃, the morning reading, and put the range in the note.
+  - Posts that covered several boats were split into one record per boat.
+  - サゴシ was counted as サワラ.
+  - The nearby weather (Open-Meteo) for 12/23 says light rain, but where a boat wrote its own description (凪陽気, 曇り時々晴れ) that went in the weather field instead.
+- **Checks:** `data/catch-log.js` parses as valid JavaScript and now holds 7390 records (7344 + 46). No ids repeat, and none of the new records repeats an existing date + place + fish combination. The notes for this run are at the top of `logs/2026-12-23.md`.
+- **Files:** I only edited `data/catch-log.js` and `logs/2026-12-23.md`. All working files went to a temp folder, none in `釣り/`.
+
+One thing for you: 23 leftover files from earlier runs are still sitting directly in `釣り/` (`hit.html`, `s_*.html`, `m_*.json`, `w_*.json`, dated 11/13 and 12/5). They are pages saved from the info sources, the kind that broke the phone page in September. I didn't delete them, because the rules only let me write to `data/` and `logs/`. Please delete them by hand.
+
+Sources:
+- [tsurihack.com/7960](https://tsurihack.com/7960), [tsurihack.com/8777](https://tsurihack.com/8777), [tsurihack.com/8729](https://tsurihack.com/8729), [tsurihack.com/9095](https://tsurihack.com/9095), [tsurihack.com/5271](https://tsurihack.com/5271), [tsurihack.com/6215](https://tsurihack.com/6215), [tsurihack.com/8812](https://tsurihack.com/8812)
+- [fish.shimano.com 船探検](https://fish.shimano.com/ja-JP/content/fishingstyle/article/fune_tanken/index.html)
+- [chibanippo.co.jp/articles/649868](https://www.chibanippo.co.jp/articles/649868)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4588346 chars / docs/index.html 4588346 / dist/artifact.html 4588187
+=== 2026-12-23 18:07 end (claude exit 0) ===
