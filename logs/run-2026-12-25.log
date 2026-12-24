@@ -1,0 +1,35 @@
+﻿
+=== 2026-12-25 00:00 start ===
+auth: long-lived-token
+I ran every step in `収集手順.md` for the 00:00 run on 12/25 (covering 12/24–12/25) and added 15 catch records.
+
+**What was added** (all from 12/24 trips):
+- **Tokyo Bay, 11:** 9 at the Miura side of the bay mouth, 1 at the Boso side, 1 in the inner bay.
+  - Amadai (tilefish) on やまてん丸, biggest a 54.5cm white amadai.
+  - Tachiuo (cutlassfish) on こうゆう丸, up to 50 per angler.
+  - Kawahagi (filefish) on 大松丸 and 五郎丸.
+  - Madai (red sea bream) out of Matsuwa and Kamoi.
+  - Aji (horse mackerel) on 政信丸, 五郎丸 and まる八.
+  - Aori-ika (bigfin reef squid) on 赤沼丸.
+- **Sagami Bay, 3:** かりゆし丸 (amadai), 幸洋丸 (kawahagi), and the 石田丸 blog (aji, 20 for the top angler).
+- **Suruga Bay, 1:** 風神丸 (white amadai, 6 in total).
+- **Not added:** the other shop blogs had nothing new, イシグロ's new posts were the wrong fish or outside the area, and the one YouTube search found nothing. No 12/25 catches had been posted yet at midnight.
+
+**Updates and checks:**
+- I updated the "last updated" time and run note in `data/catch-log.js` and wrote this run's notes to `logs/2026-12-25.md`.
+- `data/catch-log.js` still loads as valid JavaScript. It now has 7,481 records (7,466 + 15), with no duplicate IDs or duplicate catches.
+- As step 9 says, rebuilding the single-file HTML is left to `run-collect.ps1`.
+- Sea temperature, weather and wind for 12/24 come from Open-Meteo and may still be forecasts rather than measurements.
+
+**Leftover files to delete:** 23 old scraped files (`hit.html`, `s_*.html`, `m_*.json`, `w_*.json` and others, dated 11/13 and 12/5) are still sitting directly in `釣り/`. Earlier runs left them, and the procedure doesn't allow those runs to delete them. They're not tracked by git, so they aren't pushed, but they need to be deleted by hand. I created no new files in `釣り/` except `logs/2026-12-25.md`.
+
+Sources (the one web search for this run):
+- [anglers.jp](https://anglers.jp//catches/6366013)
+- [tsurihack](https://tsurihack.com/5271)
+- [Tsurinews via excite](https://www.excite.co.jp/news/article/Tsurinews_tsurinews156367/)
+- [日刊ゲンダイ](https://www.nikkan-gendai.com/articles/view/life/378745/2)
+- [千葉日報](https://www.chibanippo.co.jp/articles/717719)
+- [神奈川県 PDF](https://www.pref.kanagawa.jp/documents/113910/06.pdf)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4647618 chars / docs/index.html 4647618 / dist/artifact.html 4647459
+=== 2026-12-25 00:04 end (claude exit 0) ===
