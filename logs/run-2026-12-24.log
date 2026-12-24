@@ -84,3 +84,43 @@ YouTubeの検索で出たページ（12/23の釣果動画はありませんで�
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4621336 chars / docs/index.html 4621336 / dist/artifact.html 4621177
 === 2026-12-24 12:04 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-24 18:00 start ===
+auth: long-lived-token
+18:00回の収集を、手順書（`収集手順.md`）の1〜9まで終えました。今回は **25件** を追加しました（東京湾12・相模湾13・駿河湾0）。
+
+**追加した釣果**
+- すべて釣割に載っていた **12/24の釣行分** です。
+- 相模湾：片瀬・腰越・平塚・佐島・宇佐美の船宿（アマダイ、マダイ、カワハギ、タチウオ、アジなど）
+- 東京湾口の三浦側：松輪のワラサ（4.5kg）とカワハギ、久里浜のタチウオ＆アジ
+- 東京湾口の房総側：洲崎・勝山・上総湊のカワハギ、金谷のアジ、伊戸のマダイ、小浦の五目
+- 東京湾奥：横浜の夜シーバス、葛西のカワハギ
+
+**新しい釣果がなかったところ**
+- 船宿や釣具店のブログ（石田丸、中根ボート、SSM浦賀など）は、前回から新しい釣果がありませんでした。
+- イシグロの新着5件は記録していません。対象外の魚（クロダイ・メジナ）、釣り場が書かれていない、釣行日が12/22で対象期間外、のどれかに当たるためです。
+- YouTubeも1回検索しましたが、該当する動画はありませんでした。
+
+**確認したこと**
+- `data/catch-log.js` が正しいJavaScriptとして読めることを確認しました（全7466件、同じIDも同じ釣果もなし）。
+- 最終更新の日時と、今回の一文（◯件追加…）を更新しました。
+- `logs/2026-12-24.md` に、見たURL・記録しなかったもの・判断したことを書き足しました。
+- 作業用のファイルはこのフォルダの外に置きました。このフォルダに新しいファイルは作っていません。
+- 1つにまとめたHTMLの作り直しは、この後に `run-collect.ps1` が自動で行います。
+
+**手で消していただきたいファイル（前から残っています）**
+`釣り/` フォルダの直下に、以前の回で保存されたページのファイルがまだ残っています。`hit.html` などの .html 8個（11/13）、`s_*.html` 9個、`m_*.json`・`w_*.json` 6個（12/5）です。手順書は、ページをこのフォルダに保存すると壊れる原因になると注意しています。私は消していないので、手で削除してください。
+
+Sources:
+- [pref.kanagawa.jp 06.pdf](https://www.pref.kanagawa.jp/documents/113910/06.pdf)
+- [pref.kanagawa.jp 06.pdf](https://www.pref.kanagawa.jp/documents/100821/06.pdf)
+- [fish.shimano.com](https://fish.shimano.com/ja-JP/content/fishingstyle/article/fune_tanken/index.html)
+- [日刊ゲンダイ【アジ】](https://www.nikkan-gendai.com/articles/view/life/378745/2)
+- [tsurihack](https://tsurihack.com/5271)
+- [千葉日報](https://www.chibanippo.co.jp/articles/717719)
+- [anglers.jp](https://anglers.jp//catches/6366013)
+- [Tsurinews（excite）](https://www.excite.co.jp/news/article/Tsurinews_tsurinews156367/)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4637644 chars / docs/index.html 4637644 / dist/artifact.html 4637485
+=== 2026-12-24 18:04 end (claude exit 0) ===
