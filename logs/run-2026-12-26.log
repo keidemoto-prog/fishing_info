@@ -25,3 +25,26 @@ Sources:
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4688526 chars / docs/index.html 4688526 / dist/artifact.html 4688367
 === 2026-12-26 00:03 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-26 06:00 start ===
+auth: long-lived-token
+I ran all 9 steps in `収集手順.md` for the 2026-12-26 06:00 run. It added **5 new catch records**: 3 in Tokyo Bay, 1 in Sagami Bay and 1 in Suruga Bay.
+
+**What was added** (all fishing trips on 12/25, all found on chowari):
+- 教至丸 (Hashirimizu): kawahagi, 4–19 fish. This was the boat's last kawahagi trip of the season.
+- 棒面丸 (Matsuwa): light-tackle madai trip that also caught aji, inada and shio (counted as kanpachi).
+- 忠彦丸 (Kanazawa): tachiuo.
+- 秋田屋 (Koshigoe): deep-water mixed trip, mostly kuromutsu (not on the list), plus saba and aji.
+- 橋安丸 (Yaizu): overnight tachiuo trip, 30–55 fish.
+
+**Checked with nothing new:** the boat and shop blogs, Ishiguro, and YouTube (one web search, no matching videos). Of chowari's 20 new reports, the other 15 were fugu trips (not on the species list) or from outside the three bays.
+
+**Checks:** `data/catch-log.js` still loads as JavaScript. It now holds 7,544 records and has no duplicates. `CATCH_LOG_META` is updated, and the run notes are added to `logs/2026-12-26.md`. Temporary files went to the temp folder only, not into `釣り/`. Rebuilding the single-file HTML was left to `run-collect.ps1`, as step 9 says.
+
+**Needs your action:** 23 stray files from earlier runs (Nov 13 and Dec 5) are still loose in `釣り/`: `hit.html`, `s_*.html`, `m_*.json`, `w_*.json` and others. The rules say this kind of leftover file has broken the phone page before. I left them alone because the instructions forbid deleting anything outside `data/` and `logs/`. Please delete them by hand.
+
+Sources: [chowari 釣果](https://www.chowari.jp/catch/), [tsurihack](https://tsurihack.com/9095), [yutura](https://yutura.net/channel/37296/video/C4rwO42njOc/), [anglers.jp](https://anglers.jp//catches/6366013), [千葉日報](https://www.chibanippo.co.jp/articles/717719), [shimano](https://fish.shimano.com/ja-JP/content/fishingstyle/article/fune_tanken/index.html)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4692043 chars / docs/index.html 4692043 / dist/artifact.html 4691884
+=== 2026-12-26 06:02 end (claude exit 0) ===
