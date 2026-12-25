@@ -33,3 +33,97 @@ Sources (the one web search for this run):
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4647618 chars / docs/index.html 4647618 / dist/artifact.html 4647459
 === 2026-12-25 00:04 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-25 06:00 start ===
+auth: long-lived-token
+`収集手順.md` の手順1〜9をすべて実行しました（12/25 6:00回、対象は12/24〜12/25）。
+
+**結果：6件追加（東京湾1・相模湾3・駿河湾2）**。どれも釣割（chowari）に遅れて載った12/24の釣果です。
+- 東京湾奥：PALLAS（大黒運河）シーバス
+- 相模湾：豊漁丸（平塚）マダイ・オオモンハタ／二階屋丸（宇佐美）アオリイカ5杯・最大1.3kg／たいぞう丸（葉山）アマダイ 最大47cm
+- 駿河湾：橋安丸（焼津）タチウオ＋サワラ／山大丸（清水）アマダイ
+
+**その他の情報源**：石田丸・中根ボート・SSM浦賀・HIT・かめや・イシグロなどの各ブログは、前回（0時の回）から新しい投稿がありませんでした。YouTube の検索でも該当する動画はありませんでした。釣割の新着のうちほかの8件は、兵庫・和歌山・福岡なので対象エリアの外です。12/25 の釣果はまだ出ていません。
+
+**確認**：`data/catch-log.js` は正しい JavaScript として読み込めました（全7487件、ID の重複なし）。最終更新日時と「今回の追加メモ」も書き換え、`logs/2026-12-25.md` に記録を追記しました。12/24 の海水温・天気（Open-Meteo）は予報値が混じっている可能性があります。単体HTMLの作り直しは、この後 `run-collect.ps1` が自動で行います。
+
+**お願い（以前から続いています）**：`釣り/` フォルダの直下に、過去の回が作ってしまった不要なファイルが残っています。`hit.html`・`s_*.html`・`m_*.json`・`w_*.json` など23個です。手順書では作ってはいけないファイルで、元に戻せない削除になるので、今回は消していません。ご自身で削除してください（`釣果ログ.html` と `tsuriha_all-in-one.html` は消さないでください）。
+
+Sources:
+- [chowari 釣果情報](https://www.chowari.jp/catch/)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4651820 chars / docs/index.html 4651820 / dist/artifact.html 4651661
+=== 2026-12-25 06:02 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-25 12:00 start ===
+auth: long-lived-token
+I ran the 12:00 collection (Friday, so the normal 12/24–12/25 window) from `収集手順.md`, steps 1 to 9, and added 17 catch records.
+
+**Added: 17 records (Tokyo Bay 7, Sagami Bay 9, Suruga Bay 1).** All came from the chowari catch reports. In order of choka ID, it picked up everything newer than the last record from the 06:00 run.
+- **Tokyo Bay (7):**
+  - えさ政 (Haneda): incidental マゴチ and シロギス caught on a トラフグ boat.
+  - 巳之助丸, 山下丸 (2 boats), 教至丸 (2 boats): カワハギ, アマダイ and アジ off Kamoi and Hashirimizu.
+  - 豊国丸 (Takeoka): 4 マダイ for the boat.
+- **Sagami Bay (9):**
+  - 丸伊丸 (Nagai): アオリイカ on 12/25. This is the first 12/25 trip to show up.
+  - ちがさき丸: アマダイ and アジ.
+  - 浅八丸: タチウオ, top angler 33.
+  - 優神丸 (2 boats): サワラ, ワラサ and マダイ.
+  - 飯岡丸, 秋田屋 and 吾一丸: one record each.
+- **Suruga Bay (1):** 第十五祥運丸 (Shizuura), night タチウオ.
+
+**Checks:** `node --check` passes and the file loads with 7,504 records (7,487 + 17). There are no duplicate ids, and none of the new records repeat an existing date + spot + species. The 36 duplicate keys already in the file are from older records and don't involve the new ones.
+
+**No new catches:** the boat and shop blogs (石田丸, 中根ボート, SSM浦賀, HIT, かめや, イシグロ, etc.) had nothing new for these dates. The YouTube search found no matching videos either.
+
+**Weather caveat:** for 12/24, Open-Meteo shows rain with north winds of 9–13 m/s at every spot. Many of the boat reports instead say rain until morning, then clear and calm, so the 12/24 values may still be forecasts rather than observations. Where a report described the weather, I used that in `weather` and kept Open-Meteo in `nearby`.
+
+**Needs your attention:** 23 stray files are still in the `釣り/` folder: 8 `.html` files from 11/13, plus 9 `s_*.html` files and 6 `m_*`/`w_*.json` files from 12/5. These are leftovers from earlier runs and break the rule against new files in that folder. I left them alone because deleting your files wasn't part of the procedure. Please delete them by hand.
+
+I edited only `data/catch-log.js` and appended a 12:00 section to `logs/2026-12-25.md`; working files went to the temp folder. Rebuilding the single-file HTML is left to `run-collect.ps1`, as step 9 says.
+
+Sources:
+- [こじTV!](https://yutura.net/channel/37296/video/C4rwO42njOc/)
+- [anglers.jp](https://anglers.jp//catches/6366013)
+- [千葉日報 釣果](https://www.chibanippo.co.jp/fishing/chouka?page=1)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4663751 chars / docs/index.html 4663751 / dist/artifact.html 4663592
+=== 2026-12-25 12:04 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-25 18:00 start ===
+auth: long-lived-token
+I ran the 18:00 collection (Friday, so the normal 12/24–12/25 window), working through steps 1 to 9 in `収集手順.md`, and added 26 catch records.
+
+**Added: 26 records (Tokyo Bay 13, Sagami Bay 10, Suruga Bay 3).** All came from the chowari catch reports. Most are trips from 12/25, a rainy day across the area.
+- **Tokyo Bay (13):**
+  - Inner bay: PLAYFUL FISHING caught イワシ, 林遊船 caught 3 シーバス for the boat, and SEAKURO caught シーバス and アジ.
+  - Miura side: 丸又丸 (top angler 9 マダイ), 大松丸, 瀬戸丸 (2 records), 伝五郎丸 and 成銀丸 (ワラサ and マダイ).
+  - Boso side: 利八丸, 宝生丸 (ワラサ 5.2–9.1kg, plus カワハギ) and 早川丸 (カワハギ).
+- **Sagami Bay (10):** 佐島海楽園 (2 records), 志平丸, 祥福丸, 八隆丸 (アマダイ), 庄治郎丸 (3 boats: タチウオ, アマダイ and a mixed-catch boat), 嘉丸 and 治久丸.
+- **Suruga Bay (3):** 魚磯丸 at 久料 (3 trips): オオモンハタ, アカハタ, アジ, サバ and others.
+
+**Checks:** `node --check` passes and the file loads with 7,530 records (7,504 + 26). There are no duplicate ids. None of the new records repeat an existing date + spot + species, and every species is on the allowed list.
+
+**No new catches elsewhere:** the boat and shop blogs (石田丸, 中根ボート, SSM浦賀, HIT, かめや, イシグロ and the rest) had nothing new. The YouTube search found no matching videos.
+
+**Left out:** スルメイカ, ヤリイカ and キンメ, which aren't target species, and boats outside the three bays (外房, 和歌山, 福岡 and others).
+
+**Corrected during the run:** my script first left the 12:00 run's text in `lastRunNote`. I replaced it with this run's summary right away.
+
+**Needs your attention:**
+- **23 stray files are still in the `釣り/` folder:** 8 `.html` files from 11/13, plus 9 `s_*.html` files and 6 `m_*`/`w_*.json` files from 12/5. They break the rule against new files in that folder. I left them alone because deleting them isn't part of the procedure, so please delete them by hand.
+- **One older record uses a non-standard species name:** `2026-10-25-aoku-25d002` has "キス（シロギス）" instead of the list's "キス". I didn't change it.
+
+I edited only `data/catch-log.js` and appended an 18:00 section to `logs/2026-12-25.md`; working files went to the temp folder. Rebuilding the single-file HTML is left to `run-collect.ps1`, as step 9 says.
+
+Sources:
+- [Excite/Tsurinews](https://www.excite.co.jp/news/article/Tsurinews_tsurinews156367/)
+- [日刊ゲンダイ](https://www.nikkan-gendai.com/articles/view/life/378745/2)
+- [anglers.jp](https://anglers.jp//catches/6366013)
+- [tsurihack](https://tsurihack.com/5271)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4681971 chars / docs/index.html 4681971 / dist/artifact.html 4681812
+=== 2026-12-25 18:04 end (claude exit 0) ===
