@@ -1,0 +1,27 @@
+﻿
+=== 2026-12-26 00:00 start ===
+auth: long-lived-token
+I ran the 00:00 collection on 2026-12-26, following 収集手順.md from step 1 to step 9. It added **9 new catch records**, and the data file checks out as valid JavaScript.
+
+**What was added** (from 12/24 and 12/25 trips)
+- **Tokyo Bay mouth, Miura side (2):** あまさけや丸 at 松輪 (マダイ, 6–11 per angler, up to 1.8kg) and 政信丸 at 走水 (アジ, 10–30 per angler).
+- **相模湾 (6):** 長助丸 (マハタ), 愛正丸 (アジ五目 plus ワラサ, ヒラメ and マダイ), 豊幸丸 and 磨丸 (アマダイ), 藤八丸 (マダイ, 4 for the boat) and ゆうせい丸 (サバ from a deep-water trip).
+- **駿河湾 (1):** a イシグロ staff report from off 清水港: 4 アオリイカ, the biggest 1.7kg.
+
+Eight records came from chowari and one from イシグロ. The other boat blogs and shops had nothing new, and the one YouTube search (step 3) found no matching videos. Weather and water temperature come from Open-Meteo for each trip day and spot (step 4); for 12/24–25 these may be forecast values. Nothing has been posted yet for trips on 12/26.
+
+**One judgement call:** 愛正丸's post is dated 12/25, but all its boats stayed in port that day because of heavy rain. The post describes the 12/24 trip, so I recorded it as 12/24.
+
+**Checks (step 8):** the file passes `node --check`. It now holds 7,539 records (7,530 + 9), with no duplicate IDs and no repeats of an existing date + spot + species. Every species is on the allowed list.
+
+**Files changed:** only `data/catch-log.js` (records plus the "last updated" note, steps 5–6) and the new log `logs/2026-12-26.md` (step 7). Temporary files went to a temp folder outside the vault. Per step 9 I stopped there; `run-collect.ps1` rebuilds the single-file HTML afterwards.
+
+**Needs your action:** 23 leftover scraped files are still sitting directly in the `釣り/` folder: 17 `.html` pages and 6 `.json` files, dated 11/13 and 12/5. Examples are `hit.html`, `s_ssm.html` and `w_atami.json`. A similar stray file broke the phone page in September. I didn't delete them because the instructions only let me edit the data file and the logs, so please delete them by hand.
+
+Sources:
+- [chowari 釣果一覧](https://www.chowari.jp/catch/)
+- [イシグロ 清水沖ティップラン釣行記](https://www.ishiguro-gr.com/enjoy/fishing/detail.php?id=51427)
+- YouTube search: no matching results (e.g. [千葉日報 釣果](https://www.chibanippo.co.jp/fishing/chouka?page=1), [シロアマダイ釣行記](https://ameblo.jp/tilefish55/entry-12988178937.html), [神奈川県 資料](https://www.pref.kanagawa.jp/documents/113910/06.pdf))
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4688526 chars / docs/index.html 4688526 / dist/artifact.html 4688367
+=== 2026-12-26 00:03 end (claude exit 0) ===
