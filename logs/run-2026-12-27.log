@@ -31,3 +31,52 @@ Sources:
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4738822 chars / docs/index.html 4738822 / dist/artifact.html 4738663
 === 2026-12-27 00:03 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-27 06:00 start ===
+auth: long-lived-token
+`収集手順.md` の手順1〜9を最後まで実行しました（今回は6:00の回、対象期間は12/26〜12/27）。
+
+**追加したもの（6件、すべて釣割に後から載った12/26の釣果）**
+- 東京湾奥（2件）：
+  - 羽田 えさ政釣船店：カワハギ 17〜24cm、0〜7匹
+  - 呑川 ゴーゴーガイドサービス：ブリ（サイズ・数の記載なし）
+- 東京湾口の三浦側（2件）：
+  - 走水 教至丸：タチウオ 60〜117cm、2〜18本
+  - 同じく教至丸：アジ 22〜40cm、8〜29匹
+- 相模湾（2件）：
+  - 葉山 五エム丸：アオリイカ 船中16杯
+  - 同じく五エム丸：カワハギ 15〜26cm、5〜14枚
+- 駿河湾：0件
+
+教至丸のタチウオは、一覧の数字（60〜115cm、1〜20匹）と本文の数字が違ったので、本文のほうを使い、両方を記録に書きました。
+
+**新しい釣果がなかったところ**
+- 船宿・釣具店のブログ、イシグロ：0時の回から更新なし
+- YouTube：検索しましたが、該当する動画なし
+- 釣割で見つかったほかの新着（大原・大洗・明石）：対象エリアの外なので記録していません
+
+**記録と確認**
+- `data/catch-log.js` に追記し、最終更新日時とひとこと（`CATCH_LOG_META`）も書き換えました。
+- JavaScript として正しく読めることを確認しました。件数は7615件から7621件です。
+- 同じ日・同じ場所・同じ魚種の重複はありません。
+- 天気・水温・波は Open-Meteo の値で、予報値が混じっている可能性があります。
+- 見たURLと判断の理由は `logs/2026-12-27.md` に書きました。
+- 作業用のファイルはすべて一時フォルダに置き、`釣り/` フォルダには新しいファイルを作っていません。
+- 1つにまとめたHTMLの作り直しは、この後 `run-collect.ps1` が自動で行います（手順9のとおり）。
+
+**手で削除してほしいファイル（前回からの続き）**
+古い作業ファイル23個が、まだ `釣り/` フォルダの直下に残っています。
+- `hit.html`・`ssm.html` など 8個（11/13）
+- `s_*.html` 9個（12/5）
+- `m_*.json`・`w_*.json` 6個（12/5）
+
+手順書では、このフォルダで触ってよいのは `data/catch-log.js` と `logs/` だけなので、私は削除していません。以前、作業ファイルが残っていてスマホ用ページが壊れたことがあるので、エクスプローラーで消してください。
+
+Sources:
+- [釣割 釣果情報](https://www.chowari.jp/catch/)
+- [Open-Meteo](https://open-meteo.com/)
+- 検索結果（該当なし）：[こじTV](https://yutura.net/channel/37296/video/C4rwO42njOc/)、[tsurihack](https://tsurihack.com/10570)、[fish.shimano.com](https://fish.shimano.com/ja-JP/content/fishingstyle/article/fune_tanken/index.html)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4742667 chars / docs/index.html 4742667 / dist/artifact.html 4742508
+=== 2026-12-27 06:02 end (claude exit 0) ===
