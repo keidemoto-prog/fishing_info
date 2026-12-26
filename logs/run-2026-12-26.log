@@ -80,3 +80,47 @@ Sources:
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4695529 chars / docs/index.html 4695529 / dist/artifact.html 4695370
 === 2026-12-26 12:02 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-26 18:00 start ===
+auth: long-lived-token
+`収集手順.md` の手順1〜9をすべて終えました。今回（12/26 18:00回）は **45件を追加**し、合計は7,549件から7,594件になりました。
+
+**追加の内訳**（すべて釣割 chowari から）
+- 東京湾 24件：湾口三浦 14・湾奥 6・湾口房総 4
+- 相模湾 20件
+- 駿河湾 1件
+- うち43件は今日（12/26）の釣行分です。残り2件は、前回以降に掲載された12/25分の治久丸（宇佐美）と大松丸（松輪）です。
+- 主な釣果：
+  - 小田原・豊幸丸：SLJ（軽いルアーでの釣り）でマダイ5kg
+  - 勝山・利八丸：ワラサ4本
+  - 市川・洋平丸：アジ25〜71匹
+  - 松輪の各船：カワハギ・マダイ
+  - 片瀬・平塚：アマダイ
+- 対象外の魚だけの釣果（ヤリイカ、マルイカ、イサキ、カイワリ）と、エリア外の船は記録していません。
+
+**その他の情報源**
+- 石田丸・中根ボート・SSM浦賀・HIT・かめや・サニーサイド・浜千鳥・スーパーフィッシング・富浦は、エリア内の新着なし。
+- イシグロの新着2件（御前崎・伊勢湾）はエリア外でした。
+- YouTubeは1回検索しましたが、該当なしでした。
+
+**海の状態（nearby）**
+- Open-Meteo の18地点の値を入れました。今日はどこも曇り・強い北風・波が高めで、記事の「北風強い・ウネリ」とも合っています。
+- 今日の値は予報値を含む可能性があります。
+
+**確認と記録**
+- `data/catch-log.js` が正しいJavaScriptとして読めることを確認しました。ID・日付・場所・魚種の重複はなく、魚種はすべて対象リスト内です。
+- 見たURLと判断の理由は `logs/2026-12-26.md` に書きました。
+- 手順9のとおり、単体HTMLの作り直しは `run-collect.ps1` に任せています。スマホ用ページの更新はこの自動実行ではできないので、別途必要です。
+
+**手で削除してほしいファイル**
+`釣り/` 直下に、過去の実行が置いていった不要ファイルが残っています（`hit.html` などのHTML 17個が11/13、`m_*.json`・`w_*.json` 6個が12/5の日付）。手順では「新しいファイルを作らない」ことになっているので、今回は触っていません。不要なものなので、手で削除してください。
+
+Sources:
+- [TSURINEWS（excite）](https://www.excite.co.jp/news/article/Tsurinews_tsurinews156367/)
+- [anglers.jp](https://anglers.jp//catches/6366013)
+- [日刊ゲンダイ](https://www.nikkan-gendai.com/articles/view/life/378745/2)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4725298 chars / docs/index.html 4725298 / dist/artifact.html 4725139
+=== 2026-12-26 18:05 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
