@@ -48,3 +48,35 @@ Sources: [chowari 釣果](https://www.chowari.jp/catch/), [tsurihack](https://ts
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4692043 chars / docs/index.html 4692043 / dist/artifact.html 4691884
 === 2026-12-26 06:02 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-26 12:00 start ===
+auth: long-lived-token
+12:00 の収集が終わりました。`収集手順.md` の手順1〜9をすべて実行しています。
+
+**追加したのは5件で、すべて東京湾です**（12/25 の釣果。出典は釣割）
+- 金沢八景 米元釣船店：タチウオ 9〜37本
+- 新山下 打木屋釣船店：アジ 15〜45匹
+- 海老取川 PLAYFUL FISHING：シーバス
+- 呑川 ゴーゴーガイドサービス：シーバス
+- 竹岡 豊国丸：ワラサ 船中3本、マダイ 船中8枚（最大2.1kg）
+
+相模湾と駿河湾は0件でした。手順書にある船宿ブログ（石田丸・中根ボート・SSM浦賀など）とイシグロ、かめや、YouTube も確認しましたが、エリア内の新しい釣果はありませんでした。イシグロの新着は三重と遠州で、どちらも範囲外です。12/26 の釣果はまだ載っていません。
+
+**確認したこと**
+- `data/catch-log.js` は JavaScript として正しく読めます（全7549件）。
+- id の重複はありません。日付・場所・魚種が同じ記録の重複もありません。
+- 海の状態（水温・天気・風・波）は記事に無いので、近くの観測値を Open-Meteo で入れました。12/25 の分は予報値が混じっている可能性があります。
+- 見たページと採用しなかった理由は `logs/2026-12-26.md` に追記しました。
+- 作業用ファイルはすべて一時フォルダに置き、`釣り/` フォルダには新しいファイルを作っていません。
+
+**手で消してもらいたいファイル（以前から残っているもの）**
+`釣り/` 直下に、以前の回が保存したページやデータが残っています。11/13 の `hit.html` など8個、12/5 の `s_*.html` 9個と `m_*.json`・`w_*.json` 6個です。いまのところ自動処理は壊れていません。ただ、9月にも同じようなファイルが原因でスマホ用ページが3日間壊れたことがあるので、エクスプローラーで削除をお願いします。手順書でこのフォルダのファイル削除は禁止されているため、私は消していません。
+
+Sources:
+- [釣割 釣果情報](https://www.chowari.jp/catch/)
+- [こじTV（yutura）](https://yutura.net/channel/37296/video/C4rwO42njOc/)
+- [千葉日報 釣果](https://www.chibanippo.co.jp/fishing/chouka?page=1)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4695529 chars / docs/index.html 4695529 / dist/artifact.html 4695370
+=== 2026-12-26 12:02 end (claude exit 0) ===
