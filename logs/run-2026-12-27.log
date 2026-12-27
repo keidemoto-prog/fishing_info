@@ -126,3 +126,46 @@ Sources:
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4758576 chars / docs/index.html 4758576 / dist/artifact.html 4758417
 === 2026-12-27 12:05 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-27 18:00 start ===
+auth: long-lived-token
+18時の回の収集が終わり、手順書（`収集手順.md`）の手順1〜9をすべて実行しました。今回は **46件を追加**しました（東京湾28・相模湾17・駿河湾1）。
+
+**追加した釣果**
+- 46件すべてが釣割（chowari）に載った 12/27 の釣行です。
+- 東京湾28件の内訳は、湾奥10件・三浦側14件・房総側4件です。
+- 目立った釣果：
+  - 真間川の洋平丸でアジ 51〜122匹
+  - 妙典のたかはし遊船でシロギス最大71匹
+  - 松輪の成銀丸でワラサ 0〜7本
+  - 鴨居の房丸でマダイ 3.8kg
+- 船宿ブログ・イシグロ・かめや・YouTube には、新しい釣果はありませんでした。中根ボートの新しい記事は「28日は中止」のお知らせだけでした。
+
+**記録と確認**
+- `data/catch-log.js` に追記し、最終更新日時とひとこと（`CATCH_LOG_META`）も書き換えました。
+- JavaScript として正しく読めることを確認しました。件数は7645件から7691件です。
+- 同じ日・同じ場所・同じ魚種の重複はなく、追加分の魚種はすべて対象リストの中です。
+- 天気・水温・波は Open-Meteo の値で、予報値が混じっている可能性があります。
+- 次の扱いは、私の判断で決めました。理由は `logs/2026-12-27.md` に書いてあります。
+  - サゴシはサワラ、ヒラソーダはソウダガツオとして記録しました。
+  - 記事に出てくる乗船者の名前は記録していません。
+- 見たURLと、採用しなかった理由（対象外の魚種・エリア外）も同じログに追記しました。
+- 作業用のファイルはすべて一時フォルダに置き、`釣り/` フォルダには新しいファイルを作っていません。
+- 1つにまとめたHTMLの作り直しは、この後 `run-collect.ps1` が自動で行います（手順9のとおり）。
+
+**手で削除してほしいファイル（前回からの続き）**
+古い作業ファイル23個が、まだ `釣り/` フォルダの直下に残っています。
+- `hit.html`・`ssm.html` など 8個（11/13）
+- `s_*.html` 9個（12/5）
+- `m_*.json`・`w_*.json` 6個（12/5）
+
+手順書では、このフォルダで触ってよいのは `data/catch-log.js` と `logs/` だけなので、私は削除していません。以前、作業ファイルが残っていてスマホ用ページが壊れたことがあるので、エクスプローラーで消してください。
+
+Sources:
+- [釣割 釣果情報](https://www.chowari.jp/catch/)
+- [Open-Meteo](https://open-meteo.com/)
+- YouTube 検索の結果（該当なし）：[pref.kanagawa.jp](https://www.pref.kanagawa.jp/documents/113910/06.pdf)、[pref.kanagawa.jp](https://www.pref.kanagawa.jp/documents/100821/06.pdf)、[fish.shimano.com](https://fish.shimano.com/ja-JP/content/fishingstyle/article/fune_tanken/index.html)、[日刊ゲンダイ](https://www.nikkan-gendai.com/articles/view/life/378745/2)、[tsurihack.com](https://tsurihack.com/5271)、[千葉日報](https://www.chibanippo.co.jp/articles/717719)、[anglers.jp](https://anglers.jp//catches/6366013)、[Excite/TSURINEWS](https://www.excite.co.jp/news/article/Tsurinews_tsurinews156367/)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4789270 chars / docs/index.html 4789270 / dist/artifact.html 4789111
+=== 2026-12-27 18:07 end (claude exit 0) ===
