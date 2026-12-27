@@ -33,3 +33,23 @@ Sources:
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4802820 chars / docs/index.html 4802820 / dist/artifact.html 4802661
 === 2026-12-28 00:06 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-28 06:00 start ===
+auth: long-lived-token
+I ran every step of `収集手順.md` for the 6:00 run on 12/28 and added **19 new catch records**.
+
+- **Period covered:** It's Monday morning, so the period is Friday to Monday (12/25–12/28). Earlier runs had already recorded most of 12/25–12/27. The only new reports were chowari posts for trips on 12/27. Nobody has posted a 12/28 catch yet.
+- **New records:**
+  - **Tokyo Bay, 11:** 6 inner bay, 4 Miura side, 1 Boso side. These are Esa-masa, Kobayashi-maru, Tsurifune Tsuru, Tadahiko-maru (3), Goro-maru (3), Bomen-maru and Azuma-maru.
+  - **Sagami Bay, 7:** Kotaro-maru (2), Horyo-maru, Nikaiya-maru, Intoku-maru, Taizo-maru and Naomasa-maru.
+  - **Suruga Bay, 1:** Hashiyasu-maru.
+- **Ocean and weather:** Each record has the nearby sea temperature, weather, wind and waves for 12/27 from Open-Meteo.
+- **Other sources:** The Ishida-maru, Nakane Boat, SSM, HIT, Ishiguro, Kameya, Sunny Side, Hamachidori, Super Fishing and Tomiura blogs had nothing new. A YouTube web search found no matching videos ([search result example](https://yutura.net/channel/37296/video/C4rwO42njOc/)).
+- **Checks:** `data/catch-log.js` reads as valid JavaScript and now holds 7731 records. No IDs repeat, no date + spot + fish combination repeats, and every fish is on the allowed list. `CATCH_LOG_META` and `logs/2026-12-28.md` are updated.
+- **Files:** I only changed `data/catch-log.js` and the day's log file. My working files are in the temp folder (`%TEMP%/t1228b*`), not in `釣り/`.
+
+**One thing needs you:** 23 leftover files from earlier runs (the `*.html` and `s_*.html` pages, plus `m_*.json` / `w_*.json`) are still in the `釣り/` folder. Copies of scraped pages saved there broke the phone page for three days once before (`ssm_tmp.html`, September 7–10). I left them alone because deleting is permanent, so please delete them yourself or tell me to do it. Don't delete `tsuriha_all-in-one.html` or `釣果ログ.html` — those belong to the project.
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4814594 chars / docs/index.html 4814594 / dist/artifact.html 4814435
+=== 2026-12-28 06:05 end (claude exit 0) ===
