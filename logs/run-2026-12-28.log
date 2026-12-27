@@ -1,0 +1,35 @@
+﻿
+=== 2026-12-28 00:00 start ===
+auth: long-lived-token
+I ran all 9 steps in `収集手順.md`. This run added 21 catch records to `data/catch-log.js`, and the file still loads as valid JavaScript.
+
+**What was added:** 12 from 東京湾 (9 湾奥, 3 湾口三浦), 6 from 相模湾 and 3 from 駿河湾. Most are 12/27 trips.
+- 20 come from chowari: 19 are 12/27 trips, and 1 is a 12/26 trip that かねい丸 mentioned at the end of its 12/27 post.
+- The other 1 is 12/27 from 石田丸's blog.
+
+**Steps:**
+- **1–2:** Today is Monday 12/28 and this was the 00:00 run. Step 2 says "月曜の朝の回" (Monday morning run) collects Friday to Monday, so I treated 0:00 as a normal run (12/27–12/28) and left the weekend catch-up to the 6:00 run.
+- **3:** I went through chowari (47 new posts, 18 of them in the target area) and all the boat and shop blogs in the list. Only 石田丸 had a new post. Today's search found no YouTube videos from 12/27.
+- **4:** Each record uses the schema, and only species on the list are recorded. Nearby water temperature, weather, wind and waves come from Open-Meteo at 16 points.
+- **5:** Nothing duplicates an existing record (same date + spot + species), and every id is unique. The total went from 7,691 to 7,712.
+- **6:** `lastUpdated` is "2026-12-28 00:00", and `lastRunNote` was updated.
+- **7:** I wrote `logs/2026-12-28.md`, with the URLs checked, what was skipped and why, and the judgment calls.
+- **8:** `node --check` passes and the file loads.
+- **9:** Stopped here. `run-collect.ps1` rebuilds the single HTML file afterwards.
+
+**Judgment calls:**
+- **まなぶ丸:** the chowari list and the post text give different numbers, so the record has both.
+- **須原屋's カワハギ boat:** it fished off 竹岡, but I kept the area as `aoku` to match its earlier records.
+- **豆や and Friend☆Ship:** neither said where they fished, so their weather values use the nearest bay point (羽田沖 and 市川沖).
+
+**Needs you:** 23 old stray files are still in the `釣り/` folder: `hit.html`, `s_*.html`, `m_*.json` and others, dated 11/13 and 12/5. Earlier runs left them there, and they break the "don't create files in this folder" rule. The earlier logs have been asking you to delete them for several days, so I left them alone. Please delete them by hand.
+
+I made no other new files in `釣り/` (all temporary files went to %TEMP%).
+
+Sources:
+- [こじTV (yutura)](https://yutura.net/channel/37296/video/C4rwO42njOc/)
+- [tsurihack 9095](https://tsurihack.com/9095)
+- [anglers.jp](https://anglers.jp//catches/6366013)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4802820 chars / docs/index.html 4802820 / dist/artifact.html 4802661
+=== 2026-12-28 00:06 end (claude exit 0) ===
