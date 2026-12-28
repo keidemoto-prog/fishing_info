@@ -21,3 +21,28 @@ Sources:
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4870952 chars / docs/index.html 4870952 / dist/artifact.html 4870793
 === 2026-12-29 00:03 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-29 06:00 start ===
+auth: long-lived-token
+6時の回の収集を、手順1〜9のとおり最後まで終えました。今回は12/28の釣果を6件追加しました。
+
+- **追加した6件（すべて釣割のページから。釣行日は12/28）**
+  - 東京湾奥：ミナミ釣船 2件（カワハギ→タチウオの船と、アジ→タチウオの船）、PALLAS（大黒運河のシーバス）
+  - 東京湾口の房総側：松大丸（白間津）。リストにある魚はカンパチだけでした
+  - 相模湾：浅八丸（平塚のタチウオ 3〜14匹）、たいぞう丸（葉山のアマダイ、最大44cm）
+  - 駿河湾：0件
+- **新着がなかったところ**：石田丸・中根ボート・SSM浦賀・HIT三浦海岸・イシグロ・かめや・サニーサイド・浜千鳥・スーパーフィッシング・富浦は、前の回から更新なしか、すでに記録済みでした。YouTube は1回検索しましたが、該当する動画はありませんでした。
+- **確認したこと**：`data/catch-log.js` は JavaScript として正しく読めました（全7826件）。番号の重複も、同じ釣果の二重登録もありません。最終更新は「2026-12-29 06:00」に直しました。
+- **ログ**：`logs/2026-12-29.md` の先頭に、今回見たページ・採用しなかった釣果・判断の理由を書きました。
+- 一時ファイルはこのフォルダの外（一時フォルダ）に置き、`釣り/` には新しいファイルを作っていません。スマホ用の1枚ページの作り直しは、この後に `run-collect.ps1` が自動で行います。
+
+**手で消してほしいファイル（前から残っているもの）**：`釣り/` フォルダの中に `hit.html`・`s_hit.html`・`m_atami.json` など不要なファイルが23個残っています（11/13と12/5の作業の残り）。手順書で触ってよいファイルが決められているので、私は削除していません。
+
+Sources:
+- [こじTV（yutura）](https://yutura.net/channel/37296/video/C4rwO42njOc/)
+- [tsurihack](https://tsurihack.com/9095)
+- [anglers.jp](https://anglers.jp//catches/6366013)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4875052 chars / docs/index.html 4875052 / dist/artifact.html 4874893
+=== 2026-12-29 06:03 end (claude exit 0) ===
