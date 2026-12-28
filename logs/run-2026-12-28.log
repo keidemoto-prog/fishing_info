@@ -53,3 +53,62 @@ I ran every step of `収集手順.md` for the 6:00 run on 12/28 and added **19 n
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4814594 chars / docs/index.html 4814594 / dist/artifact.html 4814435
 === 2026-12-28 06:05 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-28 12:00 start ===
+auth: long-lived-token
+I ran every step of `収集手順.md` for today's 12:00 run and added **31 new catch records**.
+
+- **Period covered:** 12/27–12/28. This is a regular run, not the Monday morning one.
+- **Where the records came from:** chowari had 60 posts newer than the last run. 31 of them were in our area and had a target fish: 3 trips on 12/28 and 28 on 12/27.
+  - **Tokyo Bay, 17:** inner bay 11, Miura side 5, Boso side 1.
+  - **Sagami Bay, 14.**
+  - **Suruga Bay, 0.**
+- **Ocean and weather:** each record has the nearby sea temperature, weather, wind and waves from Open-Meteo, from 21 points across the bays.
+- **Other sources:** the Ishida-maru, Nakane Boat, SSM, HIT, Ishiguro, Kameya, Sunny Side, Hamachidori, Super Fishing and Tomiura blogs had nothing new. One YouTube web search found no matching videos.
+- **Checks:** `data/catch-log.js` reads as valid JavaScript and now holds 7762 records (7731 + 31). No IDs repeat, no date + spot + fish combination repeats, and every fish is on the allowed list. `CATCH_LOG_META` is updated, and I added an entry for this run to `logs/2026-12-28.md`.
+- **Files:** I changed only `data/catch-log.js` and that log file. My working files are in the temp folder (`%TEMP%/t1228c*`), not in `釣り/`.
+
+**Still needs you:** 23 leftover files from earlier runs (the `*.html` and `s_*.html` pages, plus `m_*.json` and `w_*.json`) are still in the `釣り/` folder. A scraped page saved there once broke the phone page for three days. I didn't delete them, so please remove them yourself or tell me to. Keep `tsuriha_all-in-one.html` and `釣果ログ.html`, which belong to the project.
+
+Sources (YouTube search, nothing usable):
+- [anglers.jp](https://anglers.jp//catches/6366013)
+- [シロアマダイ釣行記 ('26,12,11)](https://ameblo.jp/tilefish55/entry-12988178937.html)
+- [千葉日報 釣果](https://www.chibanippo.co.jp/fishing/chouka?page=0)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4833983 chars / docs/index.html 4833983 / dist/artifact.html 4833824
+=== 2026-12-28 12:04 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-28 18:00 start ===
+auth: long-lived-token
+`収集手順.md` の手順1〜9を最後まで実行しました。12/28 18:00回で、新しい釣果を **41件追加** しています（東京湾23・相模湾17・駿河湾1）。
+
+**追加した内容**
+- **釣割**：33件（すべて12/28の釣行）。前回の続きから82件を確認し、エリア外と対象外の魚を除きました。
+  - 松輪のワラサ・マダイ船、ゆうせい丸、庄治郎丸、村本海事などです。
+- **SSM浦賀**：3件（12/28）。観音崎沖のワラサ、浦賀水道のタイラバでマダイ6匹など。
+- **サニーサイド**：5件（12/28が1件、12/27が4件）。アマダイ・シロアマダイ・オオモンハタ・マダイなど。
+- **新着なし**：石田丸・中根ボート・HIT・浜千鳥・スーパーフィッシング・富浦は新着がありませんでした。
+  - イシグロの新着は大会の参加レポート、かめやの新着は遠州サーフ（エリア外）だったので採用していません。
+  - YouTubeは1回検索し、該当する動画はありませんでした。
+- 記事に水温などが無いため、近くの海の水温・天気・風・波は Open-Meteo の値で埋めました。予報値を含む可能性があります。
+
+**確認したこと**
+- `data/catch-log.js` は正しく読めます。合計7,803件です。
+- 新しく追加した分には、IDの重複も「日付・場所・魚種」の重複もありません。
+- 更新日時は「2026-12-28 18:00」に直しました。
+- 見たURL・追加の内訳・判断の理由は `logs/2026-12-28.md` に追記してあります。
+
+**お願い（毎回の持ち越し）**
+`釣り/` フォルダに、過去の回が置いていった不要なファイル23個が残ったままです（hit.html などの .html が17個、m_*.json と w_*.json が6個）。過去にスマホ用ページが壊れる原因になった種類のファイルなので、お手すきのときに手で削除してください。手順で決められているとおり、私は消していません。
+
+一覧ページ（`tsuriha_all-in-one.html`）の作り直しは、手順どおりこの後に `run-collect.ps1` が自動で行います。
+
+Sources:
+- [こじTV（yutura）](https://yutura.net/channel/37296/video/C4rwO42njOc/)
+- [anglers.jp](https://anglers.jp//catches/6366013)
+- [千葉日報 釣果](https://www.chibanippo.co.jp/fishing/chouka?page=1)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4860194 chars / docs/index.html 4860194 / dist/artifact.html 4860035
+=== 2026-12-28 18:07 end (claude exit 0) ===
