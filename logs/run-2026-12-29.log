@@ -1,0 +1,23 @@
+﻿
+=== 2026-12-29 00:00 start ===
+auth: long-lived-token
+I ran all 9 steps in `収集手順.md` for the 2026-12-29 00:00 run. 17 new catch records went into `data/catch-log.js`, all fishing trips from 12/28.
+
+- **Where they came from:** all 17 are from the chowari catch site. Tokyo Bay has 11 (6 in the inner bay, 5 on the Miura side of the bay mouth), Sagami Bay 3 and Suruga Bay 3. Each record has the tide, plus nearby water temperature and weather from Open-Meteo.
+- **Other sources:** nothing new. That covers 石田丸, 中根ボート, SSM浦賀, HIT, イシグロ, かめや, サニーサイド, 浜千鳥, スーパーフィッシング, 富浦 and YouTube (one search, no matching videos). No 12/29 trips have been posted yet.
+- **Left out:** 勝美丸 (squid) and 野毛屋's pufferfish boat, because those fish aren't on the list. Boats outside the three bays (飯岡, 大原, 鹿嶋, 和歌山 etc.) were also skipped.
+- **Checks:** the file loads correctly as JavaScript. It now has 7,820 records, with no repeated IDs or duplicate catches. `lastUpdated` and `lastRunNote` are updated.
+- **Log:** the URLs checked and the decisions made are in `logs/2026-12-29.md`.
+
+As step 9 says, I didn't rebuild the single HTML file; `run-collect.ps1` does that next. My temporary files went to a scratch folder outside `釣り/`, so the only new file there is the log.
+
+**Needs you:** 23 old leftover files are still sitting directly in `釣り/`. They are `hit.html` and the other `.html` files from 11/13, plus the `s_*.html`, `m_*.json` and `w_*.json` files from 12/5. Past logs already flagged them. The instructions only let me write to `data/` and `logs/`, so I didn't delete them. Please delete them by hand, because stray files like these broke the phone page once before.
+
+Sources:
+- [chowari 釣果情報](https://www.chowari.jp/catch/)
+- [サニーサイド 釣果](https://www.sunnyside.co.jp/fishing/)
+- [SSM浦賀](https://www.ssm-uraga.jp/fishing)
+- [Excite/TSURINEWS](https://www.excite.co.jp/news/article/Tsurinews_tsurinews156367/), [anglers.jp](https://anglers.jp//catches/6366013), [日刊ゲンダイ](https://www.nikkan-gendai.com/articles/view/life/378745/2): these came up in the YouTube search but were too old or undated to use.
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4870952 chars / docs/index.html 4870952 / dist/artifact.html 4870793
+=== 2026-12-29 00:03 end (claude exit 0) ===
