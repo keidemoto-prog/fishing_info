@@ -46,3 +46,32 @@ Sources:
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4875052 chars / docs/index.html 4875052 / dist/artifact.html 4874893
 === 2026-12-29 06:03 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-29 12:00 start ===
+auth: long-lived-token
+I ran all 9 steps in `収集手順.md` for the 12:00 run on 2026-12-29 and added **27 catch records**, all from fishing trips on 12/28.
+
+| Area | Added | Sources |
+|---|---|---|
+| Tokyo Bay | 18 (inner bay 14, Miura side of the bay mouth 4) | chowari: Arakawaya, Bentenya, Uchikiya, Nagasakiya, Yonemoto, Shinmei-maru, Tadahiko-maru, Hiroshimaya, Esamasa, Sedooto-maru, Kyoshi-maru, Yamashita-maru |
+| Sagami Bay | 7 | chowari: Kunimaru (Oiso, 6 kg warasa), Mitsuyoshi-maru, Nikaiya-maru, Horyo-maru, Akitaya, Kotaro-maru, Hiromi-maru |
+| Suruga Bay | 2 | chowari: Kyoan-maru (Yaizu, hairtail); Ishiguro Yaizu store (kamasu caught from shore) |
+
+- **Checks:** `data/catch-log.js` passes `node --check` and loads with 7,853 records (7,826 + 27). There are no duplicate IDs and no duplicate date + spot + species combinations, and every new species is on the target list.
+- **Status line and log:** I updated `lastUpdated` and `lastRunNote`, and added a 12:00 section at the top of `logs/2026-12-29.md` listing the URLs I checked, what I skipped and why, and the judgement calls I made.
+- **Skipped:** boats in outer Boso (Ohara, Iioka, Futomi), outside the target areas, and catches with no target species (octopus, pufferfish, onikasago and the like).
+- **No new posts:** Ishidamaru, Nakane Boat, SSM Uraga, HIT, Kameya, Sunnyside, Hamachidori, Super Fishing, Tomiura and YouTube had nothing new.
+- **No 12/29 trips yet:** none have been posted for the target areas.
+
+I followed the rules: I only edited `data/catch-log.js` and `logs/`, and kept working files in a temp folder outside `釣り/`.
+
+**Needs your action:** 23 old scraped files are still loose in the `釣り/` folder: `hit.html`, `ishiguro.html`, `kameya.html`, `nakane.html`, `ssm.html`, `sunny.html`, `super.html` and `tomiura.html` (from 11/13), plus the `s_*.html`, `m_*.json` and `w_*.json` files (from 12/5). An earlier run left them there. Today's log and the previous runs' logs flag them for you to delete by hand, and I didn't touch them. They're worth clearing out, because a stray file like this broke the phone page in September.
+
+Sources:
+- [こじTV (yutura)](https://yutura.net/channel/37296/video/C4rwO42njOc/)
+- [千葉日報 釣果](https://www.chibanippo.co.jp/fishing/chouka?page=1)
+- [anglers.jp](https://anglers.jp//catches/6366013)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4892106 chars / docs/index.html 4892106 / dist/artifact.html 4891947
+=== 2026-12-29 12:06 end (claude exit 0) ===
