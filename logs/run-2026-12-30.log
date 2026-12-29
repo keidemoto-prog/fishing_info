@@ -1,0 +1,32 @@
+﻿
+=== 2026-12-30 00:00 start ===
+auth: long-lived-token
+I ran every step in `収集手順.md` for the 00:00 run on 12/30. I added 31 new catch records to `data/catch-log.js`, and the file still loads as valid JavaScript.
+
+**What was added** (7,881 → 7,912 records):
+- **Tokyo Bay: 16.** 9 from the inner bay and 7 from the Miura side of the bay mouth.
+- **Sagami Bay: 10.**
+- **Suruga Bay: 5.**
+- **Sources:** 30 came from chowari and 1 from the 石田丸 blog. All are 12/29 trips except one 12/28 trip by 隠徳丸, which their 12/29 post mentions.
+- **Notable catches:** 政美丸 got a 8.8kg ブリ, and やまてん丸 a 54.5cm アマダイ.
+
+**Checks:**
+- No duplicate ids.
+- No duplicate date + place + fish combinations.
+- Every fish is on the allowed list.
+- The update time and summary note at the top of the file are set to "2026-12-30 00:00".
+
+**Other sources:** the other boat and shop blogs had nothing new in the area. The new イシグロ posts were all outside the area (遠州, 浜名湖, 渥美). The one YouTube search turned up nothing relevant.
+
+**Log:** today's notes are in `logs/2026-12-30.md`: URLs checked, what was skipped and why, and judgment calls. All working files went to the temp folder; the only new file inside `釣り/` is that log.
+
+**Needs your action:** 23 leftover files from earlier runs are still in the `釣り/` folder (`hit.html`, `s_*.html`, `m_*.json`, `w_*.json` and others, dated 11/13 and 12/5). The rules say not to create files there, and past logs leave them for you to delete by hand, so I left them alone. A stray file like these broke the phone page for 3 days in September, so please delete them when you can.
+
+`run-collect.ps1` will rebuild the single-file HTML pages automatically after this, as step 9 says.
+
+Sources:
+- [釣割 釣果情報](https://www.chowari.jp/catch/)
+- [石田丸 釣果「南西風が強く！」](https://www.ishidamaru.com/?post_type=fishing&p=10253)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4929856 chars / docs/index.html 4929856 / dist/artifact.html 4929697
+=== 2026-12-30 00:06 end (claude exit 0) ===
