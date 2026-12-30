@@ -90,3 +90,32 @@ YouTubeの検索結果（該当なし）：
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4951795 chars / docs/index.html 4951795 / dist/artifact.html 4951636
 === 2026-12-30 12:03 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-30 18:00 start ===
+auth: long-lived-token
+I ran steps 1–9 of `収集手順.md` for the 18:00 run on 2026-12-30 and added **45 catch records**: 27 in Tokyo Bay, 17 in Sagami Bay and 1 in Suruga Bay. The data file still loads correctly.
+
+- **What was found:** every record came from 釣割 (chowari). 36 are trips on 12/30 and 9 are trips on 12/29 that were posted after the last run. Each record has its tide and the nearby sea temperature and weather from Open-Meteo for that day and spot.
+  - Tokyo Bay: inner bay 14 (黒川丸, 守山丸, SEAKURO and others), Miura side 10 (大松丸, 瀬戸丸 with 217 カワハギ across the boat, 平作丸 with a 59cm アマダイ), Boso side 3.
+  - Sagami Bay: mostly アマダイ, カワハギ and タチウオ.
+  - Suruga Bay: one record, 興栄丸 シロアマダイ.
+- **Left out:** squid-only trips (マルイカ, ヤリイカ, スルメイカ), trips with no species on the list, and boats outside the three areas (外房, Ibaraki, other prefectures).
+- **Nothing new from:** the boat and shop blogs (石田丸, 中根ボート, SSM浦賀, HIT, かめや, サニーサイド, 浜千鳥, スーパーフィッシング, 富浦) or YouTube. イシグロ had two new posts, but both were outside the area (Ise Bay and Shiga).
+- **Checks:** the file reads as valid JavaScript and the total went from 7,946 to 7,991. There are no duplicate IDs, no repeated date + spot + species, and every species is on the target list.
+- **Updated:** the last-updated time and one-line note in `data/catch-log.js`, and the 18:00 entry in `logs/2026-12-30.md`.
+- **Files:** all temporary files went to the temp folder. I created no new files in `釣り/`.
+- **Single-file HTML:** per step 9, `run-collect.ps1` rebuilds it automatically after this run.
+
+**Files for you to delete:** the 23 leftover files directly under `釣り/` are still there: `hit.html` and the other `*.html` scrape pages from 11/13, `s_*.html`, and `m_*.json` / `w_*.json` from 12/5. The instructions only allow me to edit `data/catch-log.js` and `logs/`, so I left them alone. Please delete them in File Explorer.
+
+YouTube search sources (nothing matched):
+- [yutura.net こじTV](https://yutura.net/channel/37296/video/C4rwO42njOc/)
+- [tsurihack.com](https://tsurihack.com/9095)
+- [anglers.jp](https://anglers.jp//catches/6366013)
+- [fish.shimano.com](https://fish.shimano.com/ja-JP/content/fishingstyle/article/fune_tanken/index.html)
+- [chibanippo.co.jp](https://www.chibanippo.co.jp/articles/717719)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4979967 chars / docs/index.html 4979967 / dist/artifact.html 4979808
+=== 2026-12-30 18:07 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0

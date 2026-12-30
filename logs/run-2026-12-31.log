@@ -1,0 +1,25 @@
+﻿
+=== 2026-12-31 00:00 start ===
+auth: long-lived-token
+I ran the 12/31 00:00 collection in 収集手順.md, steps 1–9. It added **39 new catches** to `data/catch-log.js`: 19 in Tokyo Bay, 13 in Sagami Bay and 7 in Suruga Bay. The file now holds 8,030 records.
+
+- **Where they came from:** 36 are Chowari posts, all fishing trips on 12/30. One is from 石田丸 (12/30). Two are Ishiguro shop reports of アオリイカ caught from the 三保 beach: 2.2kg on 12/29 and 1.3kg on 12/27.
+- **Outside the date window:** the two Ishiguro catches are older than the normal window (12/30–12/31). I added them to fill a gap, because neither report was online yet during earlier runs. The log records this.
+- **No new catches:** 中根ボート, SSM浦賀, HIT, サニーサイド, 浜千鳥, スーパーフィッシング and 富浦 had nothing new. かめや's only new post was a store sale notice, not a catch. One web search for YouTube videos found nothing for 12/30.
+- **Left out:** catches with no target species (for example キンメ, ムツ, ヤリイカ, フグ, オニカサゴ), boats outside the area (外房 and other prefectures), and 隠徳丸. Chowari's species list for 隠徳丸 says "マゴチ", but the post's own text points to ワニゴチ, so I didn't count it.
+- **Other files:** `window.CATCH_LOG_META` is updated. A new note `logs/2026-12-31.md` lists the URLs checked, the counts and how I decided the unclear cases.
+- **Checks:** the file passes `node --check` and loads correctly. There are no duplicate ids and no duplicate date + place + species entries, and every species is on the target list.
+
+All work files went to a temp folder, so nothing new was added to `釣り/` apart from the log note. Rebuilding the single-file HTML is left to `run-collect.ps1`, as step 9 says.
+
+**For you:** some old files are still sitting directly in `釣り/`. The procedure doesn't allow me to delete them, so please delete them yourself:
+- `hit.html`, `ishiguro.html`, `kameya.html`, `nakane.html`, `ssm.html`, `sunny.html`, `super.html`, `tomiura.html` (from 11/13)
+- the nine `s_*.html` files and the six `m_*.json` / `w_*.json` files (from 12/5)
+
+Sources:
+- [pref.kanagawa.jp (06.pdf)](https://www.pref.kanagawa.jp/documents/113910/06.pdf)
+- [anglers.jp catch 6366013](https://anglers.jp//catches/6366013)
+- [Tsurinews (excite)](https://www.excite.co.jp/news/article/Tsurinews_tsurinews156367/)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 5004774 chars / docs/index.html 5004774 / dist/artifact.html 5004615
+=== 2026-12-31 00:11 end (claude exit 0) ===
