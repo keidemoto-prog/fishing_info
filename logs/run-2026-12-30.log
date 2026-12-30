@@ -57,3 +57,36 @@ Search used: [pref.kanagawa.jp](https://www.pref.kanagawa.jp/documents/113910/06
 build-single: source = 釣果ログ.html
 build-single: all-in-one 4934987 chars / docs/index.html 4934987 / dist/artifact.html 4934828
 === 2026-12-30 06:03 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2026-12-30 12:00 start ===
+auth: long-lived-token
+`収集手順.md` の手順1〜9をすべて実行しました（2026-12-30 12:00の回）。
+
+**結果：26件追加（東京湾23・相模湾3・駿河湾0）**
+- 26件すべて、釣割（chowari）に載った12/29の釣果です。
+  - **東京湾奥（16件）**：打木屋、弁天屋、米元、長崎屋（シロギス最大145匹）、荒川屋、新明丸、鴨下丸、三喜丸、和彦丸、ゴーゴーガイド、えさ政、Friend☆Ship
+  - **東京湾口・三浦側（7件）**：丸又丸、第十五鈴米丸、佑幸丸（5.6kgの大ダイ）、山下丸、教至丸
+  - **相模湾（3件）**：福栄丸、飯岡丸、秋田屋
+- 船宿・釣具店のブログ（石田丸、中根ボート、SSM浦賀、HIT、イシグロ、かめや、サニーサイド、浜千鳥、スーパーフィッシング、富浦）とYouTubeには新しい釣果がありませんでした。
+- 対象外の魚種（タコ、フグ、イカ、オニカサゴなど）と、外房・浜名湖・他県の釣果は記録していません。
+- 近くの水温・天気（`nearby`）は、0時の回で取った12/29の観測値を同じ地点名でそのまま使いました。
+
+**確認したこと**
+- `data/catch-log.js` は正しいJavaScriptとして読めます。件数は7920件から7946件になりました。
+- IDの重複も、日付・場所・魚種の重複もありません。
+- 追加した魚種はすべて対象魚種リストに入っています。
+- 最終更新の日時と一言メモ、`logs/2026-12-30.md` の12:00の回の記録も更新しました。
+- 作業用のファイルはすべて一時フォルダに置き、`釣り/` フォルダには新しいファイルを作っていません。
+- 単体HTMLの作り直しは、手順9のとおり `run-collect.ps1` がこのあと自動で行います。
+
+**手で削除してほしいもの**
+`釣り/` 直下に、過去の回が置いていった不要なファイルが残っています（`hit.html` などのhtml 17個と、`m_*.json`・`w_*.json` 6個。11/13と12/5のもの）。手順書でここにファイルを作ることは禁止されており、触ってよいファイルも決められているので、私は削除していません。この作業にはもう使わないファイルなので、エクスプローラーで手で削除してください。
+
+YouTubeの検索結果（該当なし）：
+- [chibanippo.co.jp 釣果](https://www.chibanippo.co.jp/fishing/chouka?page=1)
+- [anglers.jp](https://anglers.jp//catches/6366013)
+- [日刊ゲンダイ 東京湾アジ](https://www.nikkan-gendai.com/articles/view/life/378745/2)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 4951795 chars / docs/index.html 4951795 / dist/artifact.html 4951636
+=== 2026-12-30 12:03 end (claude exit 0) ===
