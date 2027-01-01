@@ -8,11 +8,13 @@
  *   { obs:"観測地点名", waterTempC, weather, windMS, windDir, waveM, airTempC, time:"YYYY-MM-DD" }
  */
 window.CATCH_LOG_META = {
-  lastUpdated: "2027-01-02 00:00",
-  lastRunNote: "6件追加（東京湾5・相模湾0・駿河湾1）。chowari（12/31・1/1 釣行）。湾奥3：深川 吉野屋（マアジ・サワラ・タチウオ）／湾口房総2：豊国丸（竹岡 マダイ36匹）・東丸（保田 ワラサ）／駿河湾1：橋安丸（焼津 初出船タチウオ）。石田丸・かめや（新年のお知らせのみ）・中根ボート・SSM浦賀・HIT・イシグロ・サニーサイド・浜千鳥・スーパーフィッシング・富浦・YouTube は新着なし"
+  lastUpdated: "2027-01-02 06:00",
+  lastRunNote: "1件追加（東京湾1・相模湾0・駿河湾0）。chowari：PALLAS（大黒運河 12/31 マアジ・メバル）。chowari の新着は8件のみで他はエリア外・対象魚種外。石田丸・中根ボート・SSM浦賀・HIT・イシグロ・かめや・サニーサイド・浜千鳥・スーパーフィッシング・富浦・YouTube は新着なし"
 };
 
 window.CATCH_LOG = [
+  // ---------- 01-02 06:00回 追加分（chowari 1。12/31 釣行） ----------
+  {id: "2026-12-31-aoku-02b001", date: "2026-12-31", area: "aoku", spot: "大黒運河（横浜市） PALLAS FISHING GUIDE SERVICE", spotType: "沖-釣り船", method: "ルアー（ガイド船）", species: ["アジ","メバル"], result: "マアジ・メバルが釣れました（数・サイズ記載なし）", tideName: "小潮", waterTempC: null, waterTempSource: "", weather: "", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（横浜港沖）", waterTempC: 13.1, weather: "霧雨", windMS: 5.25, windDir: "北", waveM: 0.34, airTempC: 8.3, time: "2026-12-31"}, sourceName: "PALLAS FISHING GUIDE SERVICE（chowari）", sourceUrl: "https://www.chowari.jp/ship/01428/catch/", note: "choka 5388616。nearby は Open-Meteo（予報値を含む可能性あり）。"},
   // ---------- 01-02 00:00回 追加分（chowari 6。12/31・1/1 釣行） ----------
   {id: "2027-01-01-suruga-02a001", date: "2027-01-01", area: "suruga", spot: "焼津小川港（焼津市） 橋安丸 朝帰りタチウオ船", spotType: "沖-釣り船", method: "朝帰りタチウオ（餌・ジギング）", species: ["タチウオ"], result: "タチウオ ジギング 16〜50本・餌 16〜31本（F2.5〜F6）。ジギングのドラゴン 1.14kg・1.29kg・1.39kg（後半の天竺狙い）", tideName: "小潮", waterTempC: null, waterTempSource: "", weather: "", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（焼津沖）", waterTempC: 17.7, weather: "曇り", windMS: 14.48, windDir: "西", waveM: 1.88, airTempC: 13.9, time: "2027-01-01"}, sourceName: "橋安丸（chowari）", sourceUrl: "https://www.chowari.jp/ship/01719/catch/", note: "choka 5388427。初出船。nearby は Open-Meteo の 1/1 日中の値（日最大風速・最大波高）で、夜〜朝の釣行時間帯とはずれる可能性あり。"},
   {id: "2026-12-31-wanko-boso-02a002", date: "2026-12-31", area: "wanko-boso", spot: "竹岡港（富津市） 豊国丸 マダイ船", spotType: "沖-釣り船", method: "コマセマダイ", species: ["マダイ","ワラサ","カサゴ"], result: "マダイ 合計36匹（全員が型を見た）。ワラサ・カサゴ・クロダイ・ホウボウ交じり。終盤に潮が効いたが大晦日のため早上がり", tideName: "小潮", waterTempC: null, waterTempSource: "", weather: "", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（竹岡沖）", waterTempC: 12.9, weather: "雨", windMS: 7.64, windDir: "北", waveM: 0.4, airTempC: 9.4, time: "2026-12-31"}, sourceName: "豊国丸（chowari）", sourceUrl: "https://www.chowari.jp/ship/01209/catch/", note: "choka 5388503。記事は「風も凪」。nearby は Open-Meteo（12/31・予報値を含む可能性あり）。"},

@@ -35,3 +35,48 @@ Sources:
 build-single: source = 釣果ログ.html
 build-single: all-in-one 5049558 chars / docs/index.html 5049558 / dist/artifact.html 5049399
 === 2027-01-02 00:03 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2027-01-02 06:00 start ===
+auth: long-lived-token
+`収集手順.md` の手順1〜9をすべて実行しました（2027-01-02 06:00の回）。
+
+**結果：1件追加（東京湾1・相模湾0・駿河湾0）**
+- PALLAS FISHING GUIDE SERVICE（横浜・大黒運河、12/31釣行）：マアジ・メバル。出典の釣割（chowari）には数やサイズが書かれていません。記事に水温・天気の記載がないため、近くの観測値として Open-Meteo（横浜港沖）の値を入れました：水温13.1℃・霧雨・北風5.3m/s・波0.3m。
+
+**新しい釣果がなかったところ**
+- 釣割は、前回以降の新着が8件だけでした。上の1件以外は対象外です：
+  - 横浜のマダコ：対象魚種外
+  - 浜松・外房・茨城・山形・和歌山の船：エリア外
+- 船宿・釣具店のブログ10か所（石田丸、中根ボート、SSM浦賀、HIT、イシグロ、かめや、サニーサイド、浜千鳥、スーパーフィッシング、富浦）は、どれも前回から更新がありませんでした。
+- YouTube も、該当する新しい動画は見つかりませんでした。
+
+**確認したこと**
+- `data/catch-log.js` は JavaScript として正しく読み込めます（全8101件）。
+- 同じ釣果の二重登録も、番号（id）の重複もありません。
+- 見たURLと判断の理由は `logs/2027-01-02.md` に追記しました。
+- 作業用のファイルは一時フォルダに置き、`釣り/` フォルダには新しいファイルを作っていません。
+- スマホ用の単体HTMLは、この後 `run-collect.ps1` が自動で作り直します（手順どおり、ここでは触っていません）。
+
+**お願い（前回から続いている件）**
+以前の回が作った余計なファイルが、まだ `釣り/` フォルダに残っています。
+- `hit.html` などの `.html` 8個（11/13作成）
+- 名前が `s_` で始まる `.html` 9個（12/5作成）
+- 名前が `m_` または `w_` で始まる `.json` 6個（12/5作成）
+
+手順書では、この種のファイルを置くことは禁止されています。過去に同じようなファイルがスマホ用ページを3日間壊したことがあります。私からは消していないので、エクスプローラーで手で削除してください。
+
+Sources:
+- [釣割 釣果情報](https://www.chowari.jp/catch/)
+- [tsurihack](https://tsurihack.com/5271)
+- [tk.oretsuri.com](https://tk.oretsuri.com)
+- [神奈川県資料](https://www.pref.kanagawa.jp/documents/113910/06.pdf)
+- [日刊ゲンダイ 東京湾アジ](https://www.nikkan-gendai.com/articles/view/life/378745/2)
+- [千葉日報 釣果](https://www.chibanippo.co.jp/fishing/chouka?page=1)
+- [静岡県水産・海洋技術研究所 月報](https://fish-exp.pref.shizuoka.jp/05wait/gepo_pdf/gepo2601.pdf)
+- [神奈川県 長期予報](https://www-pref-kanagawa-jp.cache.yimg.jp/documents/25060/no114choukiyohou.pdf)
+- [神奈川県資料 12-05](https://www.pref.kanagawa.jp/documents/11497/12-05.pdf)
+- [アメーバ ブログタグ](https://blogtag.ameba.jp/news/%E6%B5%B7%E6%83%A3%E4%B8%B8)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 5050211 chars / docs/index.html 5050211 / dist/artifact.html 5050052
+=== 2027-01-02 06:02 end (claude exit 0) ===
