@@ -28,3 +28,56 @@ Sources:
 build-single: source = 釣果ログ.html
 build-single: all-in-one 5040681 chars / docs/index.html 5040681 / dist/artifact.html 5040522
 === 2027-01-01 00:03 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2027-01-01 06:00 start ===
+auth: long-lived-token
+I'm Claude Code, running on this PC with direct access to the files. I went through all 9 steps in `収集手順.md` for the 1/1 6:00 run and added **3 catch records**. All three are from chowari and are catches from 12/31:
+
+| Area | Boat | Fish recorded |
+|---|---|---|
+| Tokyo Bay, inner (Nomigawa) | ゴーゴーガイドサービス, sea bass then live-bait trip | シーバス, ブリ (one over 80cm) |
+| Tokyo Bay, inner (Nomigawa) | ゴーゴーガイドサービス, big-bait trip | シーバス |
+| Tokyo Bay mouth, Boso side (Shiramazu) | 松大丸 | アカハタ, カサゴ |
+
+- **Other sources:** none of the boat or shop blogs (石田丸, 中根ボート, SSM浦賀, HIT, イシグロ, かめや, サニーサイド, 浜千鳥, スーパーフィッシング, 富浦) had new posts since the last run. The YouTube search found nothing in the date range.
+- **Left out:** catches from 外房 or outside the three bays, and boats whose catch had none of the listed fish (for example ふじ丸's squid).
+- **Check:** `data/catch-log.js` passes `node --check` and loads with 8,090 records (3 more than before). The new records have no ID or date+spot+fish duplicates. The notes are added to `logs/2027-01-01.md`.
+- **Older duplicates:** across the whole file, 36 date+spot+fish combinations appear more than once. None of them involve today's records. I left them alone because the instructions only allow fixing clear mistakes, and I haven't checked whether these are mistakes.
+- **Files you need to delete:** the folder still contains leftover scraped pages from 11/13 and 12/5: `hit.html` and similar (8 files), `s_*.html` (9 files), and `m_*.json` / `w_*.json` (6 files). I didn't create them and didn't delete them. They're the same kind of file that broke the phone page in September, so please delete them yourself.
+
+Step 9 says the single-file HTML rebuild and git commit are done afterwards by `run-collect.ps1`, so I didn't do them.
+
+Source used for the YouTube check (outside the date range, not recorded): [中日新聞 2026/12/18 焼津シロアマダイ](https://www.chunichi.co.jp/article/1354898)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 5042748 chars / docs/index.html 5042748 / dist/artifact.html 5042589
+=== 2027-01-01 06:02 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2027-01-01 12:00 start ===
+auth: long-lived-token
+1/1 12:00 の収集を、`収集手順.md` の手順1〜9どおりに最後まで実行しました。
+
+**追加は3件で、すべて東京湾です。** 3件とも chowari に載った 12/31 の釣行です。
+- 丸又丸（三浦市・間口漁港）：カワハギ 5〜16枚。朝一に尺ハギ（30cm級）も出ています。
+- けやき丸（荒川発、東京湾奥）：タチウオジギングで 6〜12本。
+- Mothership Connection（木更津）：マダイ・タチウオ・シーバス・ヒラメ・マゴチ・サバ。3日間の釣果をまとめた投稿なので、釣行日は chowari の表記どおり 12/31 として1件にまとめました。
+
+**新着がなかった情報源:** 石田丸、中根ボート、SSM浦賀、HIT三浦海岸、イシグロ、サニーサイド、浜千鳥、スーパーフィッシング、富浦マリンボート、YouTube。かめや釣具の新着は新年の挨拶と売り出しの告知だけで、釣果はありませんでした。
+
+**確認できたこと:**
+- `data/catch-log.js` は JavaScript として問題なく読み込めます。件数は 8090件から 8093件になりました。
+- id と「日付＋場所＋魚種」の組に重複はありません。
+- 最終更新の日時とメモを書き換え、今回の記録を `logs/2027-01-01.md` に追記しました。
+
+作業用のファイルは一時フォルダに置き、`釣り/` フォルダには新しいファイルを作っていません。スマホ用の1枚ページの作り直しは、このあと `run-collect.ps1` が自動で行います。
+
+**お願い（以前から続いている件）:** `釣り/` フォルダの直下に古い一時ファイルが残ったままです。`hit.html` などの `.html` が8個（11/13 作成）、`s_*.html` が9個、`m_*.json`・`w_*.json` が6個（どちらも 12/5 作成）です。過去にスマホ用ページが壊れる原因になったのと同じ種類のファイルなので、お手すきの際に手で削除してください。手順で「自分が書き込んでよい場所」が決められているため、こちらでは消していません。
+
+Sources:
+- [chowari 釣果情報](https://www.chowari.jp/catch/)
+- [千葉日報 釣果](https://www.chibanippo.co.jp/fishing/chouka?page=1)
+- [中日新聞 記事](https://www.chunichi.co.jp/article/1354898)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 5044815 chars / docs/index.html 5044815 / dist/artifact.html 5044656
+=== 2027-01-01 12:02 end (claude exit 0) ===
