@@ -8,11 +8,13 @@
  *   { obs:"観測地点名", waterTempC, weather, windMS, windDir, waveM, airTempC, time:"YYYY-MM-DD" }
  */
 window.CATCH_LOG_META = {
-  lastUpdated: "2027-01-01 12:00",
-  lastRunNote: "3件追加（東京湾3・相模湾0・駿河湾0）。すべて chowari（12/31 釣行）。湾口三浦1：丸又丸（間口 カワハギ トップ16）／湾奥2：けやき丸（タチウオ 6〜12本）・Mothership Connection（木更津 ルアー五目）。石田丸・中根ボート・SSM浦賀・HIT・イシグロ・かめや（新年挨拶のみ）・サニーサイド・浜千鳥・スーパーフィッシング・富浦・YouTube は新着なし"
+  lastUpdated: "2027-01-01 18:00",
+  lastRunNote: "1件追加（東京湾1・相模湾0・駿河湾0）。chowari（12/31 釣行）。湾口三浦1：浜鈴丸（松輪江奈 マダイ船 竿頭4匹、アジ・サバ・ワラサ・ソウダ交じり）。石田丸・中根ボート・SSM浦賀・HIT（新年挨拶のみ）・イシグロ・かめや・サニーサイド・浜千鳥・スーパーフィッシング・富浦・YouTube は新着なし"
 };
 
 window.CATCH_LOG = [
+  // ---------- 01-01 18:00回 追加分（chowari 1。12/31 釣行） ----------
+  {id: "2026-12-31-wanko-miura-01d001", date: "2026-12-31", area: "wanko-miura", spot: "松輪江奈漁港（三浦市） 浜鈴丸 マダイ船", spotType: "沖-釣り船", method: "コマセマダイ", species: ["マダイ","アジ","サバ","ワラサ","ソウダガツオ"], result: "マダイ 竿頭4匹（4枚が2名、3枚の方も。大型のハリス切れ2発・バラシ多数）。大アジ・大サバ・ワラサ・ヒラソーダ交じり", tideName: "小潮", waterTempC: null, waterTempSource: "", weather: "", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（松輪沖）", waterTempC: 17.0, weather: "雨", windMS: 7.79, windDir: "北", waveM: 0.56, airTempC: 10.3, time: "2026-12-31"}, sourceName: "浜鈴丸（chowari）", sourceUrl: "https://www.chowari.jp/ship/01037/catch/", note: "choka 5388338。2隻出しの年内最終マダイ船。ヒラソーダはソウダガツオとして記録。nearby は Open-Meteo（1/1 18時取得。12/31 当日分で予報値を含む可能性あり）。"},
   // ---------- 01-01 12:00回 追加分（chowari 3。すべて 12/31 釣行） ----------
   {id: "2026-12-31-wanko-miura-01c001", date: "2026-12-31", area: "wanko-miura", spot: "間口漁港（三浦市） 丸又丸 カワハギ乗合", spotType: "沖-釣り船", method: "カワハギ（スポット乗合）", species: ["カワハギ"], result: "カワハギ 5〜16枚（トップ16・2番手15）。良型主体、朝一ブッコミで尺ハギ", tideName: "小潮", waterTempC: null, waterTempSource: "", weather: "", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（間口沖）", waterTempC: 17.0, weather: "雨", windMS: 7.79, windDir: "北", waveM: 0.56, airTempC: 10.3, time: "2026-12-31"}, sourceName: "丸又丸（chowari）", sourceUrl: "https://www.chowari.jp/ship/00927/catch/", note: "choka 5388272。nearby は Open-Meteo（1/1 12時取得。12/31 当日分）。"},
   {id: "2026-12-31-aoku-01c002", date: "2026-12-31", area: "aoku", spot: "荒川笹目橋（戸田市） けやき丸", spotType: "沖-釣り船", method: "タチウオジギング", species: ["タチウオ"], result: "タチウオ 6〜12本（サイズ記載なし）。年内最終便", tideName: "小潮", waterTempC: null, waterTempSource: "", weather: "", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（東京湾奥）", waterTempC: 12.8, weather: "霧雨", windMS: 6.55, windDir: "北", waveM: 0.34, airTempC: 9.3, time: "2026-12-31"}, sourceName: "けやき丸（chowari）", sourceUrl: "https://www.chowari.jp/ship/00736/catch/", note: "choka 5388228。釣り場は東京湾（出船は荒川）。nearby は Open-Meteo（1/1 12時取得）。"},
