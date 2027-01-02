@@ -8,11 +8,14 @@
  *   { obs:"観測地点名", waterTempC, weather, windMS, windDir, waveM, airTempC, time:"YYYY-MM-DD" }
  */
 window.CATCH_LOG_META = {
-  lastUpdated: "2027-01-02 06:00",
-  lastRunNote: "1件追加（東京湾1・相模湾0・駿河湾0）。chowari：PALLAS（大黒運河 12/31 マアジ・メバル）。chowari の新着は8件のみで他はエリア外・対象魚種外。石田丸・中根ボート・SSM浦賀・HIT・イシグロ・かめや・サニーサイド・浜千鳥・スーパーフィッシング・富浦・YouTube は新着なし"
+  lastUpdated: "2027-01-02 12:00",
+  lastRunNote: "2件追加（東京湾2・相模湾0・駿河湾0）。chowari：九左衛門丸（伊戸 12/31 マダイ 合計8匹）・あまさけや丸（松輪 12/31 マダイ 0〜7枚・ワラサ）。chowari の新着は8件のみで他はエリア外・対象魚種外。石田丸・中根ボート・SSM浦賀・HIT・イシグロ・かめや・サニーサイド・浜千鳥・スーパーフィッシング・富浦・YouTube は新着なし"
 };
 
 window.CATCH_LOG = [
+  // ---------- 01-02 12:00回 追加分（chowari 2。12/31 釣行） ----------
+  {id: "2026-12-31-wanko-boso-02c001", date: "2026-12-31", area: "wanko-boso", spot: "伊戸漁港（館山市） 九左衛門丸", spotType: "沖-釣り船", method: "午前マダイ五目", species: ["マダイ"], result: "マダイ 0.8〜2.5kg 合計8匹", tideName: "小潮", waterTempC: null, waterTempSource: "", weather: "", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（伊戸沖）", waterTempC: 16.2, weather: "雨", windMS: 6.43, windDir: "北", waveM: 1.08, airTempC: 11.8, time: "2026-12-31"}, sourceName: "九左衛門丸（chowari）", sourceUrl: "https://www.chowari.jp/ship/00983/catch/", note: "choka 5388664。chowari 釣果一覧（1/2 12時時点）。nearby は Open-Meteo（予報値を含む可能性あり）。"},
+  {id: "2026-12-31-wanko-miura-02c002", date: "2026-12-31", area: "wanko-miura", spot: "松輪江奈漁港（三浦市） あまさけや丸 マダイ船", spotType: "沖-釣り船", method: "コマセマダイ", species: ["マダイ","ワラサ","アジ","サバ"], result: "マダイ 0.5〜2.0kg 0〜7枚（トップ7、後半に群れが回りヒット増）。ワラサ3〜4kg 多数ヒット、30cm超の大型アジ・大型マサバ。クロダイ・イトヨリ・トラフグ交じり", tideName: "小潮", waterTempC: null, waterTempSource: "", weather: "", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（松輪沖）", waterTempC: 17.1, weather: "雨", windMS: 9.29, windDir: "北", waveM: 0.5, airTempC: 10.5, time: "2026-12-31"}, sourceName: "あまさけや丸（chowari）", sourceUrl: "https://www.chowari.jp/ship/01036/catch/", note: "choka 5388667。2026年最終出船。クロダイ・イトヨリ・トラフグは対象外の魚なので result のみ。chowari 釣果一覧（1/2 12時時点）。nearby は Open-Meteo（予報値を含む可能性あり）。"},
   // ---------- 01-02 06:00回 追加分（chowari 1。12/31 釣行） ----------
   {id: "2026-12-31-aoku-02b001", date: "2026-12-31", area: "aoku", spot: "大黒運河（横浜市） PALLAS FISHING GUIDE SERVICE", spotType: "沖-釣り船", method: "ルアー（ガイド船）", species: ["アジ","メバル"], result: "マアジ・メバルが釣れました（数・サイズ記載なし）", tideName: "小潮", waterTempC: null, waterTempSource: "", weather: "", windMS: null, windDir: "", airTempC: null, nearby: {obs: "Open-Meteo（横浜港沖）", waterTempC: 13.1, weather: "霧雨", windMS: 5.25, windDir: "北", waveM: 0.34, airTempC: 8.3, time: "2026-12-31"}, sourceName: "PALLAS FISHING GUIDE SERVICE（chowari）", sourceUrl: "https://www.chowari.jp/ship/01428/catch/", note: "choka 5388616。nearby は Open-Meteo（予報値を含む可能性あり）。"},
   // ---------- 01-02 00:00回 追加分（chowari 6。12/31・1/1 釣行） ----------

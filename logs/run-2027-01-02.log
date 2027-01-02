@@ -80,3 +80,46 @@ Sources:
 build-single: source = 釣果ログ.html
 build-single: all-in-one 5050211 chars / docs/index.html 5050211 / dist/artifact.html 5050052
 === 2027-01-02 06:02 end (claude exit 0) ===
+git: push exit 0, unpushed commits: 0
+
+=== 2027-01-02 12:00 start ===
+auth: long-lived-token
+1月2日 12:00回の収集手順を、手順1〜9まで全部実行しました。今回は2件追加です（東京湾2・相模湾0・駿河湾0）。
+
+**追加したもの**（どちらも釣割に遅れて載った12月31日の釣果）
+- 九左衛門丸（館山・伊戸）：マダイ 0.8〜2.5kg、合計8匹
+- あまさけや丸（三浦・松輪）：マダイ 0〜7枚（最大2kg）、ワラサ 3〜4kg、大型のアジとサバも
+
+**載せなかったもの**
+- 熱海の喜久丸：釣れたのがアカムツ・アラだけで、対象の魚ではありません。
+- 茨城・兵庫・福岡・愛媛の船：3つの湾の外なので対象外です。
+- 船宿・釣具店のブログ（石田丸・中根ボート・SSM浦賀・HIT・イシグロ・かめや・サニーサイド・浜千鳥・スーパーフィッシング・富浦）：新しい釣果はありませんでした。新着は新年のあいさつ・売り出しの案内・三重県の釣果だけでした。
+- YouTube：当てはまる動画は見つかりませんでした。
+
+**確認したこと**
+- 近くの水温・天気・風・波は、Open-Meteo（無料の気象データサービス）で取った値を入れました。12月31日の値は予報値が混ざっているかもしれません。
+- `data/catch-log.js` は、JavaScript として問題なく読み込めることを確かめました。全部で8103件、同じ記録の重なりはありません。
+- 最終更新の日時とひとことメモ、`logs/2027-01-02.md` への記録も更新しました。
+- 作業用のファイルはパソコンの一時フォルダに置き、`釣り/` フォルダには新しいファイルを作っていません。
+- スマホ用の単体ページはこのあと `run-collect.ps1` が自動で作り直すので、ここでは触っていません。
+
+**お願い（前から続いている件）**
+`釣り/` フォルダのすぐ下に、以前の回の作業ファイルが残ったままです。ルールで禁止されているファイルで、以前スマホ用ページが壊れたのも同じ種類のファイルでした。手順では既存のファイルを消すことは許されていないので、私は触っていません。
+- `hit.html` ほか .html 8個（11月13日）
+- `s_*.html` 9個と、`m_*.json`・`w_*.json` 6個（12月5日）
+
+消しても大丈夫なら、エクスプローラーで `釣り` フォルダを開いてこの23個を選び、削除してください。
+
+Sources:
+- [tk.oretsuri.com](https://tk.oretsuri.com)
+- [tsurihack.com](https://tsurihack.com/5271)
+- [日刊ゲンダイ 東京湾のアジ](https://www.nikkan-gendai.com/articles/view/life/378745/2)
+- [千葉日報 釣果](https://www.chibanippo.co.jp/fishing/chouka?page=1)
+- [千葉日報 記事](https://www.chibanippo.co.jp/articles/717719)
+- [anglers.jp](https://anglers.jp//catches/6366013)
+- [blogtag.ameba.jp](https://blogtag.ameba.jp/detail/%E5%89%9B%E6%A8%B9)
+- [神奈川県資料](https://www.pref.kanagawa.jp/documents/30983/r7-3siryou.pdf)
+- [FishingJapan](https://www.excite.co.jp/news/article/FishingJapan_028809/)
+build-single: source = 釣果ログ.html
+build-single: all-in-one 5051663 chars / docs/index.html 5051663 / dist/artifact.html 5051504
+=== 2027-01-02 12:02 end (claude exit 0) ===
